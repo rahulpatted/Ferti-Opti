@@ -43,16 +43,20 @@ jobs:
         run: python -c "from backend.api.server import app; print('Loaded:', app.title, app.version)"
 
       - name: Run pytest suite
-        run: python -m pytest -q
+        # Exclude scenario_regression tests that depend on gitignored 304 MB outputs/ CSV artifacts
+        run: python -m pytest -q --ignore=tests/scenario_regression
 
   frontend:
     name: Frontend (React / Vite / TypeScript)
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: frontend
     env:
-      VITE_API_URL: http://localhost:8000/api/v1
+      VITE_API_URL: http://127.0.0.1:8000/api/v1
+      MONGODB_URI: mongodb://127.0.0.1:27017/fertiopt_db
+      DATABASE_NAME: fertiopt_db
+      JWT_SECRET: ci-only-dummy-secret-not-for-production
+      JWT_ALGORITHM: HS256
+      ACCESS_TOKEN_EXPIRE_DAYS: "7"
+      CORS_ORIGINS: http://localhost:5173,http://127.0.0.1:5173
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -64,16 +68,42 @@ jobs:
           cache: npm
           cache-dependency-path: frontend/package-lock.json
 
+      - name: Set up Python 3.12 (for live governance E2E tests)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install backend dependencies
+        run: pip install -r requirements.txt
+
       - name: Install frontend dependencies
+        working-directory: frontend
         # Use npm install instead of npm ci to avoid npm 10/11 lockfile mismatch on optional @emnapi/* peer deps (Rolldown/Vite 8)
         run: npm install --no-audit --no-fund
 
       - name: Type-check and build
+        working-directory: frontend
         run: npm run build
 
-      - name: Run governance verification tests
-        run: npm run test:governance
-
       - name: Run ESLint
+        working-directory: frontend
         run: npm run lint -- --quiet
+
+      - name: Run governance verification tests (against live FastAPI backend)
+        run: |
+          python -m uvicorn backend.api.server:app --host 127.0.0.1 --port 8000 > /tmp/backend.log 2>&1 &
+          BACKEND_PID=$!
+          trap "kill $BACKEND_PID 2>/dev/null || true" EXIT
+
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8000/api/v1/health > /dev/null; then
+              echo "Backend ready after ${i}s"
+              break
+            fi
+            sleep 1
+          done
+
+          curl -fsS http://127.0.0.1:8000/api/v1/health || (cat /tmp/backend.log && exit 1)
+          npm --prefix frontend run test:governance
 

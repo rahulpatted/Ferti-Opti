@@ -114,7 +114,7 @@ export default function CropLibrary() {
   };
   const getCropEmoji = (name: string) => cropEmoji[name.toLowerCase()] || '🌱';
 
-  const loc = <T extends any>(en: T, hi: T, kn: T): T => {
+  const loc = <T,>(en: T, hi: T, kn: T): T => {
     if (language === 'hi') return hi;
     if (language === 'kn') return kn;
     return en;

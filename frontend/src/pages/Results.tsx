@@ -60,6 +60,7 @@ export default function Results() {
   const [selectedProfit, setSelectedProfit] = useState<ProfitReport | null>(null);
   const [activeTab, setActiveTab] = useState<'soil' | 'weather' | 'sowing' | 'market' | 'climate' | 'crop' | 'nutrient' | 'irrigation' | 'economic' | 'risk' | 'sustainability'>('soil');
   const [weatherResult, setWeatherResult] = useState<WeatherResult | null>(null);
+  const [shcRefSuffix] = useState<string>(() => Date.now().toString().slice(-6));
 
   useEffect(() => {
     try {
@@ -613,7 +614,7 @@ export default function Results() {
                 {t('nicVerifiedModel')}
               </span>
               <span className="text-[10px] font-mono text-muted-foreground mt-1">
-                Ref: SHC-GADAG-{inputs.season.toUpperCase()}-{Date.now().toString().slice(-6)}
+                Ref: SHC-GADAG-{inputs.season.toUpperCase()}-{shcRefSuffix}
               </span>
             </div>
           </div>

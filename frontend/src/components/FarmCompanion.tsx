@@ -200,7 +200,7 @@ export default function FarmCompanion({ selectedCrop, runResults, language, curr
   const [expandedLifecycleStage, setExpandedLifecycleStage] = useState<number | null>(null);
   const [sustainChemPct, setSustainChemPct] = useState(60);
 
-  const loc = useCallback(<T extends any>(en: T, hi: T, kn: T): T => L(en, hi, kn, language), [language]);
+  const loc = useCallback(<T,>(en: T, hi: T, kn: T): T => L(en, hi, kn, language), [language]);
 
   const cropDisplay = getLocalizedCropName(selectedCrop, language);
   const cropKey = selectedCrop.toLowerCase().trim();
@@ -216,7 +216,7 @@ export default function FarmCompanion({ selectedCrop, runResults, language, curr
   const sustainabilityValues = useMemo(() => {
     let chemDep = 72;
     let orgCont = 28;
-    let soilH = intel.soil_result?.soil_health_score ?? 84;
+    const soilH = intel.soil_result?.soil_health_score ?? 84;
     let envImp = 'Moderate';
     let envImpHi = 'मध्यम';
     let envImpKn = 'ಮಧ್ಯಮ';

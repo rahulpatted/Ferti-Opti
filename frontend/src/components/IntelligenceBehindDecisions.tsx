@@ -117,6 +117,7 @@ function ModuleHealthBar({ num, emoji, label, data, score, onClick, expanded }: 
 export default function IntelligenceBehindDecisions({ intel, selectedCrop, language = 'en' }: IntelligenceBehindDecisionsProps) {
   const [expandedModule, setExpandedModule] = useState<number | null>(null);
   const [activeSection, setActiveSection] = useState<'why' | 'modules' | 'harvest' | 'chain'>('why');
+  const [nowTs] = useState<number>(() => Date.now());
 
   const loc = (en: string, hi: string, kn: string) => L(en, hi, kn, language);
   const cropName = selectedCrop.replace(/_/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
@@ -151,7 +152,7 @@ export default function IntelligenceBehindDecisions({ intel, selectedCrop, langu
 
   // Harvest market strategy
   const harvestDays  = Math.max(0, Math.round(((intel.harvest_result?.expected_harvest_date) ? 
-    (new Date(intel.harvest_result.expected_harvest_date).getTime() - Date.now()) / 86400000 : 65)));
+    (new Date(intel.harvest_result.expected_harvest_date).getTime() - nowTs) / 86400000 : 65)));
   const currPrice    = intel.market_result?.market_price ?? 3100;
   const expPrice     = Math.round(currPrice * 1.1);
   const netProfit    = intel.economic_result?.revenue?.net_profit ?? 45000;

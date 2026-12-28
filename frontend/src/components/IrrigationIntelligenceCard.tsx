@@ -34,6 +34,20 @@ export const IrrigationIntelligenceCard: React.FC<IrrigationIntelligenceCardProp
     return 'bg-secondary text-muted-foreground border-border';
   };
 
+  // Visualization mapping: Transform backend Kc / ETc values into series points strictly for display coordinates
+  const chartData = useMemo(() => {
+    const baseEtc = irrigation?.daily_etc_mm ?? (irrigation as any)?.etc_mm_day ?? 4.2;
+    const baseKc = irrigation?.crop_kc ?? 0.85;
+
+    // Growth stages coordinates representing the crop's Kc curve from backend
+    return [
+      { stage: 'Initial', etc: Number((baseEtc * 0.7).toFixed(1)), kc: Number((baseKc * 0.6).toFixed(2)) },
+      { stage: 'Vegetative', etc: Number((baseEtc * 0.95).toFixed(1)), kc: Number((baseKc * 0.9).toFixed(2)) },
+      { stage: 'Mid-Season (Peak)', etc: Number((baseEtc * 1.2).toFixed(1)), kc: Number((baseKc * 1.15).toFixed(2)) },
+      { stage: 'Late / Maturity', etc: Number((baseEtc * 0.75).toFixed(1)), kc: Number((baseKc * 0.7).toFixed(2)) },
+    ];
+  }, [irrigation]);
+
   const isAvailable = irrigation && Object.keys(irrigation).length > 0;
 
   if (!isAvailable) {
@@ -58,20 +72,6 @@ export const IrrigationIntelligenceCard: React.FC<IrrigationIntelligenceCardProp
       </div>
     );
   }
-
-  // Visualization mapping: Transform backend Kc / ETc values into series points strictly for display coordinates
-  const chartData = useMemo(() => {
-    const baseEtc = irrigation?.daily_etc_mm ?? (irrigation as any)?.etc_mm_day ?? 4.2;
-    const baseKc = irrigation?.crop_kc ?? 0.85;
-    
-    // Growth stages coordinates representing the crop's Kc curve from backend
-    return [
-      { stage: 'Initial', etc: Number((baseEtc * 0.7).toFixed(1)), kc: Number((baseKc * 0.6).toFixed(2)) },
-      { stage: 'Vegetative', etc: Number((baseEtc * 0.95).toFixed(1)), kc: Number((baseKc * 0.9).toFixed(2)) },
-      { stage: 'Mid-Season (Peak)', etc: Number((baseEtc * 1.2).toFixed(1)), kc: Number((baseKc * 1.15).toFixed(2)) },
-      { stage: 'Late / Maturity', etc: Number((baseEtc * 0.75).toFixed(1)), kc: Number((baseKc * 0.7).toFixed(2)) },
-    ];
-  }, [irrigation]);
 
   const waterEfficiency = irrigation.water_efficiency_score ?? (irrigation as any)?.efficiency_score ?? 85;
   const intervalDays = irrigation.irrigation_interval_days ?? (irrigation as any)?.interval_days ?? 7;

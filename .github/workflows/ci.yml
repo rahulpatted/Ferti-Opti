@@ -73,7 +73,6 @@ jobs:
       - name: Run governance verification tests
         run: npm run test:governance
 
-      - name: ESLint (non-blocking until existing errors are resolved)
-        continue-on-error: true
-        run: npm run lint
+      - name: Run ESLint
+        run: npm run lint -- --quiet
 

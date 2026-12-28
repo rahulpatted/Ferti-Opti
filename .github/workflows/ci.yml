@@ -43,16 +43,7 @@ jobs:
         run: python -c "from backend.api.server import app; print('Loaded:', app.title, app.version)"
 
       - name: Run pytest suite
-        run: >
-          python -m pytest -q
-          -k "not (test_journey_a_soil_to_fertilizer_complete_pipeline or test_audit_02_soil_deficient_crop_authenticated_rules)"
-
-      - name: Known failing agronomic tests (non-blocking)
-        continue-on-error: true
-        run: >
-          python -m pytest -q --tb=short
-          tests/test_end_to_end_governance.py::test_journey_a_soil_to_fertilizer_complete_pipeline
-          tests/test_no_hallucination_audit.py::TestNoHallucinationAudit::test_audit_02_soil_deficient_crop_authenticated_rules
+        run: python -m pytest -q
 
   frontend:
     name: Frontend (React / Vite / TypeScript)
@@ -85,3 +76,4 @@ jobs:
       - name: ESLint (non-blocking until existing errors are resolved)
         continue-on-error: true
         run: npm run lint
+

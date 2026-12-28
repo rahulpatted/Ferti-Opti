@@ -192,20 +192,22 @@ def get_fertilizer_row(
     if df.empty:
         return None, "Fertilizer requirements dataset is unavailable."
 
-    crop_clean = crop_id.lower().strip()
-    CROP_ID_ALIASES = {
+    crop_raw = crop_id.lower().strip()
+    SYNONYM_ALIASES = {
         "toor_dal": "red_gram",
         "toor": "red_gram",
         "pigeonpea": "red_gram",
         "arhar": "red_gram",
+        "sunflower": "sunflower_rabi",
+    }
+    DEFAULT_CROP_VARIANTS = {
         "jowar": "rabi_jowar",
         "cotton": "cotton_bt_irrigated",
-        "sunflower": "sunflower_rabi",
         "wheat": "wheat_rainfed",
         "maize": "maize_rainfed",
         "groundnut": "groundnut_rainfed",
     }
-    crop_clean = CROP_ID_ALIASES.get(crop_clean, crop_clean)
+    crop_clean = SYNONYM_ALIASES.get(crop_raw, crop_raw)
     matches = df[df["crop_id"].str.lower() == crop_clean]
 
     if matches.empty:
@@ -247,6 +249,12 @@ def get_fertilizer_row(
         zone_filtered = matches[matches["zones"].apply(_in_zone)]
         if not zone_filtered.empty:
             matches = zone_filtered
+
+    if len(matches) > 1 and crop_raw in DEFAULT_CROP_VARIANTS:
+        default_id = DEFAULT_CROP_VARIANTS[crop_raw]
+        default_match = matches[matches["crop_id"].str.lower() == default_id]
+        if not default_match.empty:
+            matches = default_match
 
     return matches.iloc[0], None
 

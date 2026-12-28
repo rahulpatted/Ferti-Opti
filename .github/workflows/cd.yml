@@ -31,7 +31,8 @@ jobs:
         env:
           VITE_API_URL: ${{ vars.VITE_API_URL || 'http://localhost:8000/api/v1' }}
         run: |
-          npm ci
+          # Use npm install instead of npm ci to avoid npm 10/11 lockfile mismatch on optional @emnapi/* peer deps (Rolldown/Vite 8)
+          npm install --no-audit --no-fund
           npm run build
 
       - name: Upload frontend dist artifact

@@ -1,0 +1,343 @@
+{
+  "schema_version": "1.0.0",
+  "governing_authority": "UAS Dharwad Package of Practices",
+  "rules": [
+    {
+      "rule_id": "sujala_enriched_fym_rainfed",
+      "name": "Sujala-III Enriched FYM Micronutrient Management (Rainfed)",
+      "crop_scope": "ALL_RAINFED_FIELD_CROPS",
+      "applicable_districts": ["gadag", "koppal", "vijayapura"],
+      "water_regime": "rainfed",
+      "trigger_condition": {
+        "logic": "ANY_OF",
+        "rules": [
+          { "parameter": "soil.fe_ppm", "operator": "<", "threshold": 4.5, "unit": "ppm" },
+          { "parameter": "soil.zn_ppm", "operator": "<", "threshold": 0.6, "unit": "ppm" }
+        ]
+      },
+      "rates": {
+        "primary_acre": {
+          "feso4_kg": 4.0,
+          "znso4_kg": 4.0,
+          "fym_kg": 8.0,
+          "unit": "kg/acre",
+          "provenance_type": "NORMALIZED_PRIMARY"
+        },
+        "derived_hectare": {
+          "feso4_kg": 10.0,
+          "znso4_kg": 10.0,
+          "fym_kg": 20.0,
+          "unit": "kg/ha",
+          "derivation_method": "DERIVED_ROUNDED_FROM_PRIMARY_ACRE_DOSE"
+        }
+      },
+      "preparation_event": {
+        "timing": {
+          "das_window": [-15, -15],
+          "derived_das": -15,
+          "derivation_method": "PRIMARY_SOURCE_EXACT"
+        },
+        "action": "Mix 4 kg FeSO4 + 4 kg ZnSO4 with 8 kg decomposed FYM/vermicompost per acre (10 kg FeSO4 + 10 kg ZnSO4 + 20 kg FYM/ha). Maintain moisture and incubate under shade for 15 days."
+      },
+      "application_event": {
+        "timing": {
+          "stage": "sowing",
+          "das_window": [0, 0],
+          "derived_das": 0,
+          "derivation_method": "PRIMARY_SOURCE_EXACT"
+        },
+        "method": "band_placement_in_furrow",
+        "action": "Apply the prepared 15-day incubated enriched FYM mixture into the seed furrow at the time of sowing."
+      },
+      "provenance": {
+        "source_type": "PRIMARY_SOURCE",
+        "source_document": "UAS_DHARWAD_POP_2014",
+        "book_page": 287,
+        "pdf_page": 159,
+        "source_section": "Chapter 8 - Micronutrient Deficiency Remediation in Northern Karnataka (Sujala-III)",
+        "text_classification": "NORMALIZED_PRIMARY",
+        "source_prescription": "ಕಬ್ಬಿಣ ಮತ್ತು ಸತುವಿನ ಕೊರತೆ ಇರುವ ಗದಗ, ಕೊಪ್ಪಳ ಮತ್ತು ವಿಜಯಪುರ ಜಿಲ್ಲೆಗಳ ಮಳೆಯಾಶ್ರಯ ಬೆಳೆಗಳಲ್ಲಿ ಎಲ್ಲಾ ಬೆಳೆಗಳಿಗೆ ಪ್ರತಿ ಎಕರೆಗೆ 4 ಕಿ.ಗ್ರಾಂ ಕಬ್ಬಿಣದ ಸಲ್ಫೇಟ್ + 4 ಕಿ.ಗ್ರಾಂ ಸತುವಿನ ಸಲ್ಫೇಟ್ ಪ್ರತಿ 8 ಕಿ.ಗ್ರಾಂ ಎರೊಗೊಬ್ಬರ / ಕೊಳೆತ ತಿಪ್ಪೆ ಗೊಬ್ಬರದೊಂದಿಗೆ ಮಿಶ್ರಣ ಮಾಡಿ 15 ದಿನಗಳ ಕಾಲ ನೆರಳಿನಲ್ಲಿ ಕಳಿತು ಬಿತ್ತನೆ ಸಮಯದಲ್ಲಿ ಸಾಲಿನಲ್ಲಿ ಹಾಕಬೇಕು."
+      },
+      "engine_metadata": {
+        "explanation": "Enriched FYM technology chelates micronutrients, preventing Fe and Zn fixation in high pH, calcareous black soils of Northern Karnataka.",
+        "explanation_source": "ENGINE"
+      }
+    },
+    {
+      "rule_id": "sujala_enriched_fym_irrigated",
+      "name": "Sujala-III Enriched FYM Micronutrient Management (Irrigated)",
+      "crop_scope": "ALL_IRRIGATED_FIELD_CROPS",
+      "applicable_districts": ["gadag", "koppal", "vijayapura"],
+      "water_regime": "irrigated",
+      "trigger_condition": {
+        "logic": "ANY_OF",
+        "rules": [
+          { "parameter": "soil.fe_ppm", "operator": "<", "threshold": 4.5, "unit": "ppm" },
+          { "parameter": "soil.zn_ppm", "operator": "<", "threshold": 0.6, "unit": "ppm" }
+        ]
+      },
+      "rates": {
+        "primary_acre": {
+          "feso4_kg": 8.0,
+          "znso4_kg": 8.0,
+          "fym_kg": 16.0,
+          "unit": "kg/acre",
+          "provenance_type": "NORMALIZED_PRIMARY"
+        },
+        "derived_hectare": {
+          "feso4_kg": 20.0,
+          "znso4_kg": 20.0,
+          "fym_kg": 40.0,
+          "unit": "kg/ha",
+          "derivation_method": "DERIVED_ROUNDED_FROM_PRIMARY_ACRE_DOSE"
+        }
+      },
+      "preparation_event": {
+        "timing": {
+          "das_window": [-15, -15],
+          "derived_das": -15,
+          "derivation_method": "PRIMARY_SOURCE_EXACT"
+        },
+        "action": "Mix 8 kg FeSO4 + 8 kg ZnSO4 with 16 kg decomposed FYM/vermicompost per acre (20 kg FeSO4 + 20 kg ZnSO4 + 40 kg FYM/ha). Maintain moisture and incubate under shade for 15 days."
+      },
+      "application_event": {
+        "timing": {
+          "stage": "sowing",
+          "das_window": [0, 0],
+          "derived_das": 0,
+          "derivation_method": "PRIMARY_SOURCE_EXACT"
+        },
+        "method": "band_placement_in_furrow",
+        "action": "Apply the prepared 15-day incubated enriched FYM mixture into the seed furrow at the time of sowing."
+      },
+      "provenance": {
+        "source_type": "PRIMARY_SOURCE",
+        "source_document": "UAS_DHARWAD_POP_2014",
+        "book_page": 288,
+        "pdf_page": 159,
+        "source_section": "Chapter 8 - Micronutrient Deficiency Remediation in Northern Karnataka (Sujala-III Irrigated)",
+        "text_classification": "NORMALIZED_PRIMARY",
+        "source_prescription": "ನೀರಾವರಿ ಬೆಳೆಗಳಲ್ಲಿ: ಪ್ರತಿ ಎಕರೆಗೆ 8 ಕಿ.ಗ್ರಾಂ ಕಬ್ಬಿಣದ ಸಲ್ಫೇಟ್ + 8 ಕಿ.ಗ್ರಾಂ ಸತುವಿನ ಸಲ್ಫೇಟ್ ಪ್ರತಿ 16 ಕಿ.ಗ್ರಾಂ ಎರೊಗೊಬ್ಬರ / ಕೊಳೆತ ತಿಪ್ಪೆ ಗೊಬ್ಬರದೊಂದಿಗೆ ಮಿಶ್ರಣ ಮಾಡಿ 15 ದಿನಗಳ ಕಾಲ ನೆರಳಿನಲ್ಲಿ ಕಳಿತು ಬಿತ್ತನೆ ಸಮಯದಲ್ಲಿ ಸಾಲಿನಲ್ಲಿ ಹಾಕಬೇಕು."
+      },
+      "engine_metadata": {
+        "explanation": "Higher vegetative biomass in irrigated crops requires a proportionally higher chelated micronutrient dose.",
+        "explanation_source": "ENGINE"
+      }
+    },
+    {
+      "rule_id": "sunflower_borax_soil_basal",
+      "name": "Sunflower Basal Borax Soil Application",
+      "crop_scope": ["sunflower"],
+      "water_regime": "all",
+      "trigger_condition": {
+        "logic": "ANY_OF",
+        "rules": [
+          { "parameter": "soil.b_ppm", "operator": "<", "threshold": 0.5, "unit": "ppm" }
+        ]
+      },
+      "rate_range_kg_ha": [5.0, 10.0],
+      "rate_range_kg_acre": [2.0, 4.0],
+      "derived_rate_kg_ha": 7.5,
+      "derived_rate_kg_acre": 3.0,
+      "application_event": {
+        "timing": {
+          "stage": "sowing",
+          "das_window": [0, 0],
+          "derived_das": 0,
+          "derivation_method": "PRIMARY_SOURCE_EXACT"
+        },
+        "method": "soil_application_basal",
+        "action": "Apply 5.0 to 10.0 kg/ha Borax (2.0 to 4.0 kg/acre) to the soil at the time of sowing."
+      },
+      "provenance": {
+        "source_type": "PRIMARY_SOURCE",
+        "source_document": "UAS_DHARWAD_POP_2014",
+        "book_page": 165,
+        "pdf_page": 80,
+        "source_section": "Sunflower Management - Micronutrient Application",
+        "text_classification": "NORMALIZED_PRIMARY",
+        "source_prescription": "ಸೂರ್ಯಕಾಂತಿ ಬೆಳೆಗೆ ಬಿತ್ತನೆ ಸಮಯದಲ್ಲಿ ಪ್ರತಿ ಹೆಕ್ಟೇರಿಗೆ 5 ರಿಂದ 10 ಕಿ.ಗ್ರಾಂ ಬೋರಾಕ್ಸ್ (ಎಕರೆಗೆ 2 ರಿಂದ 4 ಕಿ.ಗ್ರಾಂ) ಮಣ್ಣಿಗೆ ಸೇರಿಸಬೇಕು."
+      },
+      "engine_metadata": {
+        "explanation": "Boron is vital for pollen fertility, capitulum development, and complete seed filling in sunflower.",
+        "explanation_source": "ENGINE"
+      }
+    },
+    {
+      "rule_id": "groundnut_gypsum_pegging",
+      "name": "Groundnut Gypsum Application at Pegging",
+      "crop_scope": ["groundnut"],
+      "water_regime": "all",
+      "trigger_condition": {
+        "logic": "NONE"
+      },
+      "rate_kg_ha": 500.0,
+      "rate_kg_acre": 200.0,
+      "application_event": {
+        "timing": {
+          "stage": "pegging",
+          "das_window": [30, 40],
+          "derived_das": 35,
+          "derivation_method": "MIDPOINT_OF_SOURCE_WINDOW"
+        },
+        "method": "soil_application_pegging_zone",
+        "action": "Apply 500 kg/ha gypsum (200 kg/acre) around the plant base at 30-40 DAS and incorporate lightly into the pegging zone."
+      },
+      "provenance": {
+        "source_type": "PRIMARY_SOURCE",
+        "source_document": "UAS_DHARWAD_POP_2014",
+        "book_page": 144,
+        "pdf_page": 71,
+        "source_section": "Groundnut Management - Gypsum Schedule",
+        "text_classification": "NORMALIZED_PRIMARY",
+        "source_prescription": "ಕಡಲೆಕಾಯಿ ಬೆಳೆಗೆ ಬಿತ್ತಿದ 30-40 ದಿನಗಳ ನಂತರ (ಕಾಯಿ ಕಟ್ಟುವ ಹಂತ) ಪ್ರತಿ ಹೆಕ್ಟೇರಿಗೆ 500 ಕಿ.ಗ್ರಾಂ (ಎಕರೆಗೆ 200 ಕಿ.ಗ್ರಾಂ) ಜಿಪ್ಸಂ ಅನ್ನು ಗಿಡಗಳ ಬುಡಕ್ಕೆ ಹಾಕಿ ಮಣ್ಣು ಏರಿಸಬೇಕು."
+      },
+      "engine_metadata": {
+        "explanation": "Provides direct calcium and sulfur absorption through developing gynophores and pegs, preventing pop pods (empty shells).",
+        "explanation_source": "ENGINE"
+      }
+    },
+    {
+      "rule_id": "cotton_bt_foliar_spray_1",
+      "name": "Bt Cotton Foliar Spray 1 (65-75 DAS)",
+      "crop_scope": ["cotton_bt", "cotton_hybrid"],
+      "water_regime": "all",
+      "trigger_condition": {
+        "logic": "NONE"
+      },
+      "application_event": {
+        "timing": {
+          "stage": "flowering_boll_development",
+          "das_window": [65, 75],
+          "derived_das": 70,
+          "derivation_method": "MIDPOINT_OF_SOURCE_WINDOW"
+        },
+        "method": "foliar_spray",
+        "solution": "1.0% MgSO4 + 1.0% 19:19:19",
+        "action": "Foliar spray with 10 g Magnesium Sulphate (MgSO4) + 10 g 19:19:19 soluble fertilizer per liter of water."
+      },
+      "provenance": {
+        "source_type": "PRIMARY_SOURCE",
+        "source_document": "UAS_DHARWAD_POP_2014",
+        "book_page": 214,
+        "pdf_page": 115,
+        "source_section": "Bt Cotton Package - Foliar Nutrition Schedule",
+        "text_classification": "NORMALIZED_PRIMARY",
+        "source_prescription": "ಬಿಟಿ ಹತ್ತಿ ಬೆಳೆಗೆ 65-75 ದಿನಗಳ ಹಂತದಲ್ಲಿ ಶೇ. 1.0 ರ ಮೆಗ್ನೀಷಿಯಂ ಸಲ್ಫೇಟ್ ಮತ್ತು ಶೇ. 1.0 ರ 19:19:19 ಸಿಂಪಡಿಸಬೇಕು."
+      },
+      "engine_metadata": {
+        "explanation": "Supplies magnesium to prevent red leaf disease and macro-nutrients for developing boll load.",
+        "explanation_source": "ENGINE"
+      }
+    },
+    {
+      "rule_id": "cotton_bt_foliar_spray_2_urea",
+      "name": "Bt Cotton Foliar Spray 2 (Option A: Urea)",
+      "crop_scope": ["cotton_bt", "cotton_hybrid"],
+      "alternative_group_id": "cotton_bt_spray_2_options",
+      "option_id": "urea_option",
+      "water_regime": "all",
+      "trigger_condition": {
+        "logic": "NONE"
+      },
+      "application_event": {
+        "timing": {
+          "stage": "peak_boll_filling",
+          "das_window": [80, 95],
+          "derived_das": 88,
+          "derivation_method": "MIDPOINT_OF_SOURCE_WINDOW"
+        },
+        "method": "foliar_spray",
+        "solution": "1.0% MgSO4 + 2.0% Urea",
+        "action": "Foliar spray with 10 g MgSO4 + 20 g Urea per liter of water."
+      },
+      "provenance": {
+        "source_type": "PRIMARY_SOURCE",
+        "source_document": "UAS_DHARWAD_POP_2014",
+        "book_page": 214,
+        "pdf_page": 115,
+        "source_section": "Bt Cotton Package - Foliar Nutrition Schedule Spray 2 Option A",
+        "text_classification": "NORMALIZED_PRIMARY",
+        "source_prescription": "ಬಿಟಿ ಹತ್ತಿ ಬೆಳೆಗೆ 80-95 ದಿನಗಳ ಹಂತದಲ್ಲಿ ಶೇ. 1.0 ರ ಮೆಗ್ನೀಷಿಯಂ ಸಲ್ಫೇಟ್ ಮತ್ತು ಶೇ. 2.0 ರ ಯೂರಿಯಾ ಸಿಂಪಡಿಸಬೇಕು."
+      },
+      "engine_metadata": {
+        "explanation": "Supplies nitrogen and magnesium to prevent premature canopy senescence during heavy boll filling.",
+        "explanation_source": "ENGINE"
+      }
+    },
+    {
+      "rule_id": "cotton_bt_foliar_spray_2_borax_alt",
+      "name": "Bt Cotton Foliar Spray 2 (Option B: Borax Alternative)",
+      "crop_scope": ["cotton_bt", "cotton_hybrid"],
+      "alternative_group_id": "cotton_bt_spray_2_options",
+      "option_id": "borax_option",
+      "water_regime": "all",
+      "trigger_condition": {
+        "logic": "ANY_OF",
+        "rules": [
+          { "parameter": "soil.b_ppm", "operator": "<", "threshold": 0.5, "unit": "ppm" }
+        ]
+      },
+      "application_event": {
+        "timing": {
+          "stage": "peak_boll_filling",
+          "das_window": [80, 95],
+          "derived_das": 88,
+          "derivation_method": "MIDPOINT_OF_SOURCE_WINDOW"
+        },
+        "method": "foliar_spray",
+        "solution": "1.0% MgSO4 + 0.15% Borax",
+        "action": "Foliar spray with 10 g MgSO4 + 1.5 g Solubor/Borax per liter of water."
+      },
+      "provenance": {
+        "source_type": "PRIMARY_SOURCE",
+        "source_document": "UAS_DHARWAD_POP_2014",
+        "book_page": 214,
+        "pdf_page": 115,
+        "source_section": "Bt Cotton Package - Foliar Nutrition Schedule Spray 2 Option B",
+        "text_classification": "NORMALIZED_PRIMARY",
+        "source_prescription": "ಬೋರಾನ್ ಕೊರತೆ ಇದ್ದಲ್ಲಿ ಶೇ. 1.0 ರ ಮೆಗ್ನೀಷಿಯಂ ಸಲ್ಫೇಟ್ ಮತ್ತು ಶೇ. 0.15 ರ ಬೋರಾಕ್ಸ್ ದ್ರಾವಣ ಸಿಂಪಡಿಸಬೇಕು."
+      },
+      "engine_metadata": {
+        "explanation": "Directly remedies boron deficiency to arrest square drying and boll shedding.",
+        "explanation_source": "ENGINE"
+      }
+    },
+    {
+      "rule_id": "iron_chlorosis_foliar_spray",
+      "name": "Iron Chlorosis Remedial Foliar Spray",
+      "crop_scope": "ALL_CROPS",
+      "water_regime": "all",
+      "trigger_condition": {
+        "logic": "ANY_OF",
+        "rules": [
+          { "parameter": "soil.fe_ppm", "operator": "<", "threshold": 4.5, "unit": "ppm" }
+        ]
+      },
+      "application_event": {
+        "timing": {
+          "stage": "vegetative",
+          "das_window": [25, 35],
+          "derived_das": 30,
+          "derivation_method": "MIDPOINT_OF_SOURCE_WINDOW"
+        },
+        "method": "foliar_spray",
+        "solution": "0.5% FeSO4 + 0.1% Citric Acid",
+        "action": "Foliar spray with 5 g Ferrous Sulphate (FeSO4) + 1 g Citric acid per liter of water on chlorotic foliage."
+      },
+      "provenance": {
+        "source_type": "PRIMARY_SOURCE",
+        "source_document": "UAS_DHARWAD_POP_2014",
+        "book_page": 288,
+        "pdf_page": 159,
+        "source_section": "Chapter 8 - Iron Chlorosis Foliar Recommendation",
+        "text_classification": "NORMALIZED_PRIMARY",
+        "source_prescription": "ಕಬ್ಬಿಣದ ಕೊರತೆಯಿಂದ ಎಲೆಗಳು ಹಳದಿಯಾದಾಗ ಪ್ರತಿ ಲೀಟರ್ ನೀರಿಗೆ 5 ಗ್ರಾಂ ಕಬ್ಬಿಣದ ಸಲ್ಫೇಟ್ ಮತ್ತು 1 ಗ್ರಾಂ ಸಿಟ್ರಿಕ್ ಆಮ್ಲ ಬೆರೆಸಿ ಸಿಂಪಡಿಸಬೇಕು."
+      },
+      "engine_metadata": {
+        "explanation": "Citric acid maintains iron in the bio-available Fe2+ state, preventing rapid oxidation on leaf surfaces.",
+        "explanation_source": "ENGINE"
+      }
+    }
+  ]
+}

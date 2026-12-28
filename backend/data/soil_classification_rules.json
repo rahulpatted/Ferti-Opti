@@ -1,0 +1,770 @@
+{
+  "schema_version": "1.0.0",
+  "governing_authority": "UAS Dharwad Package of Practices Chapter 8 (Book pp. 283-288 / PDF pp. 158-161)",
+  "classification_parameters": {
+    "ph": {
+      "parameter_name": "Soil Reaction (pH)",
+      "unit": "pH units",
+      "test_method": "1:2.5 soil-water suspension",
+      "classes": [
+        {
+          "rating": "ACIDIC",
+          "boundary_condition": "ph < 6.50",
+          "min_val": 0.0,
+          "max_val": 6.50,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 284,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "NEUTRAL",
+          "boundary_condition": "6.50 <= ph <= 7.80",
+          "min_val": 6.50,
+          "max_val": 7.80,
+          "inclusive_min": true,
+          "inclusive_max": true,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 284,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "ALKALINE",
+          "boundary_condition": "ph > 7.80",
+          "min_val": 7.80,
+          "max_val": 14.0,
+          "inclusive_min": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 284,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        }
+      ]
+    },
+    "ec": {
+      "parameter_name": "Electrical Conductivity (EC)",
+      "unit": "dS/m",
+      "test_method": "1:2.5 soil-water extract at 25°C",
+      "classes": [
+        {
+          "rating": "NORMAL",
+          "boundary_condition": "ec < 1.00",
+          "min_val": 0.0,
+          "max_val": 1.00,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 284,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "CRITICAL_FOR_GERMINATION",
+          "boundary_condition": "1.00 <= ec < 2.00",
+          "min_val": 1.00,
+          "max_val": 2.00,
+          "inclusive_min": true,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 284,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "HARMFUL_SALINE",
+          "boundary_condition": "ec >= 2.00",
+          "min_val": 2.00,
+          "max_val": 999.0,
+          "inclusive_min": true,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 284,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        }
+      ]
+    },
+    "oc": {
+      "parameter_name": "Organic Carbon (OC)",
+      "unit": "%",
+      "test_method": "Walkley-Black wet oxidation",
+      "classes": [
+        {
+          "rating": "LOW",
+          "boundary_condition": "oc < 0.50",
+          "min_val": 0.0,
+          "max_val": 0.50,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "MEDIUM",
+          "boundary_condition": "0.50 <= oc <= 0.75",
+          "min_val": 0.50,
+          "max_val": 0.75,
+          "inclusive_min": true,
+          "inclusive_max": true,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "HIGH",
+          "boundary_condition": "oc > 0.75",
+          "min_val": 0.75,
+          "max_val": 100.0,
+          "inclusive_min": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        }
+      ]
+    },
+    "n_ha": {
+      "parameter_name": "Available Nitrogen (N)",
+      "unit": "kg/ha",
+      "test_method": "Alkaline KMnO4 method",
+      "classes": [
+        {
+          "rating": "LOW",
+          "boundary_condition": "n < 280.0",
+          "min_val": 0.0,
+          "max_val": 280.0,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "MEDIUM",
+          "boundary_condition": "280.0 <= n <= 560.0",
+          "min_val": 280.0,
+          "max_val": 560.0,
+          "inclusive_min": true,
+          "inclusive_max": true,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "HIGH",
+          "boundary_condition": "n > 560.0",
+          "min_val": 560.0,
+          "max_val": 9999.0,
+          "inclusive_min": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        }
+      ]
+    },
+    "n_acre": {
+      "parameter_name": "Available Nitrogen (N)",
+      "unit": "kg/acre",
+      "test_method": "Alkaline KMnO4 method (Derived Acre equivalent)",
+      "classes": [
+        {
+          "rating": "LOW",
+          "boundary_condition": "n < 113.3",
+          "min_val": 0.0,
+          "max_val": 113.3,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "DERIVED_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "DERIVED_CONVERSION",
+            "derivation_rule": "280.0 kg/ha * 0.404686 ha/acre = 113.31 kg/acre"
+          }
+        },
+        {
+          "rating": "MEDIUM",
+          "boundary_condition": "113.3 <= n <= 226.6",
+          "min_val": 113.3,
+          "max_val": 226.6,
+          "inclusive_min": true,
+          "inclusive_max": true,
+          "provenance": {
+            "source_type": "DERIVED_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "DERIVED_CONVERSION"
+          }
+        },
+        {
+          "rating": "HIGH",
+          "boundary_condition": "n > 226.6",
+          "min_val": 226.6,
+          "max_val": 9999.0,
+          "inclusive_min": false,
+          "provenance": {
+            "source_type": "DERIVED_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "DERIVED_CONVERSION"
+          }
+        }
+      ]
+    },
+    "p2o5_ha": {
+      "parameter_name": "Available Phosphorus (P2O5)",
+      "unit": "kg/ha",
+      "test_method": "Olsen / Bray-1 method",
+      "classes": [
+        {
+          "rating": "LOW",
+          "boundary_condition": "p2o5 < 22.50",
+          "min_val": 0.0,
+          "max_val": 22.50,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "MEDIUM",
+          "boundary_condition": "22.50 <= p2o5 <= 55.00",
+          "min_val": 22.50,
+          "max_val": 55.00,
+          "inclusive_min": true,
+          "inclusive_max": true,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "HIGH",
+          "boundary_condition": "p2o5 > 55.00",
+          "min_val": 55.00,
+          "max_val": 9999.0,
+          "inclusive_min": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        }
+      ]
+    },
+    "p2o5_acre": {
+      "parameter_name": "Available Phosphorus (P2O5)",
+      "unit": "kg/acre",
+      "test_method": "Olsen / Bray-1 method (Derived Acre equivalent)",
+      "classes": [
+        {
+          "rating": "LOW",
+          "boundary_condition": "p2o5 < 9.10",
+          "min_val": 0.0,
+          "max_val": 9.10,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "DERIVED_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "DERIVED_CONVERSION"
+          }
+        },
+        {
+          "rating": "MEDIUM",
+          "boundary_condition": "9.10 <= p2o5 <= 22.25",
+          "min_val": 9.10,
+          "max_val": 22.25,
+          "inclusive_min": true,
+          "inclusive_max": true,
+          "provenance": {
+            "source_type": "DERIVED_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "DERIVED_CONVERSION"
+          }
+        },
+        {
+          "rating": "HIGH",
+          "boundary_condition": "p2o5 > 22.25",
+          "min_val": 22.25,
+          "max_val": 9999.0,
+          "inclusive_min": false,
+          "provenance": {
+            "source_type": "DERIVED_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "DERIVED_CONVERSION"
+          }
+        }
+      ]
+    },
+    "k2o_ha": {
+      "parameter_name": "Available Potassium (K2O)",
+      "unit": "kg/ha",
+      "test_method": "Neutral 1N NH4OAc method",
+      "classes": [
+        {
+          "rating": "LOW",
+          "boundary_condition": "k2o < 125.0",
+          "min_val": 0.0,
+          "max_val": 125.0,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "MEDIUM",
+          "boundary_condition": "125.0 <= k2o <= 300.0",
+          "min_val": 125.0,
+          "max_val": 300.0,
+          "inclusive_min": true,
+          "inclusive_max": true,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "HIGH",
+          "boundary_condition": "k2o > 300.0",
+          "min_val": 300.0,
+          "max_val": 9999.0,
+          "inclusive_min": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        }
+      ]
+    },
+    "k2o_acre": {
+      "parameter_name": "Available Potassium (K2O)",
+      "unit": "kg/acre",
+      "test_method": "Neutral 1N NH4OAc method (Derived Acre equivalent)",
+      "classes": [
+        {
+          "rating": "LOW",
+          "boundary_condition": "k2o < 50.6",
+          "min_val": 0.0,
+          "max_val": 50.6,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "DERIVED_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "DERIVED_CONVERSION"
+          }
+        },
+        {
+          "rating": "MEDIUM",
+          "boundary_condition": "50.6 <= k2o <= 121.4",
+          "min_val": 50.6,
+          "max_val": 121.4,
+          "inclusive_min": true,
+          "inclusive_max": true,
+          "provenance": {
+            "source_type": "DERIVED_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "DERIVED_CONVERSION"
+          }
+        },
+        {
+          "rating": "HIGH",
+          "boundary_condition": "k2o > 121.4",
+          "min_val": 121.4,
+          "max_val": 9999.0,
+          "inclusive_min": false,
+          "provenance": {
+            "source_type": "DERIVED_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "DERIVED_CONVERSION"
+          }
+        }
+      ]
+    },
+    "s": {
+      "parameter_name": "Available Sulfur (S)",
+      "unit": "kg/ha",
+      "test_method": "0.15% CaCl2 extractable",
+      "classes": [
+        {
+          "rating": "DEFICIENT",
+          "boundary_condition": "s < 20.0",
+          "min_val": 0.0,
+          "max_val": 20.0,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "MEDIUM",
+          "boundary_condition": "20.0 <= s <= 40.0",
+          "min_val": 20.0,
+          "max_val": 40.0,
+          "inclusive_min": true,
+          "inclusive_max": true,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "HIGH",
+          "boundary_condition": "s > 40.0",
+          "min_val": 40.0,
+          "max_val": 9999.0,
+          "inclusive_min": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        }
+      ]
+    },
+    "zn": {
+      "parameter_name": "Available Zinc (Zn)",
+      "unit": "ppm",
+      "test_method": "DTPA extractable",
+      "classes": [
+        {
+          "rating": "DEFICIENT",
+          "boundary_condition": "zn < 0.60",
+          "min_val": 0.0,
+          "max_val": 0.60,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "MEDIUM",
+          "boundary_condition": "0.60 <= zn <= 1.20",
+          "min_val": 0.60,
+          "max_val": 1.20,
+          "inclusive_min": true,
+          "inclusive_max": true,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "HIGH",
+          "boundary_condition": "zn > 1.20",
+          "min_val": 1.20,
+          "max_val": 999.0,
+          "inclusive_min": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        }
+      ]
+    },
+    "fe": {
+      "parameter_name": "Available Iron (Fe)",
+      "unit": "ppm",
+      "test_method": "DTPA extractable",
+      "classes": [
+        {
+          "rating": "DEFICIENT",
+          "boundary_condition": "fe < 4.50",
+          "min_val": 0.0,
+          "max_val": 4.50,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "MEDIUM",
+          "boundary_condition": "4.50 <= fe <= 9.00",
+          "min_val": 4.50,
+          "max_val": 9.00,
+          "inclusive_min": true,
+          "inclusive_max": true,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "HIGH",
+          "boundary_condition": "fe > 9.00",
+          "min_val": 9.00,
+          "max_val": 999.0,
+          "inclusive_min": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        }
+      ]
+    },
+    "b": {
+      "parameter_name": "Available Boron (B)",
+      "unit": "ppm",
+      "test_method": "Hot water soluble",
+      "classes": [
+        {
+          "rating": "DEFICIENT",
+          "boundary_condition": "b < 0.50",
+          "min_val": 0.0,
+          "max_val": 0.50,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "MEDIUM",
+          "boundary_condition": "0.50 <= b <= 1.00",
+          "min_val": 0.50,
+          "max_val": 1.00,
+          "inclusive_min": true,
+          "inclusive_max": true,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "HIGH",
+          "boundary_condition": "b > 1.00",
+          "min_val": 1.00,
+          "max_val": 999.0,
+          "inclusive_min": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        }
+      ]
+    },
+    "mn": {
+      "parameter_name": "Available Manganese (Mn)",
+      "unit": "ppm",
+      "test_method": "DTPA extractable",
+      "classes": [
+        {
+          "rating": "DEFICIENT",
+          "boundary_condition": "mn < 2.00",
+          "min_val": 0.0,
+          "max_val": 2.00,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "SUFFICIENT",
+          "boundary_condition": "mn >= 2.00",
+          "min_val": 2.00,
+          "max_val": 999.0,
+          "inclusive_min": true,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        }
+      ]
+    },
+    "cu": {
+      "parameter_name": "Available Copper (Cu)",
+      "unit": "ppm",
+      "test_method": "DTPA extractable",
+      "classes": [
+        {
+          "rating": "DEFICIENT",
+          "boundary_condition": "cu < 0.20",
+          "min_val": 0.0,
+          "max_val": 0.20,
+          "inclusive_max": false,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        },
+        {
+          "rating": "SUFFICIENT",
+          "boundary_condition": "cu >= 0.20",
+          "min_val": 0.20,
+          "max_val": 999.0,
+          "inclusive_min": true,
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 8,
+            "book_page": 285,
+            "pdf_page": 158,
+            "text_classification": "NORMALIZED_PRIMARY"
+          }
+        }
+      ]
+    }
+  }
+}

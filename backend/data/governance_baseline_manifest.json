@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0.0",
+  "manifest_type": "PRODUCTION_GOVERNANCE_BASELINE_FREEZE",
+  "created_at": "2026-10-06T21:14:00+05:30",
+  "governing_authority": "University of Agricultural Sciences (UAS) Dharwad Package of Practices (2014)",
+  "regression_baseline": {
+    "total_passing_tests": 492,
+    "total_failing_tests": 0,
+    "regression_status": "100_PERCENT_PASSING_GREEN"
+  },
+  "source_manifest": {
+    "source_document": "UAS_DHARWAD_POP_2014",
+    "full_title": "ಕೃಷಿ ತಾಂತ್ರಿಕತೆಗಳ ಕೈಪಿಡಿ (Package of Practices for High Yields)",
+    "publisher": "Directorate of Extension, UAS Dharwad",
+    "verified_chapters": [
+      {
+        "chapter_number": 1,
+        "title_kannada": "ಬೆಳೆಗಳ ಉತ್ಪಾದನಾ ತಾಂತ್ರಿಕತೆಗಳು",
+        "title_english": "Crop Production Technologies",
+        "book_pages": "1-277",
+        "pdf_pages": "1-154",
+        "system_usage": "Base RDF Catalog (NPK kg/ha & FYM t/ha) across all supported field crops",
+        "verification_status": "VERIFIED_PRIMARY"
+      },
+      {
+        "chapter_number": 7,
+        "title_kannada": "ಹನಿ ನೀರಾವರಿ ಪದ್ಧತಿ (ಗಂಗಾವತಿ)",
+        "title_english": "Drip Irrigation System (ARS Gangavati)",
+        "book_pages": "278-282",
+        "pdf_pages": "155-157",
+        "system_usage": "ARS Gangavati empirical research benchmarks and general micro-irrigation engineering principles",
+        "verification_status": "VERIFIED_PRIMARY_WITH_GEOGRAPHIC_ISOLATION"
+      },
+      {
+        "chapter_number": 8,
+        "title_kannada": "ಮಣ್ಣಿನ ಫಲವತ್ತತೆ ಮತ್ತು ಪೋಷಕಾಂಶಗಳ ನಿರ್ವಹಣೆ",
+        "title_english": "Soil Fertility & Nutrient Management",
+        "book_pages": "283-288",
+        "pdf_pages": "158-161",
+        "system_usage": "Soil fertility rating bins (N, P2O5, K2O, S, Zn, Fe, Mn, Cu, B, OC, pH, EC) & Sujala protocols",
+        "verification_status": "VERIFIED_PRIMARY"
+      },
+      {
+        "chapter_number": 9,
+        "title_kannada": "ರಸಗೊಬ್ಬರಗಳ ಗ್ರೇಡ್‌ಗಳು ಮತ್ತು ಪೋಷಕಾಂಶಗಳ ಪ್ರಮಾಣ",
+        "title_english": "Fertilizer Grades and Nutrient Composition",
+        "book_pages": "289-290",
+        "pdf_pages": "162",
+        "system_usage": "Strict 9-grade commercial fertilizer composition whitelist",
+        "verification_status": "VERIFIED_PRIMARY"
+      },
+      {
+        "chapter_number": 10,
+        "title_kannada": "ಕಳೆ ನಿರ್ವಹಣೆ",
+        "title_english": "Weed Management",
+        "book_pages": "291-304",
+        "pdf_pages": "163-169",
+        "system_usage": "Disaggregated 23-crop chemical and cultural weed management rule catalog",
+        "verification_status": "VERIFIED_PRIMARY"
+      },
+      {
+        "chapter_number": 11,
+        "title_kannada": "ರಸಗೊಬ್ಬರಗಳು, ಕೀಟನಾಶಕಗಳು ಮತ್ತು ಶಿಲೀಂಧ್ರನಾಶಕಗಳ ಹೊಂದಾಣಿಕೆ",
+        "title_english": "Compatibility of Fertilizers, Pesticides and Fungicides",
+        "book_pages": "305-308",
+        "pdf_pages": "169-171",
+        "system_usage": "Cross-input chemical compatibility matrix and biological seed treatment sequencing guard",
+        "verification_status": "VERIFIED_PRIMARY"
+      }
+    ]
+  },
+  "geographic_invariants": [
+    {
+      "invariant_id": "GEO_INV_01_GANGAVATI_TO_GADAG_PROHIBITION",
+      "rule": "ARS Gangavati empirical runtime schedules are reference-only and must never be presented as active Gadag irrigation prescriptions unless a UAS source explicitly establishes Gadag applicability.",
+      "enforcement": "Stage 8 Dynamic ETc engine remains authoritative for Gadag farm scheduling using real-time local weather and soil water-retention scaling."
+    }
+  ],
+  "scope_taxonomy": {
+    "GENERAL_UAS_GUIDANCE": "Universal agronomic, hydraulic, or fertigation principles published in UAS PoP for broad regional application.",
+    "ARS_GANGAVATI_REFERENCE": "Station-specific empirical schedules, emitter geometry, and experimental trials from ARS Gangavati. Informational/reference only.",
+    "GADAG_ACTIVE_ENGINE": "Dynamic Stage 8 Irrigation Engine computing real-time water deficit from Gadag weather, soil texture AWC, and stage-wise Kc.",
+    "DERIVED": "Explicit mathematical conversions (ha <-> acre), plot-size scalings, and mathematical linear-algebra combinations."
+  },
+  "status_taxonomies": {
+    "governance_status": [
+      "VERIFIED_PRIMARY",
+      "DERIVED",
+      "ENGINE_OUTPUT",
+      "BLOCKED",
+      "NOT_COVERED"
+    ],
+    "agronomic_status": [
+      "PRIMARY_PRESCRIPTION",
+      "DERIVED_CALCULATION",
+      "REFERENCE_ONLY",
+      "CONDITIONAL",
+      "UNKNOWN"
+    ]
+  },
+  "locked_files_manifest": [
+    {
+      "relative_path": "backend/data/fertilizer_requirements.csv",
+      "sha256": "c983f48f622a8af6d967e8714f1a63b6a50cf160ca87ce79f5a35ea6adbed1ec",
+      "size_bytes": 2275,
+      "module_layer": "Stage 7 Fertilizer Intelligence",
+      "test_suite": "tests/test_fertilizer_engine_uas.py"
+    },
+    {
+      "relative_path": "backend/data/fertilizer_application_rules.json",
+      "sha256": "a9dce1eef3394039c311ac3149bff02775dda8ff0786d26f0a612bccd1a7599d",
+      "size_bytes": 15986,
+      "module_layer": "Stage 7 Fertilizer Intelligence",
+      "test_suite": "tests/test_fertilizer_engine_uas.py"
+    },
+    {
+      "relative_path": "backend/data/organic_management_rules.json",
+      "sha256": "7e013782ef4caf578d8e0c304de4da93b665cee1148364ea0057d40337450107",
+      "size_bytes": 9599,
+      "module_layer": "Stage 7 Fertilizer Intelligence",
+      "test_suite": "tests/test_fertilizer_engine_uas.py"
+    },
+    {
+      "relative_path": "backend/data/fertilizer_compatibility_rules.json",
+      "sha256": "a21ebd033c29c8edbbb66e4954ec55484e1809a5ae14bd9d8f2202df8fb3b41a",
+      "size_bytes": 4345,
+      "module_layer": "Chapter 11 Compatibility Guard",
+      "test_suite": "tests/test_compatibility_guard.py"
+    },
+    {
+      "relative_path": "backend/data/weed_management_rules.json",
+      "sha256": "fad30ab522febebf8ecdc72ac12820f30aa5f5086280be1ad2d479812c251087",
+      "size_bytes": 42424,
+      "module_layer": "Chapter 10 Weed Intelligence",
+      "test_suite": "tests/test_weed_intelligence.py"
+    },
+    {
+      "relative_path": "backend/data/soil_classification_rules.json",
+      "sha256": "e915e17ebb4b46ba5c040e9896dbfe0d8d8b0fb0eb0910663c8826936e79c7de",
+      "size_bytes": 23336,
+      "module_layer": "Chapter 8 Soil Health Classifier",
+      "test_suite": "tests/test_soil.py"
+    },
+    {
+      "relative_path": "backend/modules/fertilizer_service_uas.py",
+      "sha256": "847831bd34cc2218a1ca4576128d584fa2ef9848938edeb75461b2ec73e810d7",
+      "size_bytes": 33168,
+      "module_layer": "Stage 7 Fertilizer Intelligence",
+      "test_suite": "tests/test_fertilizer_engine_uas.py"
+    },
+    {
+      "relative_path": "backend/modules/fertilizer_substitution.py",
+      "sha256": "a52d73e46921b79a86aeac84415509c347d6fad6bcba608dab50595f058d3e52",
+      "size_bytes": 15345,
+      "module_layer": "Stage 7 Fertilizer Substitution",
+      "test_suite": "tests/test_fertilizer_substitution.py"
+    },
+    {
+      "relative_path": "backend/modules/soil_intelligence.py",
+      "sha256": "aed93fd2b5dbd77dd6f7259e6c22e9fe7f4a497c9d58e670e1dd705c2a77f691",
+      "size_bytes": 10920,
+      "module_layer": "Chapter 8 Soil Health Classifier",
+      "test_suite": "tests/test_soil.py"
+    },
+    {
+      "relative_path": "backend/modules/weed_intelligence.py",
+      "sha256": "ed59c387f2922ef34b1568abaa387b0ccc4c7372694ab8e174af82df4c1bb0a2",
+      "size_bytes": 12084,
+      "module_layer": "Chapter 10 Weed Intelligence",
+      "test_suite": "tests/test_weed_intelligence.py"
+    },
+    {
+      "relative_path": "backend/modules/compatibility_guard.py",
+      "sha256": "aa500e1de578da0be311856586d36442112e27e9df553c3dd1464f7a3a235401",
+      "size_bytes": 9047,
+      "module_layer": "Chapter 11 Compatibility Guard",
+      "test_suite": "tests/test_compatibility_guard.py"
+    },
+    {
+      "relative_path": "backend/modules/irrigation_intelligence.py",
+      "sha256": "624418e7ecc9ee21c05dbd0636bf4024df0691aed5831fa2144ef7539cb061a8",
+      "size_bytes": 30696,
+      "module_layer": "Stage 8 Irrigation Intelligence",
+      "test_suite": "tests/test_irrigation.py"
+    },
+    {
+      "relative_path": "tests/test_fertilizer_engine_uas.py",
+      "sha256": "cf79e7c0d3e753549c6ec3eef55078cf0af7b936044e526273ede95159528e10",
+      "size_bytes": 17924,
+      "module_layer": "Stage 7 Test Suite",
+      "test_suite": "tests/test_fertilizer_engine_uas.py"
+    },
+    {
+      "relative_path": "tests/test_fertilizer_substitution.py",
+      "sha256": "c3d1dc7e8b7705265d6bf81236434419975730b61bb32ad193fcba4d0fb451d0",
+      "size_bytes": 10141,
+      "module_layer": "Stage 7 Test Suite",
+      "test_suite": "tests/test_fertilizer_substitution.py"
+    },
+    {
+      "relative_path": "tests/test_soil.py",
+      "sha256": "ebf51ad114a553660ed60878984e9c4848e9dc8185947060bf9c26a1b97d215f",
+      "size_bytes": 22972,
+      "module_layer": "Chapter 8 Test Suite",
+      "test_suite": "tests/test_soil.py"
+    },
+    {
+      "relative_path": "tests/test_weed_intelligence.py",
+      "sha256": "3773e43a3662e51c3214bbbf43284c9ca1b86f298a559e6a4c44b7b7cfc5fa67",
+      "size_bytes": 7703,
+      "module_layer": "Chapter 10 Test Suite",
+      "test_suite": "tests/test_weed_intelligence.py"
+    },
+    {
+      "relative_path": "tests/test_compatibility_guard.py",
+      "sha256": "97d2e14bd6a807f2efbd8dc2a9b518b370d85e9eb42e50fe4405c11aabfc2d70",
+      "size_bytes": 6019,
+      "module_layer": "Chapter 11 Test Suite",
+      "test_suite": "tests/test_compatibility_guard.py"
+    },
+    {
+      "relative_path": "tests/test_irrigation.py",
+      "sha256": "4b7d16fbc37956050e09b3ff5a67255b4d706aaf9d0b034d3117c72e4e479e10",
+      "size_bytes": 23197,
+      "module_layer": "Stage 8 Test Suite",
+      "test_suite": "tests/test_irrigation.py"
+    }
+  ]
+}

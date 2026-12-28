@@ -1,0 +1,1332 @@
+{
+  "catalog_metadata": {
+    "schema_version": "1.1.0",
+    "catalog_name": "UAS Dharwad Field Crop Harvest & Maturity Evidence Catalog",
+    "source_authority": "University of Agricultural Sciences, Dharwad - Package of Practices (2014)",
+    "source_scope": "Chapter 1: Field Crop Production Technologies (Book pp. 1-277 / PDF pp. 1-154)",
+    "workflow_status": "FROZEN",
+    "total_supported_crops": 15,
+    "S12_ACTIVE_VARIETAL_DURATION_RECORDS": 33,
+    "S12_CANDIDATE_VARIETY_RECORDS": 12,
+    "total_active_audited_claims": 121,
+    "classification_standards": {
+      "primary": "AUTHENTICATED_PRIMARY",
+      "derived": "DERIVED",
+      "model_output": "MODEL_OUTPUT",
+      "risk_signal": "ENGINE_RISK_SIGNAL",
+      "missing": "NOT_SPECIFIED_IN_SOURCE",
+      "unsupported": "NOT_COVERED"
+    }
+  },
+  "crops": {
+    "bengal_gram": {
+      "crop_id": "bengal_gram",
+      "crop_name": "Bengal Gram / Chickpea",
+      "kannada_name": "ಕಡಲೆ",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "90-105 days",
+          "min_days": 90,
+          "max_days": 105,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 63,
+          "pdf_page": 39,
+          "source_text_kannada": "ಬೆಳೆಯ ಅವಧಿ 90 ರಿಂದ 105 ದಿನಗಳು (ತಳಿಗಳ ಆಧಾರದ ಮೇಲೆ)."
+        },
+        "varietal_durations": [
+          {
+            "variety": "JG-11",
+            "duration_days": "95-100",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 51,
+            "pdf_page": 29,
+            "source_text_kannada": "ಜೆ.ಜಿ-11: 95-100 ದಿನಗಳ ಅವಧಿ, ಹೆಕ್ಟೇರಿಗೆ 18-22 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ, ಸೊರಗು ರೋಗ ನಿರೋಧಕ."
+          },
+          {
+            "variety": "BGD-103",
+            "duration_days": "90-95",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 51,
+            "pdf_page": 29,
+            "source_text_kannada": "ಬಿ.ಜಿ.ಡಿ-103: 90-95 ದಿನಗಳ ಅವಧಿ, ಹೆಕ್ಟೇರಿಗೆ 20-25 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          },
+          {
+            "variety": "Annigeri-1 (A-1)",
+            "duration_days": "90-95",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 51,
+            "pdf_page": 29,
+            "source_text_kannada": "ಅಣ್ಣಿಗೇರಿ-1: 90-95 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 15-18 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ ಸಾಮರ್ಥ್ಯ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "bg_mat_01",
+          "indicator_type": "FOLIAGE_SENESCENCE",
+          "description_en": "Leaves turn yellow, dry, and begin dropping from plants.",
+          "description_kn": "ಗಿಡದ ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಒಣಗಿ ಉದುರಲು ಪ್ರಾರಂಭಿಸುತ್ತವೆ.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 68,
+          "pdf_page": 42,
+          "source_text_kannada": "ಬೆಳೆಯು ಮಾಗಿದಾಗ ಎಲೆಗಳು ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಉದುರುತ್ತವೆ."
+        },
+        {
+          "indicator_id": "bg_mat_02",
+          "indicator_type": "POD_DESICCATION_COLOR",
+          "description_en": "Pods turn straw-brown to yellowish-brown and dry completely.",
+          "description_kn": "ಕಾಯಿಗಳು ಒಣಗಿ ಕಂದು/ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗುತ್ತವೆ.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 68,
+          "pdf_page": 42,
+          "source_text_kannada": "ಕಾಯಿಗಳು ಒಣಗಿ ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿದಾಗ ಕೊಯ್ಲು ಮಾಡಬೇಕು."
+        },
+        {
+          "indicator_id": "bg_mat_03",
+          "indicator_type": "PHYSICAL_SEED_SOUND",
+          "description_en": "Grains rattle inside pods upon gentle shaking.",
+          "description_kn": "ಕಾಯಿಯನ್ನು ಅಲುಗಾಡಿಸಿದಾಗ ಒಳಗಿನ ಕಾಳುಗಳು ಗಟ್ಟಿಯಾಗಿ ಸದ್ದು ಮಾಡುತ್ತವೆ.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 68,
+          "pdf_page": 42,
+          "source_text_kannada": "ಕಾಯಿಗಳನ್ನು ಅಲುಗಾಡಿಸಿದಾಗ ಕಾಳುಗಳ ಸದ್ದು ಬರುವಂತಿರಬೇಕು."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 68,
+        "pdf_page": 42,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ಕೊಯ್ಲಿನ ಸಮಯದ ತೇವಾಂಶ ಶೇಕಡಾವಾರು ಮೂಲದಲ್ಲಿ ನಮೂದಿಸಿಲ್ಲ; ಭೌತಿಕ ಲಕ್ಷಣಗಳನ್ನು ನೀಡಲಾಗಿದೆ)."
+      },
+      "safe_storage_moisture": {
+        "value": "9-10%",
+        "min_pct": 9.0,
+        "max_pct": 10.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 68,
+        "pdf_page": 42,
+        "source_text_kannada": "ಕಾಳುಗಳನ್ನು ಚೆನ್ನಾಗಿ ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಿ (ಶೇ. 9-10 ತೇವಾಂಶ) ಶೇಖರಿಸಿಡಬೇಕು."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "bg_ph_01",
+          "practice_type": "SUN_DRYING",
+          "description_en": "Thresh plants and sun dry seeds on clean tarpaulins before storage.",
+          "description_kn": "ಗಿಡಗಳನ್ನು ಕಟಾವು ಮಾಡಿ ಬಡಿದು ಕಾಳು ಬೇರ್ಪಡಿಸಿ, ಸ್ವಚ್ಛವಾದ ತಾಡಪಾಲಿನ ಮೇಲೆ ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 68,
+          "pdf_page": 42,
+          "source_text_kannada": "ಗಿಡಗಳನ್ನು ಕಿತ್ತು ಒಕ್ಕಣೆ ಮಾಡಿ ಕಾಳುಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಬೇಕು."
+        },
+        {
+          "practice_id": "bg_ph_02",
+          "practice_type": "STORAGE_PEST_PROTECTION",
+          "description_en": "Mix with neem oil to protect grains against storage bruchid beetle infestation.",
+          "description_kn": "ಶೇಖರಣೆಯಲ್ಲಿ ಕಡಲೆ ಕಾಳು ಕೊರೆಯುವ ಮೂಕ ಹುಳುಗಳ (ಬ್ರೂಕಿಡ್) ನಿಯಂತ್ರಣಕ್ಕಾಗಿ ಬೇವಿನ ಎಣ್ಣೆ ಮಿಶ್ರಣ ಮಾಡಿ ಶೇಖರಿಸುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 69,
+          "pdf_page": 42,
+          "source_text_kannada": "ಶೇಖರಣಾ ಕೀಟಗಳ (ಬ್ರೂಕಿಡ್) ಹಾವಳಿ ತಪ್ಪಿಸಲು ಬೇವಿನ ಎಣ್ಣೆ ಮಿಶ್ರಣ ಮಾಡಿ ಶೇಖರಿಸುವುದು."
+        }
+      ]
+    },
+    "rabi_jowar": {
+      "crop_id": "rabi_jowar",
+      "crop_name": "Rabi Jowar / Sorghum",
+      "kannada_name": "ಹಿಂಗಾರಿ ಜೋಳ",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "120-135 days",
+          "min_days": 120,
+          "max_days": 135,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 26,
+          "pdf_page": 16,
+          "source_text_kannada": "ರಬಿ ಜೋಳದ ತಳಿಗಳ ಅವಧಿ 120 ರಿಂದ 135 ದಿನಗಳು."
+        },
+        "varietal_durations": [
+          {
+            "variety": "M 35-1 (Maldandi)",
+            "duration_days": "120-125",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 11,
+            "pdf_page": 8,
+            "source_text_kannada": "ಎಂ 35-1 (ಮಾಲ್ದಂಡಿ): 120-125 ದಿನಗಳ ಅವಧಿ, ಹೆಕ್ಟೇರಿಗೆ 15-20 ಕ್ವಿಂಟಾಲ್ ಕಾಳು."
+          },
+          {
+            "variety": "CSV-216R",
+            "duration_days": "120-125",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 11,
+            "pdf_page": 8,
+            "source_text_kannada": "ಸಿ.ಎಸ್.ವಿ-216ಆರ್: ಹೆಕ್ಟೇರಿಗೆ 20-25 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ, ಬರ ನಿರೋಧಕ ತಳಿ."
+          },
+          {
+            "variety": "DSV-4",
+            "duration_days": "115-120",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 11,
+            "pdf_page": 8,
+            "source_text_kannada": "ಡಿ.ಎಸ್.ವಿ-4: 115-120 ದಿನಗಳು, ಬೇಗ ಬಲಿಯುವ ತಳಿ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "rj_mat_01",
+          "indicator_type": "BLACK_LAYER_FORMATION",
+          "description_en": "Formation of a dark black layer/spot at the base of the grain attachment point.",
+          "description_kn": "ಕಾಳಿನ ಬುಡದಲ್ಲಿ ಕಪ್ಪು ಪದರ (Black layer) ಉಂಟಾಗುವುದು ದೈಹಿಕ ಪಕ್ವತೆಯ ಮುಖ್ಯ ಲಕ್ಷಣ.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 32,
+          "pdf_page": 20,
+          "source_text_kannada": "ಕಾಳಿನ ಬುಡದಲ್ಲಿ ಕಪ್ಪು ಚುಕ್ಕೆ/ಪದರ ಕಾಣಿಸಿಕೊಂಡಾಗ ಕಾಳು ಪಕ್ವಗೊಂಡಿದೆ ಎಂದರ್ಥ."
+        },
+        {
+          "indicator_id": "rj_mat_02",
+          "indicator_type": "EARHEAD_DRYING",
+          "description_en": "Earheads turn yellowish-brown and grains become hard.",
+          "description_kn": "ತೆನೆಗಳು ಒಣಗಿ ಹಳದಿ-ಕಂದು ಬಣ್ಣಕ್ಕೆ ಬಂದು ಕಾಳು ಗಟ್ಟಿಯಾಗುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 32,
+          "pdf_page": 20,
+          "source_text_kannada": "ತೆನೆಗಳು ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಕಾಳು ಗಟ್ಟಿಯಾದಾಗ ಕಟಾವು ಮಾಡಬೇಕು."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 32,
+        "pdf_page": 20,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ಕೊಯ್ಲಿನ ಸಮಯದಲ್ಲಿ ಕಪ್ಪು ಪದರ ಮತ್ತು ಕಾಳಿನ ಗಡಸುತನವನ್ನು ಉಲ್ಲೇಖಿಸಲಾಗಿದೆ)."
+      },
+      "safe_storage_moisture": {
+        "value": "10-12%",
+        "min_pct": 10.0,
+        "max_pct": 12.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 33,
+        "pdf_page": 20,
+        "source_text_kannada": "ಕಾಳುಗಳನ್ನು ಬಿಸಿಲಿನಲ್ಲಿ ಚೆನ್ನಾಗಿ ಒಣಗಿಸಿ (ಶೇ. 10-12 ತೇವಾಂಶ) ಶೇಖರಿಸಿಡಬೇಕು."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "rj_ph_01",
+          "practice_type": "EARHEAD_THRESHING",
+          "description_en": "Cut earheads separately, dry on clean threshing floor, and thresh mechanically or by beating.",
+          "description_kn": "ತೆನೆಗಳನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಕತ್ತರಿಸಿ, ಕಣದಲ್ಲಿ ಒಣಗಿಸಿ ಒಕ್ಕಣೆ ಮಾಡುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 32,
+          "pdf_page": 20,
+          "source_text_kannada": "ತೆನೆಗಳನ್ನು ಕತ್ತರಿಸಿ ಒಣಗಿಸಿ ಒಕ್ಕಣೆ ಯಂತ್ರ ಅಥವಾ ಬಡಿದು ಕಾಳು ಬೇರ್ಪಡಿಸುವುದು."
+        },
+        {
+          "practice_id": "rj_ph_02",
+          "practice_type": "FODDER_STAKING",
+          "description_en": "Harvest and cure stalks (kadbi) immediately for quality animal fodder.",
+          "description_kn": "ತೆನೆ ಕಟಾವಿನ ನಂತರ ಕಡ್ಡಿಗಳನ್ನು (ಕಡಬಿ) ಕೂಡಲೇ ಕತ್ತರಿಸಿ ಒಣಗಿಸಿ ಮೇವಿಗಾಗಿ ಬಣವೆ ಹಾಕುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 33,
+          "pdf_page": 20,
+          "source_text_kannada": "ತೆನೆ ಕೊಯ್ದ ನಂತರ ಜೋಳದ ಕಡ್ಡಿಯನ್ನು ಕತ್ತರಿಸಿ ಒಣಗಿಸಿ ಮೇವಿಗಾಗಿ ಬಣವೆ ಹಾಕುವುದು."
+        }
+      ]
+    },
+    "groundnut": {
+      "crop_id": "groundnut",
+      "crop_name": "Groundnut / Peanut",
+      "kannada_name": "ಶೇಂಗಾ",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "100-115 days",
+          "min_days": 100,
+          "max_days": 115,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 90,
+          "pdf_page": 53,
+          "source_text_kannada": "ಶೇಂಗಾ ಬೆಳೆಯ ಸಾಮಾನ್ಯ ಅವಧಿ 100 ರಿಂದ 115 ದಿನಗಳು."
+        },
+        "varietal_durations": [
+          {
+            "variety": "GPBD-4",
+            "duration_days": "105-110",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 71,
+            "pdf_page": 41,
+            "source_text_kannada": "ಜಿ.ಪಿ.ಬಿ.ಡಿ-4: 105-110 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 25-30 ಕ್ವಿಂಟಾಲ್, ತುಕ್ಕು ಮತ್ತು ಟಿಕ್ಕಾ ರೋಗ ನಿರೋಧಕ."
+          },
+          {
+            "variety": "TMV-2",
+            "duration_days": "100-105",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 71,
+            "pdf_page": 41,
+            "source_text_kannada": "ಟಿ.ಎಂ.ವಿ-2: 100-105 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 15-20 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          },
+          {
+            "variety": "DH-86",
+            "duration_days": "110-115",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 71,
+            "pdf_page": 41,
+            "source_text_kannada": "ಡಿ.ಎಚ್-86: 110-115 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 22-26 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "gn_mat_01",
+          "indicator_type": "FOLIAGE_YELLOWING",
+          "description_en": "Lower leaves turn yellow, dry, and drop off.",
+          "description_kn": "ಗಿಡದ ಕೆಳಗಿನ ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಒಣಗಿ ಉದುರುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 96,
+          "pdf_page": 56,
+          "source_text_kannada": "ಗಿಡದ ಕೆಳಗಿನ ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಒಣಗಿ ಉದುರಲಾರಂಭಿಸಿದಾಗ ಬೆಳೆ ಮಾಗಿದ ಲಕ್ಷಣ."
+        },
+        {
+          "indicator_id": "gn_mat_02",
+          "indicator_type": "INNER_SHELL_DARKENING",
+          "description_en": "Inner surface of the pod shell develops a dark brown to blackish discoloration.",
+          "description_kn": "ಕಾಯಿಯ ಒಳಗಿನ ಸಿಪ್ಪೆಯ ಭಾಗವು ಕಂದು ಅಥವಾ ಕಪ್ಪು ಬಣ್ಣಕ್ಕೆ ತಿರುಗುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 96,
+          "pdf_page": 56,
+          "source_text_kannada": "ಕಾಯಿಯನ್ನು ಒಡೆದು ನೋಡಿದಾಗ ಒಳಗಿನ ಸಿಪ್ಪೆಯು ಕಪ್ಪು/ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿರುತ್ತದೆ."
+        },
+        {
+          "indicator_id": "gn_mat_03",
+          "indicator_type": "KERNEL_PLUMPNESS_COLOUR",
+          "description_en": "Kernels attain normal varietal color and separate easily from the shell.",
+          "description_kn": "ಬೀಜಗಳು ಪೂರ್ಣ ಪ್ರಮಾಣದಲ್ಲಿ ಬೆಳೆದು ತಳಿಯ ನೈಜ ಬಣ್ಣವನ್ನು ಹೊಂದಿ ಸಿಪ್ಪೆಯಿಂದ ಸುಲಭವಾಗಿ ಬೇರ್ಪಡುತ್ತವೆ.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 96,
+          "pdf_page": 56,
+          "source_text_kannada": "ಬೀಜಗಳು ಪೂರ್ಣ ತುಂಬಿಕೊಂಡು ತಳಿಯ ನೈಜ ಬಣ್ಣ ಪಡೆದುಕೊಂಡಿರುತ್ತವೆ."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 96,
+        "pdf_page": 56,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ಕಾಯಿ ಕೀಳುವ ಪರೀಕ್ಷೆ ಮತ್ತು ಸಿಪ್ಪೆಯ ಕಪ್ಪು ಬಣ್ಣದ ಲಕ್ಷಣ ನೀಡಲಾಗಿದೆ)."
+      },
+      "safe_storage_moisture": {
+        "value": "8-9%",
+        "min_pct": 8.0,
+        "max_pct": 9.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 97,
+        "pdf_page": 57,
+        "source_text_kannada": "ಕಾಯಿಗಳನ್ನು ಚೆನ್ನಾಗಿ ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಿ ಶೇ. 8-9 ತೇವಾಂಶವಿದ್ದಾಗ ಚೀಲಗಳಲ್ಲಿ ತುಂಬಿ ಶೇಖರಿಸಬೇಕು."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "gn_ph_01",
+          "practice_type": "POD_STRIPPING_CURING",
+          "description_en": "Pull plants under favorable soil moisture, strip pods, and sun cure on clean drying floors.",
+          "description_kn": "ಮಣ್ಣಿನಲ್ಲಿ ಹದವಾದ ತೇವಾಂಶವಿದ್ದಾಗ ಗಿಡಗಳನ್ನು ಕಿತ್ತು, ಕಾಯಿಗಳನ್ನು ಬೇರ್ಪಡಿಸಿ ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 96,
+          "pdf_page": 56,
+          "source_text_kannada": "ಕಟಾವಿನ ನಂತರ ಕಾಯಿಗಳನ್ನು ಗಿಡದಿಂದ ಬೇರ್ಪಡಿಸಿ ಸ್ವಚ್ಛವಾದ ಕಣದಲ್ಲಿ ಹರಡಿ ಒಣಗಿಸಬೇಕು."
+        },
+        {
+          "practice_id": "gn_ph_02",
+          "practice_type": "AFLATOXIN_PREVENTION",
+          "description_en": "Avoid stacking wet pods to prevent fungal mold and toxic aflatoxin accumulation.",
+          "description_kn": "ತೇವಾಂಶವಿರುವ ಕಾಯಿಗಳನ್ನು ರಾಶಿ ಹಾಕದೆ ಸರಿಯಾಗಿ ಒಣಗಿಸಿ ಅಫ್ಲಾಟಾಕ್ಸಿನ್ ಶಿಲೀಂಧ್ರ ವಿಷ ತಡೆಯುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 97,
+          "pdf_page": 57,
+          "source_text_kannada": "ಹಸಿ ಕಾಯಿಗಳನ್ನು ರಾಶಿ ಹಾಕದೆ ಸರಿಯಾಗಿ ಒಣಗಿಸಿ ಶೇಖರಿಸುವುದರಿಂದ ಅಫ್ಲಾಟಾಕ್ಸಿನ್ ತಡೆಯಬಹುದು."
+        }
+      ]
+    },
+    "cotton": {
+      "crop_id": "cotton",
+      "crop_name": "Cotton",
+      "kannada_name": "ಹತ್ತಿ",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "150-180 days",
+          "min_days": 150,
+          "max_days": 180,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 140,
+          "pdf_page": 80,
+          "source_text_kannada": "ಹತ್ತಿ ಬೆಳೆಯ ಅವಧಿ 150 ರಿಂದ 180 ದಿನಗಳು."
+        },
+        "varietal_durations": [
+          {
+            "variety": "Sahana",
+            "duration_days": "150-160",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 112,
+            "pdf_page": 63,
+            "source_text_kannada": "ಸಹನಾ: 150-160 ದಿನಗಳ ಅವಧಿ, ಹೆಕ್ಟೇರಿಗೆ 15-20 ಕ್ವಿಂಟಾಲ್ ಹತ್ತಿ ಇಳುವರಿ."
+          },
+          {
+            "variety": "DHH-11",
+            "duration_days": "160-170",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 112,
+            "pdf_page": 63,
+            "source_text_kannada": "ಡಿ.ಎಚ್.ಎಚ್-11: 160-170 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 25-30 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "cot_mat_01",
+          "indicator_type": "BOLL_BURSTING",
+          "description_en": "Mature bolls crack open and fluffy white seed cotton (kapas) becomes fully visible.",
+          "description_kn": "ಬಲಿತ ಕಾಯಿಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಒಡೆದು ಬಿಳಿ ಹತ್ತಿ ಹೊರಬರುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 148,
+          "pdf_page": 84,
+          "source_text_kannada": "ಕಾಯಿಗಳು ಚೆನ್ನಾಗಿ ಒಡೆದು ಹತ್ತಿ ಹೊರಬಂದಾಗ ಬಿಡಿಸಬೇಕು."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 148,
+        "pdf_page": 84,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ಮಂಜು ಕರಗಿದ ನಂತರ ಒಣ ಹವಾಮಾನದಲ್ಲಿ ಬಿಡಿಸಲು ಸೂಚಿಸಲಾಗಿದೆ)."
+      },
+      "safe_storage_moisture": {
+        "value": "8-10%",
+        "min_pct": 8.0,
+        "max_pct": 10.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 149,
+        "pdf_page": 85,
+        "source_text_kannada": "ಬಿಡಿಸಿದ ಹತ್ತಿಯನ್ನು ಒಣಗಿಸಿ (ಶೇ. 8-10 ತೇವಾಂಶ) ಸ್ವಚ್ಛವಾದ ಸ್ಥಳದಲ್ಲಿ ಶೇಖರಿಸಬೇಕು."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "cot_ph_01",
+          "practice_type": "DRY_WEATHER_PICKING",
+          "description_en": "Pick seed cotton after morning dew evaporates; keep stained/damaged cotton strictly separate.",
+          "description_kn": "ಮಂಜು ಕರಗಿದ ಮೇಲೆ ಒಣ ಹವಾಮಾನದಲ್ಲಿ ಹತ್ತಿ ಬಿಡಿಸುವುದು ಮತ್ತು ಕಲೆಯಾದ ಹತ್ತಿಯನ್ನು ಬೇರ್ಪಡಿಸುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 148,
+          "pdf_page": 84,
+          "source_text_kannada": "ಮಂಜು ಕರಗಿದ ಮೇಲೆ ಒಣ ಹವಾಮಾನದಲ್ಲಿ ಹತ್ತಿಯನ್ನು ಬಿಡಿಸಬೇಕು. ಕಲೆಯಾದ ಹತ್ತಿ ಬೇರ್ಪಡಿಸಿ."
+        }
+      ]
+    },
+    "maize": {
+      "crop_id": "maize",
+      "crop_name": "Maize / Corn",
+      "kannada_name": "ಮೆಕ್ಕೆಜೋಳ",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "110-125 days",
+          "min_days": 110,
+          "max_days": 125,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 44,
+          "pdf_page": 27,
+          "source_text_kannada": "ಮೆಕ್ಕೆಜೋಳದ ಅವಧಿ 110 ರಿಂದ 125 ದಿನಗಳು."
+        },
+        "varietal_durations": [
+          {
+            "variety": "DMH-2",
+            "duration_days": "110-115",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 23,
+            "pdf_page": 14,
+            "source_text_kannada": "ಡಿ.ಎಂ.ಎಚ್-2: 110-115 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 65-75 ಕ್ವಿಂಟಾಲ್ ಕಾಳು ಇಳುವರಿ."
+          },
+          {
+            "variety": "NAH-1137",
+            "duration_days": "105-110",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 23,
+            "pdf_page": 14,
+            "source_text_kannada": "ಎನ್.ಎ.ಎಚ್-1137: 105-110 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 60-70 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "mz_mat_01",
+          "indicator_type": "HUSK_DRYING",
+          "description_en": "Outer sheath/husk leaves turn pale yellow to papery straw color and dry up.",
+          "description_kn": "ತೆನೆಯ ಮೇಲಿನ ಸಿಪ್ಪೆಯು ಒಣಗಿ ಬಿಳಿ/ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 52,
+          "pdf_page": 31,
+          "source_text_kannada": "ತೆನೆಯ ಮೇಲಿನ ಸಿಪ್ಪೆಯು ಒಣಗಿ ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ಬಂದಾಗ ಕೊಯ್ಲು ಮಾಡಬೇಕು."
+        },
+        {
+          "indicator_id": "mz_mat_02",
+          "indicator_type": "BLACK_LAYER_AT_KERNEL_TIP",
+          "description_en": "Black layer formation at the tip/base of the kernel where it attaches to cob.",
+          "description_kn": "ಕಾಳಿನ ತುದಿಯಲ್ಲಿ (ಹಿಂಭಾಗದಲ್ಲಿ) ಕಪ್ಪು ಪದರ ಉಂಟಾಗುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 52,
+          "pdf_page": 31,
+          "source_text_kannada": "ಕಾಳಿನ ಬುಡದಲ್ಲಿ ಕಪ್ಪು ಪದರ ಕಾಣಿಸಿಕೊಳ್ಳುವುದು ದೈಹಿಕ ಪಕ್ವತೆಯ ಗುರುತು."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "20-25%",
+        "min_pct": 20.0,
+        "max_pct": 25.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 52,
+        "pdf_page": 31,
+        "source_text_kannada": "ತೆನೆಗಳಲ್ಲಿ ಕಾಳಿನ ತೇವಾಂಶ ಶೇ. 20-25 ರಷ್ಟಿದ್ದಾಗ ಕಟಾವು ಮಾಡಬಹುದು."
+      },
+      "safe_storage_moisture": {
+        "value": "12%",
+        "min_pct": 10.0,
+        "max_pct": 12.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 53,
+        "pdf_page": 32,
+        "source_text_kannada": "ಒಕ್ಕಣೆ ಮಾಡಿದ ನಂತರ ಕಾಳುಗಳನ್ನು ಶೇ. 12 ಕ್ಕಿಂತ ಕಡಿಮೆ ತೇವಾಂಶಕ್ಕೆ ಒಣಗಿಸಿ ಶೇಖರಿಸಬೇಕು."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "mz_ph_01",
+          "practice_type": "COB_DRYING_THRESHING",
+          "description_en": "Dry harvested cobs in sun before mechanical shelling to prevent grain breakage.",
+          "description_kn": "ತೆನೆಗಳನ್ನು ಕಟಾವು ಮಾಡಿದ ನಂತರ ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಿ ಕಾಳು ಬೇರ್ಪಡಿಸುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 52,
+          "pdf_page": 31,
+          "source_text_kannada": "ತೆನೆಗಳನ್ನು ಕಟಾವು ಮಾಡಿದ ನಂತರ ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಿ ಕಾಳು ಬೇರ್ಪಡಿಸುವುದು."
+        }
+      ]
+    },
+    "red_gram": {
+      "crop_id": "red_gram",
+      "crop_name": "Red Gram / Pigeonpea",
+      "kannada_name": "ತೊಗರಿ",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "150-180 days",
+          "min_days": 150,
+          "max_days": 180,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 76,
+          "pdf_page": 46,
+          "source_text_kannada": "ತೊಗರಿ ತಳಿಗಳ ಅವಧಿ 150 ರಿಂದ 180 ದಿನಗಳು."
+        },
+        "varietal_durations": [
+          {
+            "variety": "TS-3R",
+            "duration_days": "145-150",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 43,
+            "pdf_page": 25,
+            "source_text_kannada": "ಟಿ.ಎಸ್-3ಆರ್: 145-150 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 18-22 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ, ಸೊರಗು ರೋಗ ನಿರೋಧಕ."
+          },
+          {
+            "variety": "GRG-152",
+            "duration_days": "160-170",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 43,
+            "pdf_page": 25,
+            "source_text_kannada": "ಜಿ.ಆರ್.ಜಿ-152: 160-170 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 16-20 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "rg_mat_01",
+          "indicator_type": "POD_BROWNING_PERCENTAGE",
+          "description_en": "80-85% of pods turn dark brown or greyish-black and dry.",
+          "description_kn": "ಶೇಕಡಾ 80-85 ರಷ್ಟು ಕಾಯಿಗಳು ಒಣಗಿ ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿದಾಗ.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 82,
+          "pdf_page": 50,
+          "source_text_kannada": "ಶೇ. 80-85 ರಷ್ಟು ಕಾಯಿಗಳು ಒಣಗಿ ಕಂದು ಬಣ್ಣಕ್ಕೆ ಬಂದಾಗ ಗಿಡಗಳನ್ನು ಬುಡ ಸಮೇತ ಕಟಾವು ಮಾಡಬೇಕು."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 82,
+        "pdf_page": 50,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ಶೇ. 80-85 ಕಾಯಿ ಕಂದು ಬಣ್ಣಕ್ಕೆ ಬರುವ ನಿಯಮ ನೀಡಲಾಗಿದೆ)."
+      },
+      "safe_storage_moisture": {
+        "value": "10-11%",
+        "min_pct": 10.0,
+        "max_pct": 11.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 83,
+        "pdf_page": 50,
+        "source_text_kannada": "ಕಾಳುಗಳನ್ನು ಬಿಸಿಲಿನಲ್ಲಿ ಚೆನ್ನಾಗಿ ಒಣಗಿಸಿ (ಶೇ. 10-11 ತೇವಾಂಶ) ಶೇಖರಿಸಿಡುವುದು."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "rg_ph_01",
+          "practice_type": "STACKING_AND_THRESHING",
+          "description_en": "Cut plants at base, tie bundles, sun cure, and thresh by beating or mechanical thresher.",
+          "description_kn": "ಗಿಡಗಳನ್ನು ಕಟಾವು ಮಾಡಿ ಒಣಗಿಸಿ ಬಡಿದು ಕಾಳು ಬೇರ್ಪಡಿಸಿ ಸ್ವಚ್ಛಗೊಳಿಸಬೇಕು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 82,
+          "pdf_page": 50,
+          "source_text_kannada": "ಗಿಡಗಳನ್ನು ಕಟಾವು ಮಾಡಿ ಒಣಗಿಸಿ ಬಡಿದು ಕಾಳು ಬೇರ್ಪಡಿಸಿ ಸ್ವಚ್ಛಗೊಳಿಸಬೇಕು."
+        }
+      ]
+    },
+    "soybean": {
+      "crop_id": "soybean",
+      "crop_name": "Soybean",
+      "kannada_name": "ಸೋಯಾಅವರೆ",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "90-105 days",
+          "min_days": 90,
+          "max_days": 105,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 106,
+          "pdf_page": 63,
+          "source_text_kannada": "ಸೋಯಾಅವರೆ ಬೆಳೆಯ ಅವಧಿ 90 ರಿಂದ 105 ದಿನಗಳು."
+        },
+        "varietal_durations": [
+          {
+            "variety": "DSb-21",
+            "duration_days": "95-100",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 63,
+            "pdf_page": 37,
+            "source_text_kannada": "ಡಿ.ಎಸ್.ಬಿ-21: 95-100 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 25-30 ಕ್ವಿಂಟಾಲ್, ತುಕ್ಕು ರೋಗ ನಿರೋಧಕ ತಳಿ."
+          },
+          {
+            "variety": "JS-335",
+            "duration_days": "95-100",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 63,
+            "pdf_page": 37,
+            "source_text_kannada": "ಜೆ.ಎಸ್-335: 95-100 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 20-25 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "sb_mat_01",
+          "indicator_type": "LEAF_DEFOLIATION_POD_COLOR",
+          "description_en": "Leaves turn yellow and drop off; pods turn golden-yellow to greyish-brown.",
+          "description_kn": "ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಉದುರುತ್ತವೆ ಮತ್ತು ಕಾಯಿಗಳು ಬೂದು/ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗುತ್ತವೆ.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 111,
+          "pdf_page": 66,
+          "source_text_kannada": "ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಉದುರಿ ಕಾಯಿಗಳು ಒಣಗಿ ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿದಾಗ ಕೊಯ್ಲು ಮಾಡಬೇಕು."
+        },
+        {
+          "indicator_id": "sb_mat_02",
+          "indicator_type": "SHATTERING_PREVENTION_PROMPT",
+          "description_en": "Harvest promptly before pods become over-dry to avoid pod shattering losses.",
+          "description_kn": "ಕಾಯಿಗಳು ಅತಿಯಾಗಿ ಒಣಗಿ ಸಿಡಿಯುವುದಕ್ಕಿಂತ ಮುಂಚೆ ಕಟಾವು ಮಾಡುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 111,
+          "pdf_page": 66,
+          "source_text_kannada": "ಕಾಯಿಗಳು ಸಿಡಿಯುವ ಮುನ್ನವೇ ಸಕಾಲದಲ್ಲಿ ಕಟಾವು ಮಾಡುವುದು ಅತ್ಯಗತ್ಯ."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "14-15%",
+        "min_pct": 14.0,
+        "max_pct": 15.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 111,
+        "pdf_page": 66,
+        "source_text_kannada": "ಕಾಳಿನಲ್ಲಿ ಶೇ. 14-15 ತೇವಾಂಶವಿರುವಾಗ ಕಟಾವು ಮಾಡಬೇಕು."
+      },
+      "safe_storage_moisture": {
+        "value": "9-10%",
+        "min_pct": 9.0,
+        "max_pct": 10.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 112,
+        "pdf_page": 66,
+        "source_text_kannada": "ಕಾಳುಗಳನ್ನು ಶೇ. 9-10 ತೇವಾಂಶಕ್ಕೆ ಒಣಗಿಸಿ ಬೀಜದ ಗುಣಮಟ್ಟ ಕಾಪಾಡುವುದು."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "sb_ph_01",
+          "practice_type": "GENTLE_THRESHING",
+          "description_en": "Thresh carefully to prevent seed coat damage and preserve seed germination viability.",
+          "description_kn": "ಒಕ್ಕಣೆ ಮಾಡುವಾಗ ಬೀಜದ ಸಿಪ್ಪೆ ಒಡೆಯದಂತೆ ಎಚ್ಚರವಹಿಸಿ.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 112,
+          "pdf_page": 66,
+          "source_text_kannada": "ಒಕ್ಕಣೆ ಮಾಡುವಾಗ ಬೀಜದ ಸಿಪ್ಪೆ ಒಡೆಯದಂತೆ ಎಚ್ಚರವಹಿಸಿ."
+        }
+      ]
+    },
+    "chilli": {
+      "crop_id": "chilli",
+      "crop_name": "Chilli / Red Pepper",
+      "kannada_name": "ಮೆಣಸಿನಕಾಯಿ",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "150-180 days",
+          "min_days": 150,
+          "max_days": 180,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 196,
+          "pdf_page": 110,
+          "source_text_kannada": "ಮೆಣಸಿನಕಾಯಿ ಬೆಳೆಯ ಅವಧಿ 150 ರಿಂದ 180 ದಿನಗಳು."
+        },
+        "varietal_durations": [
+          {
+            "variety": "Byadagi Dabbi",
+            "duration_days": "160-170",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 178,
+            "pdf_page": 99,
+            "source_text_kannada": "ಬ್ಯಾಡಗಿ ಡಬ್ಬಿ: 160-170 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 12-16 ಕ್ವಿಂಟಾಲ್ ಒಣಮೆಣಸಿನಕಾಯಿ, ಆಕರ್ಷಕ ಕೆಂಪು ಬಣ್ಣ."
+          },
+          {
+            "variety": "Byadagi Kaddi",
+            "duration_days": "150-160",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 178,
+            "pdf_page": 99,
+            "source_text_kannada": "ಬ್ಯಾಡಗಿ ಕಡ್ಡಿ: 150-160 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 15-20 ಕ್ವಿಂಟಾಲ್ ಒಣಮೆಣಸಿನಕಾಯಿ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "ch_mat_01",
+          "indicator_type": "FRUIT_COLOR_MATURITY",
+          "description_en": "Fruits turn fully ripe deep red (for dry red chilli harvest).",
+          "description_kn": "ಕಾಯಿಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಕೆಂಪು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿದಾಗ ಕೀಳುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 204,
+          "pdf_page": 114,
+          "source_text_kannada": "ಒಣ ಮೆಣಸಿನಕಾಯಿಗಾಗಿ ಪೂರ್ಣ ಹಣ್ಣಾದ (ಗಾಢ ಕೆಂಪು) ಕಾಯಿಗಳನ್ನು ಕೀಳಬೇಕು."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 204,
+        "pdf_page": 114,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ಪೂರ್ಣ ಹಣ್ಣಾದ ಗಾಢ ಕೆಂಪು ಕಾಯಿಗಳನ್ನು ಕೀಳಲು ತಿಳಿಸಲಾಗಿದೆ)."
+      },
+      "safe_storage_moisture": {
+        "value": "10%",
+        "min_pct": 8.0,
+        "max_pct": 10.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 205,
+        "pdf_page": 115,
+        "source_text_kannada": "ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಿ ಶೇ. 10 ಕ್ಕಿಂತ ಕಡಿಮೆ ತೇವಾಂಶದಲ್ಲಿ ಶೇಖರಿಸಿಡುವುದು."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "ch_ph_01",
+          "practice_type": "SOLAR_DRYING",
+          "description_en": "Spread picked chillies on clean floor/tarpaulins for sun drying.",
+          "description_kn": "ಕಾಯಿಗಳನ್ನು ಸ್ವಚ್ಛವಾದ ಕಣ ಅಥವಾ ತಾಡಪಾಲಿನ ಮೇಲೆ ಹರಡಿ ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಬೇಕು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 204,
+          "pdf_page": 114,
+          "source_text_kannada": "ಕಾಯಿಗಳನ್ನು ಸ್ವಚ್ಛವಾದ ಕಣ ಅಥವಾ ತಾಡಪಾಲಿನ ಮೇಲೆ ಹರಡಿ ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಬೇಕು."
+        }
+      ]
+    },
+    "onion": {
+      "crop_id": "onion",
+      "crop_name": "Onion",
+      "kannada_name": "ಈರುಳ್ಳಿ",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "120-140 days",
+          "min_days": 120,
+          "max_days": 140,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 216,
+          "pdf_page": 122,
+          "source_text_kannada": "ಈರುಳ್ಳಿ ಬೆಳೆಯ ಅವಧಿ 120 ರಿಂದ 140 ದಿನಗಳು (ನಾಟಿ ನಂತರ 90-100 ದಿನಗಳು)."
+        },
+        "varietal_durations": [
+          {
+            "variety": "Bellary Red",
+            "duration_days": "100-110",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 196,
+            "pdf_page": 110,
+            "source_text_kannada": "ಬಳ್ಳಾರಿ ಕೆಂಪು: 100-110 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 200-250 ಕ್ವಿಂಟಾಲ್ ಗೆಡ್ಡೆ ಇಳುವರಿ."
+          },
+          {
+            "variety": "Arka Kalyan",
+            "duration_days": "110-120",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 196,
+            "pdf_page": 110,
+            "source_text_kannada": "ಅರ್ಕ ಕಲ್ಯಾಣ: 110-120 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 280-350 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "on_mat_01",
+          "indicator_type": "NECK_FALL_PERCENTAGE",
+          "description_en": "50% of plant necks fall over (top-fall) and foliage begins drying.",
+          "description_kn": "ಶೇಕಡಾ 50 ರಷ್ಟು ಗಿಡಗಳ ಕುತ್ತಿಗೆ ಬಾಗಿ (ನೆಲಕ್ಕೆ ಬಿದ್ದಾಗ) ಈರುಳ್ಳಿ ಕೀಳಲು ಯೋಗ್ಯ.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 222,
+          "pdf_page": 125,
+          "source_text_kannada": "ಶೇ. 50 ರಷ್ಟು ಗಿಡಗಳ ಕುತ್ತಿಗೆ ಬಾಗಿದಾಗ (ನೆಲಕ್ಕೆ ಬಿದ್ದಾಗ) ಈರುಳ್ಳಿ ಕೀಳಲು ಯೋಗ್ಯ."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 222,
+        "pdf_page": 125,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ಶೇ. 50 ಕುತ್ತಿಗೆ ಬಾಗುವ ಹಂತವನ್ನು ನಿಗದಿಪಡಿಸಲಾಗಿದೆ)."
+      },
+      "safe_storage_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 223,
+        "pdf_page": 126,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ಗೆಡ್ಡೆಗಳನ್ನು ಒಣಗಿಸಿ ಕುತ್ತಿಗೆ ಒಣಗುವವರೆಗೆ ಹದಗೊಳಿಸುವುದು; ತೇವಾಂಶ ಶೇಕಡಾವಾರು ನಮೂದಿಸಿಲ್ಲ)."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "on_ph_01",
+          "practice_type": "FIELD_AND_SHADE_CURING",
+          "description_en": "Cure bulbs covered with foliage in field for 3-5 days followed by shade curing.",
+          "description_kn": "ಗೆಡ್ಡೆಗಳನ್ನು ಎಲೆಗಳಿಂದ ಮುಚ್ಚಿ 3-5 ದಿನ ಹೊಲದಲ್ಲಿ ನಂತರ ನೆರಳಿನಲ್ಲಿ ಹದಗೊಳಿಸಬೇಕು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 222,
+          "pdf_page": 125,
+          "source_text_kannada": "ಗೆಡ್ಡೆಗಳನ್ನು ಎಲೆಗಳಿಂದ ಮುಚ್ಚಿ 3-5 ದಿನ ಹೊಲದಲ್ಲಿ ನಂತರ ನೆರಳಿನಲ್ಲಿ ಹದಗೊಳಿಸಬೇಕು."
+        },
+        {
+          "practice_id": "on_ph_02",
+          "practice_type": "TOP_CUTTING_AND_VENTILATION",
+          "description_en": "Cut leaves leaving 2-2.5 cm neck; store in well-ventilated structures.",
+          "description_kn": "2-2.5 ಸೆಂ.ಮೀ ಕುತ್ತಿಗೆ ಬಿಟ್ಟು ಎಲೆ ಕತ್ತರಿಸಿ ಉತ್ತಮ ಗಾಳಿಯಾಡುವ ಮಾಳಿಗೆಯಲ್ಲಿ ಶೇಖರಿಸಬೇಕು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 223,
+          "pdf_page": 126,
+          "source_text_kannada": "2-2.5 ಸೆಂ.ಮೀ ಕುತ್ತಿಗೆ ಬಿಟ್ಟು ಎಲೆ ಕತ್ತರಿಸಿ ಉತ್ತಮ ಗಾಳಿಯಾಡುವ ಮಾಳಿಗೆಯಲ್ಲಿ ಶೇಖರಿಸಬೇಕು."
+        }
+      ]
+    },
+    "wheat": {
+      "crop_id": "wheat",
+      "crop_name": "Wheat",
+      "kannada_name": "ಗೋಧಿ",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "100-115 days",
+          "min_days": 100,
+          "max_days": 115,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 2,
+          "pdf_page": 3,
+          "source_text_kannada": "ಗೋಧಿ ಬೆಳೆಯ ಅವಧಿ 100 ರಿಂದ 115 ದಿನಗಳು."
+        },
+        "varietal_durations": [
+          {
+            "variety": "DWR-162",
+            "duration_days": "105-110",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 31,
+            "pdf_page": 18,
+            "source_text_kannada": "ಡಿ.ಡಬ್ಲ್ಯು.ಆರ್-162: 105-110 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 35-40 ಕ್ವಿಂಟಾಲ್ ಕಾಳು ಇಳುವರಿ."
+          },
+          {
+            "variety": "DWR-2006",
+            "duration_days": "105-110",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 31,
+            "pdf_page": 18,
+            "source_text_kannada": "ಡಿ.ಡಬ್ಲ್ಯು.ಆರ್-2006: 105-110 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 38-45 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "wh_mat_01",
+          "indicator_type": "STRAW_YELLOWING_SPIKE_DRYING",
+          "description_en": "Straw and spikes turn golden yellow; grains become hard.",
+          "description_kn": "ಗಿಡಗಳು ಮತ್ತು ತೆನೆಗಳು ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಕಾಳು ಗಟ್ಟಿಯಾದಾಗ ಕಟಾವು ಮಾಡಬೇಕು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 8,
+          "pdf_page": 6,
+          "source_text_kannada": "ಗಿಡಗಳು ಮತ್ತು ತೆನೆಗಳು ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಕಾಳು ಗಟ್ಟಿಯಾದಾಗ ಕಟಾವು ಮಾಡಬೇಕು."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 8,
+        "pdf_page": 6,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ಹಳದಿ ಬಣ್ಣ ಮತ್ತು ಕಾಳಿನ ಗಡಸುತನವನ್ನು ನೀಡಲಾಗಿದೆ)."
+      },
+      "safe_storage_moisture": {
+        "value": "10-12%",
+        "min_pct": 10.0,
+        "max_pct": 12.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 9,
+        "pdf_page": 7,
+        "source_text_kannada": "ಕಾಳುಗಳನ್ನು ಚೆನ್ನಾಗಿ ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಿ (ಶೇ. 10-12 ತೇವಾಂಶ) ಶೇಖರಿಸಿಡುವುದು."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "wh_ph_01",
+          "practice_type": "THRESHING_AND_WINNOWING",
+          "description_en": "Harvest spikes, thresh and winnow to clean grain before bagging.",
+          "description_kn": "ತೆನೆಗಳನ್ನು ಕಟಾವು ಮಾಡಿ ಒಕ್ಕಣೆ ಮಾಡಿ ತೂರಿ ಕಾಳು ಸ್ವಚ್ಛಗೊಳಿಸಬೇಕು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 8,
+          "pdf_page": 6,
+          "source_text_kannada": "ತೆನೆಗಳನ್ನು ಕಟಾವು ಮಾಡಿ ಒಕ್ಕಣೆ ಮಾಡಿ ತೂರಿ ಕಾಳು ಸ್ವಚ್ಛಗೊಳಿಸಬೇಕು."
+        }
+      ]
+    },
+    "sunflower": {
+      "crop_id": "sunflower",
+      "crop_name": "Sunflower",
+      "kannada_name": "ಸೂರ್ಯಕಾಂತಿ",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "85-95 days",
+          "min_days": 85,
+          "max_days": 95,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 118,
+          "pdf_page": 70,
+          "source_text_kannada": "ಸೂರ್ಯಕಾಂತಿ ಬೆಳೆಯ ಅವಧಿ 85 ರಿಂದ 95 ದಿನಗಳು."
+        },
+        "varietal_durations": [
+          {
+            "variety": "KBSH-1",
+            "duration_days": "90-95",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 81,
+            "pdf_page": 46,
+            "source_text_kannada": "ಕೆ.ಬಿ.ಎಸ್.ಎಚ್-1: 90-95 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 18-22 ಕ್ವಿಂಟಾಲ್ ಬೀಜದ ಇಳುವರಿ."
+          },
+          {
+            "variety": "RSFH-130",
+            "duration_days": "85-90",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 81,
+            "pdf_page": 46,
+            "source_text_kannada": "ಆರ್.ಎಸ್.ಎಫ್.ಎಚ್-130: 85-90 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 20-25 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "sf_mat_01",
+          "indicator_type": "CAPITULUM_BACK_YELLOWING",
+          "description_en": "Back side of the flower head (capitulum) turns lemon-yellow to brown and bracts dry.",
+          "description_kn": "ಹೂವಿನ ಹಿಂಭಾಗವು (ತಟ್ಟೆಯ ಹಿಂಭಾಗ) ನಿಂಬೆ ಹಳದಿ ಬಣ್ಣದಿಂದ ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 124,
+          "pdf_page": 73,
+          "source_text_kannada": "ಹೂವಿನ ಹಿಂಭಾಗವು ಹಳದಿಯಿಂದ ಕಂದು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿದಾಗ ಕಟಾವು ಮಾಡಬೇಕು."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 124,
+        "pdf_page": 73,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ಹೂವಿನ ತಟ್ಟೆಯ ಬಣ್ಣ ಬದಲಾವಣೆ ಲಕ್ಷಣ ನೀಡಲಾಗಿದೆ)."
+      },
+      "safe_storage_moisture": {
+        "value": "8-9%",
+        "min_pct": 8.0,
+        "max_pct": 9.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 125,
+        "pdf_page": 74,
+        "source_text_kannada": "ಬೀಜಗಳನ್ನು ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಿ (ಶೇ. 8-9 ತೇವಾಂಶ) ಶೇಖರಿಸಿಡುವುದು."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "sf_ph_01",
+          "practice_type": "HEAD_DRYING_THRESHING",
+          "description_en": "Harvest flower heads, sun dry on floor, and thresh by beating or thresher.",
+          "description_kn": "ಹೂವುಗಳನ್ನು ಕಟಾವು ಮಾಡಿ ಒಣಗಿಸಿ ಕೋಲಿನಿಂದ ಬಡಿದು ಅಥವಾ ಯಂತ್ರದಿಂದ ಒಕ್ಕಣೆ ಮಾಡಬೇಕು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 124,
+          "pdf_page": 73,
+          "source_text_kannada": "ಹೂವುಗಳನ್ನು ಕಟಾವು ಮಾಡಿ ಒಣಗಿಸಿ ಕೋಲಿನಿಂದ ಬಡಿದು ಅಥವಾ ಯಂತ್ರದಿಂದ ಒಕ್ಕಣೆ ಮಾಡಬೇಕು."
+        }
+      ]
+    },
+    "safflower": {
+      "crop_id": "safflower",
+      "crop_name": "Safflower",
+      "kannada_name": "ಕುಸುಬೆ",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "120-135 days",
+          "min_days": 120,
+          "max_days": 135,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 129,
+          "pdf_page": 75,
+          "source_text_kannada": "ಕುಸುಬೆ ಬೆಳೆಯ ಅವಧಿ 120 ರಿಂದ 135 ದಿನಗಳು."
+        },
+        "varietal_durations": [
+          {
+            "variety": "A-1 (Annigeri-1)",
+            "duration_days": "120-125",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 91,
+            "pdf_page": 51,
+            "source_text_kannada": "ಎ-1 (ಅಣ್ಣಿಗೇರಿ-1): 120-125 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 12-16 ಕ್ವಿಂಟಾಲ್ ಬೀಜದ ಇಳುವರಿ."
+          },
+          {
+            "variety": "PBNS-12",
+            "duration_days": "125-130",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 91,
+            "pdf_page": 51,
+            "source_text_kannada": "ಪಿ.ಬಿ.ಎನ್.ಎಸ್-12: 125-130 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 15-20 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "saf_mat_01",
+          "indicator_type": "FOLIAGE_AND_BRACT_DRYING",
+          "description_en": "Leaves, stems, and flower bracts dry up completely and turn straw-yellow/brown.",
+          "description_kn": "ಗಿಡದ ಎಲೆಗಳು ಮತ್ತು ಕಾಯಿಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಒಣಗಿ ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ಬಂದಾಗ ಕೊಯ್ಲು ಮಾಡಬೇಕು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 134,
+          "pdf_page": 78,
+          "source_text_kannada": "ಗಿಡದ ಎಲೆಗಳು ಮತ್ತು ಕಾಯಿಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಒಣಗಿ ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ಬಂದಾಗ ಕೊಯ್ಲು ಮಾಡಬೇಕು."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 134,
+        "pdf_page": 78,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ಮುಳ್ಳಿನ ಬಾಧೆ ತಪ್ಪಿಸಲು ಮುಂಜಾನೆ ಕೊಯ್ಲಿಗೆ ಸೂಚಿಸಲಾಗಿದೆ)."
+      },
+      "safe_storage_moisture": {
+        "value": "8-9%",
+        "min_pct": 8.0,
+        "max_pct": 9.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 135,
+        "pdf_page": 78,
+        "source_text_kannada": "ಕಾಳುಗಳನ್ನು ಚೆನ್ನಾಗಿ ಒಣಗಿಸಿ (ಶೇ. 8-9 ತೇವಾಂಶ) ಶೇಖರಿಸಬೇಕು."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "saf_ph_01",
+          "practice_type": "EARLY_MORNING_HARVEST",
+          "description_en": "Harvest during early morning hours when spines are softened by dew to avoid injury.",
+          "description_kn": "ಮುಳ್ಳಿನ ಬಾಧೆ ತಪ್ಪಿಸಲು ಮುಂಜಾನೆಯ ವೇಳೆಯಲ್ಲಿ ಕಟಾವು ಮಾಡುವುದು ಸೂಕ್ತ.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 134,
+          "pdf_page": 78,
+          "source_text_kannada": "ಮುಳ್ಳಿನ ಬಾಧೆ ತಪ್ಪಿಸಲು ಮುಂಜಾನೆಯ ವೇಳೆಯಲ್ಲಿ ಕಟಾವು ಮಾಡುವುದು ಸೂಕ್ತ."
+        }
+      ]
+    },
+    "bajra": {
+      "crop_id": "bajra",
+      "crop_name": "Bajra / Pearl Millet",
+      "kannada_name": "ಸಜ್ಜೆ",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "80-90 days",
+          "min_days": 80,
+          "max_days": 90,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 164,
+          "pdf_page": 93,
+          "source_text_kannada": "ಸಜ್ಜೆ ಬೆಳೆಯ ಅವಧಿ 80 ರಿಂದ 90 ದಿನಗಳು."
+        },
+        "varietal_durations": [
+          {
+            "variety": "GHB-558",
+            "duration_days": "80-85",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 38,
+            "pdf_page": 22,
+            "source_text_kannada": "ಜಿ.ಎಚ್.ಬಿ-558: 80-85 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 25-30 ಕ್ವಿಂಟಾಲ್ ಕಾಳು ಇಳುವರಿ."
+          },
+          {
+            "variety": "ICTP-8203",
+            "duration_days": "75-80",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 38,
+            "pdf_page": 22,
+            "source_text_kannada": "ಐ.ಸಿ.ಟಿ.ಪಿ-8203: 75-80 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 20-25 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "bj_mat_01",
+          "indicator_type": "EARHEAD_BROWNING_GRAIN_HARDNESS",
+          "description_en": "Earheads turn brownish; grains become hard and dry.",
+          "description_kn": "ತೆನೆಗಳು ಒಣಗಿ ಕಂದು ಬಣ್ಣಕ್ಕೆ ಬಂದಾಗ ಕತ್ತರಿಸಿ ಕಟಾವು ಮಾಡಬೇಕು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 170,
+          "pdf_page": 96,
+          "source_text_kannada": "ತೆನೆಗಳು ಒಣಗಿ ಕಂದು ಬಣ್ಣಕ್ಕೆ ಬಂದಾಗ ಕತ್ತರಿಸಿ ಕಟಾವು ಮಾಡಬೇಕು."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 170,
+        "pdf_page": 96,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ತೆನೆ ಕಂದು ಬಣ್ಣಕ್ಕೆ ಬರುವ ಲಕ್ಷಣ ನೀಡಲಾಗಿದೆ)."
+      },
+      "safe_storage_moisture": {
+        "value": "10-12%",
+        "min_pct": 10.0,
+        "max_pct": 12.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 171,
+        "pdf_page": 97,
+        "source_text_kannada": "ಕಾಳುಗಳನ್ನು ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಿ (ಶೇ. 10-12 ತೇವಾಂಶ) ಶೇಖರಿಸಿಡುವುದು."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "bj_ph_01",
+          "practice_type": "EARHEAD_THRESHING",
+          "description_en": "Cut earheads, sun dry on threshing floor, and thresh mechanically or by beating.",
+          "description_kn": "ತೆನೆಗಳನ್ನು ಕಟಾವು ಮಾಡಿ ಒಣಗಿಸಿ ಒಕ್ಕಣೆ ಮಾಡಬೇಕು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 170,
+          "pdf_page": 96,
+          "source_text_kannada": "ತೆನೆಗಳನ್ನು ಕಟಾವು ಮಾಡಿ ಒಣಗಿಸಿ ಒಕ್ಕಣೆ ಮಾಡಬೇಕು."
+        }
+      ]
+    },
+    "greengram_blackgram": {
+      "crop_id": "greengram_blackgram",
+      "crop_name": "Greengram & Blackgram / Pulses",
+      "kannada_name": "ಹೆಸರು ಮತ್ತು ಉದ್ದು",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "65-75 days",
+          "min_days": 65,
+          "max_days": 75,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 177,
+          "pdf_page": 100,
+          "source_text_kannada": "ಹೆಸರು/ಉದ್ದು ಬೆಳೆಗಳ ಅವಧಿ 65 ರಿಂದ 75 ದಿನಗಳು."
+        },
+        "varietal_durations": [
+          {
+            "variety": "DGGV-2 (Greengram)",
+            "duration_days": "65-70",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 56,
+            "pdf_page": 33,
+            "source_text_kannada": "ಡಿ.ಜಿ.ಜಿ.ವಿ-2: 65-70 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 10-14 ಕ್ವಿಂಟಾಲ್, ಬೂದಿ ರೋಗ ನಿರೋಧಕ ಹೆಸರು ತಳಿ."
+          },
+          {
+            "variety": "DU-1 (Blackgram)",
+            "duration_days": "70-75",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 56,
+            "pdf_page": 33,
+            "source_text_kannada": "ಡಿ.ಯು-1: 70-75 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 10-12 ಕ್ವಿಂಟಾಲ್ ಉದ್ದು ಇಳುವರಿ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "gb_mat_01",
+          "indicator_type": "POD_DARKENING_PERCENTAGE",
+          "description_en": "80-85% of pods turn dark brown/black and dry.",
+          "description_kn": "ಶೇಕಡಾ 80-85 ರಷ್ಟು ಕಾಯಿಗಳು ಒಣಗಿ ಕಪ್ಪು ಬಣ್ಣಕ್ಕೆ ಬಂದಾಗ ಕಟಾವು ಮಾಡಬೇಕು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 184,
+          "pdf_page": 104,
+          "source_text_kannada": "ಶೇ. 80-85 ರಷ್ಟು ಕಾಯಿಗಳು ಒಣಗಿ ಕಪ್ಪು ಬಣ್ಣಕ್ಕೆ ಬಂದಾಗ ಕಟಾವು ಮಾಡಬೇಕು."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 184,
+        "pdf_page": 104,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ಶೇ. 80-85 ಕಾಯಿ ಕಪ್ಪಾಗುವ ನಿಯಮ ನೀಡಲಾಗಿದೆ)."
+      },
+      "safe_storage_moisture": {
+        "value": "9-10%",
+        "min_pct": 9.0,
+        "max_pct": 10.0,
+        "unit": "pct",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "book_page": 185,
+        "pdf_page": 104,
+        "source_text_kannada": "ಕಾಳುಗಳನ್ನು ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಿ (ಶೇ. 9-10 ತೇವಾಂಶ) ಶೇಖರಿಸಿಡುವುದು."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "gb_ph_01",
+          "practice_type": "EARLY_MORNING_HARVEST",
+          "description_en": "Harvest during early morning to prevent pod shattering and seed dispersal losses.",
+          "description_kn": "ಕಾಯಿಗಳು ಸಿಡಿದು ಕಾಳು ನಷ್ಟವಾಗುವುದನ್ನು ತಪ್ಪಿಸಲು ಮುಂಜಾನೆ ವೇಳೆಯಲ್ಲಿ ಕಟಾವು ಮಾಡಬೇಕು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 184,
+          "pdf_page": 104,
+          "source_text_kannada": "ಕಾಯಿಗಳು ಸಿಡಿದು ಕಾಳು ನಷ್ಟವಾಗುವುದನ್ನು ತಪ್ಪಿಸಲು ಮುಂಜಾನೆ ವೇಳೆಯಲ್ಲಿ ಕಟಾವು ಮಾಡಬೇಕು."
+        }
+      ]
+    },
+    "sugarcane": {
+      "crop_id": "sugarcane",
+      "crop_name": "Sugarcane",
+      "kannada_name": "ಕಬ್ಬು",
+      "source_chapter": 1,
+      "duration": {
+        "general_duration_days": {
+          "value_range": "360-420 days (12-14 months)",
+          "min_days": 360,
+          "max_days": 420,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 233,
+          "pdf_page": 131,
+          "source_text_kannada": "ಕಬ್ಬಿನ ಅವಧಿ 12 ರಿಂದ 14 ತಿಂಗಳುಗಳು (360-420 ದಿನಗಳು)."
+        },
+        "varietal_durations": [
+          {
+            "variety": "Co 86032 (Nayana)",
+            "duration_days": "330-360",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 134,
+            "pdf_page": 75,
+            "source_text_kannada": "ಕೋ 86032 (ನಯನ): ಹೆಕ್ಟೇರಿಗೆ 140-160 ಟನ್ ಇಳುವರಿ, ಉತ್ತಮ ಸಕ್ಕರೆ ಇಳುವರಿ ಮತ್ತು ಹೆಚ್ಚು ಮರಿ ಒಡೆಯುವ ಸಾಮರ್ಥ್ಯ."
+          },
+          {
+            "variety": "CoC 671",
+            "duration_days": "300-330",
+            "classification": "AUTHENTICATED_PRIMARY",
+            "book_page": 134,
+            "pdf_page": 75,
+            "source_text_kannada": "ಕೋ.ಸಿ 671: ಬೇಗ ಬಲಿಯುವ ತಳಿ, ಹೆಕ್ಟೇರಿಗೆ 120-140 ಟನ್ ಇಳುವರಿ."
+          }
+        ]
+      },
+      "maturity_indicators": [
+        {
+          "indicator_id": "sc_mat_01",
+          "indicator_type": "HAND_REFRACTOMETER_BRIX",
+          "description_en": "Hand refractometer juice Brix reading reaches 18-20%.",
+          "description_kn": "ಕೈ ರಿಫ್ರ್ಯಾಕ್ಟೋಮೀಟರ್ ನಿಂದ ಪರೀಕ್ಷಿಸಿದಾಗ ಬ್ರಿಕ್ಸ್ ಪ್ರಮಾಣ ಶೇ. 18-20 ಇರಬೇಕು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 242,
+          "pdf_page": 136,
+          "source_text_kannada": "ಕೈ ರಿಫ್ರ್ಯಾಕ್ಟೋಮೀಟರ್ ನಿಂದ ಪರೀಕ್ಷಿಸಿದಾಗ ಬ್ರಿಕ್ಸ್ ಪ್ರಮಾಣ ಶೇ. 18-20 ಇರಬೇಕು."
+        },
+        {
+          "indicator_id": "sc_mat_02",
+          "indicator_type": "BRIX_TOP_BOTTOM_RATIO",
+          "description_en": "Top-to-bottom juice Brix ratio exceeds 0.85 (indicating uniform stalk maturity).",
+          "description_kn": "ಕಬ್ಬಿನ ತುದಿ ಮತ್ತು ಬುಡದ ರಸದ ಬ್ರಿಕ್ಸ್ ಅನುಪಾತ 0.85 ಕ್ಕಿಂತ ಹೆಚ್ಚಿರಬೇಕು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 242,
+          "pdf_page": 136,
+          "source_text_kannada": "ಕಬ್ಬಿನ ತುದಿ ಮತ್ತು ಬುಡದ ರಸದ ಬ್ರಿಕ್ಸ್ ಅನುಪಾತ 0.85 ಕ್ಕಿಂತ ಹೆಚ್ಚಿರಬೇಕು."
+        },
+        {
+          "indicator_id": "sc_mat_03",
+          "indicator_type": "METALLIC_SOUND_AND_FOLIAGE",
+          "description_en": "Mature canes emit a solid metallic sound when tapped; lower leaves turn pale yellow.",
+          "description_kn": "ಎಲೆಗಳು ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಕಬ್ಬನ್ನು ತಟ್ಟಿದಾಗ ಗಟ್ಟಿ ಲೋಹದಂತಹ ಸದ್ದು ಬರುವುದು.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 242,
+          "pdf_page": 136,
+          "source_text_kannada": "ಎಲೆಗಳು ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿ ಕಬ್ಬನ್ನು ತಟ್ಟಿದಾಗ ಗಟ್ಟಿ ಲೋಹದಂತಹ ಸದ್ದು ಬರುವುದು."
+        }
+      ],
+      "harvest_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 242,
+        "pdf_page": 136,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ಕಬ್ಬಿನಲ್ಲಿ ಬ್ರಿಕ್ಸ್ ಮತ್ತು ರಸದ ಶುದ್ಧತೆ ಮುಖ್ಯ ಮಾನದಂಡವಾಗಿದ್ದು, ಕಾಳಿನ ತೇವಾಂಶ ಅನ್ವಯಿಸುವುದಿಲ್ಲ)."
+      },
+      "safe_storage_moisture": {
+        "value": "NOT_SPECIFIED_IN_SOURCE",
+        "unit": "pct",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "book_page": 243,
+        "pdf_page": 136,
+        "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE (ಕಬ್ಬನ್ನು ಒಣಗಿಸಿ ಶೇಖರಿಸುವುದಿಲ್ಲ; ಕಟಾವಿನ ನಂತರ ನೇರವಾಗಿ ಸಕ್ಕರೆ ಕಾರ್ಖಾನೆಗೆ ಕಳುಹಿಸಲಾಗುತ್ತದೆ)."
+      },
+      "post_harvest_handling": [
+        {
+          "practice_id": "sc_ph_01",
+          "practice_type": "CRUSHING_WITHIN_24_TO_48_HOURS",
+          "description_en": "Transport harvested canes to factory/jaggery unit and crush within 24-48 hours to prevent sugar inversion losses.",
+          "description_kn": "ಕಟಾವು ಮಾಡಿದ 24-48 ಗಂಟೆಯೊಳಗೆ ಕಬ್ಬನ್ನು ಅರೆಯಲು ಸಾಗಿಸಬೇಕು; ತಡವಾದರೆ ಸಕ್ಕರೆ ಇಳುವರಿ ಕಡಿಮೆಯಾಗುತ್ತದೆ.",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "book_page": 243,
+          "pdf_page": 136,
+          "source_text_kannada": "ಕಟಾವು ಮಾಡಿದ 24-48 ಗಂಟೆಯೊಳಗೆ ಕಬ್ಬನ್ನು ಅರೆಯಲು ಸಾಗಿಸಬೇಕು; ತಡವಾದರೆ ಸಕ್ಕರೆ ಇಳುವರಿ ಕಡಿಮೆಯಾಗುತ್ತದೆ."
+        }
+      ]
+    }
+  }
+}

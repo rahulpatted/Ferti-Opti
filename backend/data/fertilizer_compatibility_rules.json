@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0.0",
+  "governing_authority": "UAS Dharwad Package of Practices Chapter 11",
+  "prohibited_interactions": [
+    {
+      "interaction_id": "feso4_with_phosphatic_fertilizers",
+      "interaction_type": "fertilizer_blend_incompatibility",
+      "substance_a": "FeSO4",
+      "substance_b": ["DAP", "SSP", "19:19:19", "10:26:26"],
+      "action": "BLOCK_DIRECT_MIX",
+      "provenance": {
+        "source_type": "PRIMARY_SOURCE",
+        "source_document": "UAS_DHARWAD_POP_2014",
+        "book_page": 305,
+        "pdf_page": 169,
+        "text_classification": "NORMALIZED_PRIMARY",
+        "source_prescription": "ಕಬ್ಬಿಣದ ಸಲ್ಫೇಟ್ ಮತ್ತು ರಂಜಕಯುಕ್ತ ಗೊಬ್ಬರಗಳನ್ನು ಒಟ್ಟಿಗೆ ಬೆರೆಸಬಾರದು."
+      },
+      "engine_metadata": {
+        "consequence": "Precipitation of insoluble ferric phosphate resulting in loss of plant-available Fe and P.",
+        "remedy": "Apply phosphatic fertilizers at sowing and FeSO4 through enriched FYM incubation (15 days prior) or separate foliar spray with citric acid.",
+        "explanation_source": "ENGINE"
+      }
+    },
+    {
+      "interaction_id": "znso4_with_phosphatic_fertilizers",
+      "interaction_type": "fertilizer_blend_incompatibility",
+      "substance_a": "ZnSO4",
+      "substance_b": ["DAP", "SSP", "19:19:19", "10:26:26"],
+      "action": "BLOCK_DIRECT_MIX",
+      "provenance": {
+        "source_type": "PRIMARY_SOURCE",
+        "source_document": "UAS_DHARWAD_POP_2014",
+        "book_page": 305,
+        "pdf_page": 169,
+        "text_classification": "NORMALIZED_PRIMARY",
+        "source_prescription": "ಸತುವಿನ ಸಲ್ಫೇಟ್ ಮತ್ತು ಡಿ.ಎ.ಪಿ / ಎಸ್.ಎಸ್.ಪಿ ಒಟ್ಟಿಗೆ ಬೆರೆಸಬಾರದು."
+      },
+      "engine_metadata": {
+        "consequence": "Precipitation of insoluble zinc phosphate (Zn3(PO4)2) rendering both Zn and P unavailable to crop roots.",
+        "remedy": "Apply ZnSO4 incubated with FYM (Sujala protocol) or maintain separate soil application passes.",
+        "explanation_source": "ENGINE"
+      }
+    },
+    {
+      "interaction_id": "wsf_with_calcium_salts",
+      "interaction_type": "tank_mix_incompatibility",
+      "substance_a": "19:19:19",
+      "substance_b": ["Calcium Nitrate", "Gypsum"],
+      "action": "BLOCK_DIRECT_MIX",
+      "provenance": {
+        "source_type": "PRIMARY_SOURCE",
+        "source_document": "UAS_DHARWAD_POP_2014",
+        "book_page": 305,
+        "pdf_page": 169,
+        "text_classification": "NORMALIZED_PRIMARY",
+        "source_prescription": "ನೀರಿನಲ್ಲಿ ಕರಗುವ ಗೊಬ್ಬರಗಳನ್ನು ಕ್ಯಾಲ್ಸಿಯಂ ಹೊಂದಿರುವ ರಸಗೊಬ್ಬರಗಳೊಂದಿಗೆ ಬೆರೆಸಬಾರದು."
+      },
+      "engine_metadata": {
+        "consequence": "Precipitation of calcium sulfate / calcium phosphate clogging spray nozzles and reducing bio-availability.",
+        "remedy": "Apply in separate spray passes or separate fertigation tanks.",
+        "explanation_source": "ENGINE"
+      }
+    },
+    {
+      "interaction_id": "biofertilizers_with_chemical_pesticides",
+      "interaction_type": "seed_treatment_incompatibility",
+      "substance_a": ["Rhizobium", "Azotobacter", "Azospirillum", "PSB"],
+      "substance_b": ["Chemical Fungicides", "Chemical Insecticides", "Thiram", "Captan"],
+      "action": "APPLICATION_SEQUENCE_SEPARATION",
+      "provenance": {
+        "source_type": "PRIMARY_SOURCE",
+        "source_document": "UAS_DHARWAD_POP_2014",
+        "book_page": 307,
+        "pdf_page": 171,
+        "text_classification": "NORMALIZED_PRIMARY",
+        "source_prescription": "ಜೈವಿಕ ಗೊಬ್ಬರಗಳನ್ನು ರಾಸಾಯನಿಕ ಶಿಲೀಂಧ್ರನಾಶಕಗಳೊಂದಿಗೆ ನೇರವಾಗಿ ಬೆರೆಸಬಾರದು."
+      },
+      "engine_metadata": {
+        "consequence": "Direct contact with chemical seed protectants kills beneficial microbial inoculants.",
+        "remedy": "Apply chemical seed dressing first. Allow seed to dry completely before applying biofertilizer slurry immediately before sowing.",
+        "explanation_source": "ENGINE"
+      }
+    }
+  ]
+}

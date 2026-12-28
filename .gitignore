@@ -1,0 +1,48 @@
+# Environment variables & secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Generated outputs, logs, uploads, dumps
+outputs/
+uploads/
+*.log
+backend_dump_sample.json
+
+# Local screenshot helper scripts containing dev credentials
+frontend/retake_explore.mjs
+frontend/take_screenshots.mjs
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

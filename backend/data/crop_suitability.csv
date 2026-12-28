@@ -1,0 +1,18 @@
+crop_id,crop_name,kannada_name,category,zones,season,water_regime,soil_type,ph_min,ph_max,ph_optimal_min,ph_optimal_max,ec_max_ds_m,temp_min,temp_max,humidity_min,humidity_max,min_rainfall_mm,max_rainfall_mm,drought_tolerance
+rabi_jowar,Rabi Jowar (Sorghum),ಹಿಂಗಾರು ಜೋಳ,Cereal,"3,8",Rabi,Rainfed,Deep Black/Medium Black,6.5,8.5,7.0,8.0,2.5,20,32,25,60,400,700,HIGH
+bengal_gram,Bengal Gram (Chickpea),ಕಡಲೆ,Pulse,"3,8",Rabi,Rainfed,Deep Black/Medium Black,6.8,8.5,7.2,8.0,1.5,15,30,25,60,350,650,HIGH
+sunflower_rabi,Sunflower,ಸೂರ್ಯಕಾಂತಿ,Oilseed,"3,8",Rabi,Rainfed/Irrigated,Medium Black/Deep Black,6.5,8.0,6.8,7.5,2.0,20,35,30,65,450,800,HIGH
+wheat_irrigated,Wheat (Bread Wheat),ಗೋಧಿ,Cereal,"3,8",Rabi,Irrigated,Medium Black/Deep Black,6.5,7.8,6.8,7.5,2.5,12,28,30,65,300,600,LOW
+wheat_rainfed,Wheat (Durum Rainfed),ಕಪ್ಪು ಗೋಧಿ,Cereal,"3,8",Rabi,Rainfed,Deep Black,7.0,8.2,7.2,7.8,2.5,10,25,25,60,350,600,MEDIUM_HIGH
+cotton_bt_irrigated,Cotton (Bt Hybrid),ಹತ್ತಿ (ನೀರಾವರಿ),Commercial,"3,8",Kharif,Irrigated,Deep Black (Vertisols),6.5,8.5,7.0,8.2,3.0,21,35,40,75,650,1100,MEDIUM
+cotton_rainfed,Cotton (Rainfed),ಹತ್ತಿ (ಮಳೆಯಾಶ್ರಿತ),Commercial,"3,8",Kharif,Rainfed,Medium Black/Deep Black,6.5,8.2,7.0,8.0,2.5,20,35,40,70,550,850,MEDIUM_HIGH
+kharif_jowar,Kharif Jowar,ಮುಂಗಾರು ಜೋಳ,Cereal,"3,8",Kharif,Rainfed,Medium Black/Red Soil,6.2,8.0,6.5,7.5,2.0,22,35,30,65,500,900,MEDIUM_HIGH
+maize_irrigated,Maize (Hybrid),ಮೆಕ್ಕೆಜೋಳ (ನೀರಾವರಿ),Cereal,"3,8",Kharif,Irrigated,Medium Black/Red Soil,6.0,7.8,6.5,7.2,1.7,18,35,40,80,500,1000,LOW
+maize_rainfed,Maize (Rainfed),ಮೆಕ್ಕೆಜೋಳ (ಮಳೆಯಾಶ್ರಿತ),Cereal,"3,8",Kharif,Rainfed,Medium Black/Red Soil,6.0,7.5,6.5,7.2,1.5,18,35,40,80,600,950,MEDIUM
+red_gram,Red Gram (Pigeonpea),ತೊಗರಿ,Pulse,"3,8",Kharif,Rainfed,Deep Black/Red Soil,6.5,8.0,6.8,7.5,1.5,20,35,35,70,550,900,VERY_HIGH
+green_gram,Green Gram (Moong),ಹೆಸರು,Pulse,"3,8",Kharif,Rainfed,Red Soil/Medium Black,6.3,7.8,6.5,7.2,1.3,22,35,35,70,400,700,MEDIUM_HIGH
+groundnut_rainfed,Groundnut (Rainfed),ಶೇಂಗಾ,Oilseed,"3,8",Kharif,Rainfed,Red Soil/Sandy Loam,6.0,7.5,6.2,7.0,1.5,22,35,35,70,500,800,MEDIUM
+groundnut_summer,Groundnut (Summer),ಶೇಂಗಾ (ಬೇಸಿಗೆ),Oilseed,"3,8",Summer,Irrigated,Red Soil/Medium Black,6.0,7.5,6.2,7.0,1.5,22,38,35,70,0,300,LOW
+bajra,Bajra (Pearl Millet),ಸಜ್ಜೆ,Millet,"3,8",Kharif,Rainfed,Red Soil/Shallow Black,6.0,8.2,6.5,7.8,2.5,25,42,20,60,300,600,VERY_HIGH
+soybean,Soybean,ಸೋಯಾಬೀನ್,Oilseed,"8,3",Kharif,Rainfed,Medium Black/Deep Black,6.5,7.5,6.5,7.2,1.5,20,32,40,80,650,1000,MEDIUM
+chilli_byadgi,Chilli (Byadgi),ಬ್ಯಾಡಗಿ ಮೆಣಸಿನಕಾಯಿ,Commercial,"8,3",Kharif,Rainfed/Irrigated,Red Soil/Medium Black,6.0,7.5,6.5,7.2,1.5,20,35,40,75,600,900,MEDIUM

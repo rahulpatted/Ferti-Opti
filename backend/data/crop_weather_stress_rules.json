@@ -1,0 +1,1179 @@
+{
+  "schema_version": "1.0.0",
+  "governing_authority": "University of Agricultural Sciences (UAS) Dharwad Package of Practices Chapter 1 (Field Crops pp. 1-277) & Chapter 7 (Micro-Irrigation pp. 278-282)",
+  "extraction_protocol": "STAGE_10_1_SOURCE_AUTHENTICATION",
+  "geographic_isolation_invariant": {
+    "ars_gangavati_rule": "Chapter 7 Gangavati monthly runtime tables are classified as ARS_GANGAVATI_REFERENCE and NOT direct Gadag field prescriptions.",
+    "status": "ENFORCED"
+  },
+  "crops": {
+    "bengal_gram": {
+      "crop_id": "bengal_gram",
+      "crop_name_english": "Bengal Gram / Chickpea",
+      "crop_name_kannada": "ಕಡಲೆ",
+      "growth_stages": [
+        {
+          "stage_id": "germination_seedling",
+          "stage_name_english": "Germination & Early Seedling",
+          "stage_name_kannada": "ಮೊಳಕೆ ಮತ್ತು ಆರಂಭಿಕ ಹಂತ",
+          "das_window": "0-20 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 51,
+            "pdf_page": 29,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಬಿತ್ತನೆಗೆ ಮುನ್ನ ಮಣ್ಣಿನಲ್ಲಿ ಸಾಕಷ್ಟು ತೇವಾಂಶವಿರಬೇಕು. ಬಿತ್ತನೆ ಮಾಡಿದ 5-7 ದಿನಗಳಲ್ಲಿ ಮೊಳಕೆಯೊಡೆಯುತ್ತದೆ."
+          }
+        },
+        {
+          "stage_id": "branching_vegetative",
+          "stage_name_english": "Branching / Vegetative Stage",
+          "stage_name_kannada": "ಕವಲೊಡೆಯುವ ಹಂತ",
+          "das_window": "25-35 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "excess_moisture_sensitivity": "HIGH - excess waterlogging causes collar rot and root asphyxiation",
+            "drought_sensitivity": "MODERATE"
+          },
+          "mitigation_practices": [
+            "Provide light protective irrigation at 30-35 DAS if soil is severely dry.",
+            "Avoid heavy flooding; ensure field drainage."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 52,
+            "pdf_page": 30,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಡಲೆ ಬೆಳೆಗೆ ಹೂ ಬಿಡುವ ಮುಂಚೆ (30-35 ದಿನಗಳಿಗೆ) ಒಂದು ಲಘು ನೀರಾವರಿ ಒದಗಿಸುವುದರಿಂದ ಇಳುವರಿ ಹೆಚ್ಚುತ್ತದೆ."
+          }
+        },
+        {
+          "stage_id": "flowering",
+          "stage_name_english": "Flowering Stage",
+          "stage_name_kannada": "ಹೂವಾಡುವ ಹಂತ",
+          "das_window": "40-55 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "irrigation_restriction": "Strictly avoid heavy irrigation during peak flowering to prevent flower dropping and vegetative surge."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 52,
+            "pdf_page": 30,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಪೂರ್ಣ ಹೂ ಬಿಡುವ ಸಮಯದಲ್ಲಿ ನೀರು ಹಾಯಿಸಬಾರದು, ನೀರು ಹಾಯಿಸಿದರೆ ಹೂ ಉದುರಿ ಗಿಡ ಮಿತಿಮೀರಿ ಬೆಳೆಯುತ್ತದೆ."
+          }
+        },
+        {
+          "stage_id": "pod_development",
+          "stage_name_english": "Pod Formation & Seed Filling",
+          "stage_name_kannada": "ಕಾಯಿ ಕಟ್ಟುವ ಮತ್ತು ಕಾಳು ತುಂಬುವ ಹಂತ",
+          "das_window": "60-75 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "drought_sensitivity": "HIGH - moisture stress at pod filling causes shriveled grains",
+            "frost_cold_sensitivity": "HIGH - cloudy/foggy weather induces pod borer and flower drop"
+          },
+          "mitigation_practices": [
+            "Apply second protective light irrigation at 60-65 DAS if available."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 52,
+            "pdf_page": 30,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಾಯಿ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ (60-65 ದಿನಗಳಿಗೆ) ಎರಡನೇ ಲಘು ನೀರು ಕೊಡುವುದು ಉಪಯುಕ್ತ."
+          }
+        },
+        {
+          "stage_id": "maturity_harvest",
+          "stage_name_english": "Physiological Maturity & Harvesting",
+          "stage_name_kannada": "ಪಕ್ವತೆ ಮತ್ತು ಕಟಾವು ಹಂತ",
+          "das_window": "90-105 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "rain_sensitivity": "HIGH - unseasonal rain at maturity causes pod shattering and grain discoloration"
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 53,
+            "pdf_page": 31,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಉದುರಿ, ಕಾಯಿಗಳು ಒಣಗಿದಾಗ ಕಟಾವು ಮಾಡಬೇಕು."
+          }
+        }
+      ]
+    },
+    "rabi_jowar": {
+      "crop_id": "rabi_jowar",
+      "crop_name_english": "Rabi Sorghum / Jowar",
+      "crop_name_kannada": "ಹಿಂಗಾರಿ ಜೋಳ",
+      "growth_stages": [
+        {
+          "stage_id": "seedling_establishment",
+          "stage_name_english": "Seedling & Establishment Stage",
+          "stage_name_kannada": "ಮೊಳಕೆ ಮತ್ತು ಸಸಿ ಹಂತ",
+          "das_window": "0-25 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "shoot_fly_stress": "Delayed sowing exposes seedlings to severe shoot fly infestation under dry heat."
+          },
+          "mitigation_practices": [
+            "Complete sowing before September 20 - October 5 to escape shoot fly."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 11,
+            "pdf_page": 8,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹಿಂಗಾರಿ ಜೋಳವನ್ನು ಸೆಪ್ಟೆಂಬರ್ 2 ನೇ ವಾರದಿಂದ ಅಕ್ಟೋಬರ್ ಮೊದಲ ವಾರದೊಳಗೆ ಬಿತ್ತನೆ ಮಾಡಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "boot_leaf_flowering",
+          "stage_name_english": "Boot Leaf & Flowering Stage",
+          "stage_name_kannada": "ಹೂಗೊಂಚಲು ಹೊರಬರುವ ಮತ್ತು ಹೂವಾಡುವ ಹಂತ",
+          "das_window": "50-65 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "drought_sensitivity": "HIGH - moisture stress causes pollen sterility and poor earhead exertion."
+          },
+          "mitigation_practices": [
+            "Provide protective irrigation at boot leaf stage (50-55 DAS) if moisture stress occurs."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 12,
+            "pdf_page": 9,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹೂಗೊಂಚಲು ಹೊರಬರುವ ಹಂತದಲ್ಲಿ (50-55 ದಿನ) ನೀರಿನ ಕೊರತೆಯಾದರೆ ಒಂದು ರಕ್ಷಣಾತ್ಮಕ ನೀರಾವರಿ ನೀಡಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "grain_filling_milk",
+          "stage_name_english": "Grain Filling & Milk Stage",
+          "stage_name_kannada": "ಹಾಲು ತುಂಬುವ ಮತ್ತು ಕಾಳು ಕಟ್ಟುವ ಹಂತ",
+          "das_window": "70-85 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "terminal_drought": "Terminal soil moisture depletion causes chaffy earheads."
+          },
+          "mitigation_practices": [
+            "Provide second protective irrigation at 70-75 DAS if water is available."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 12,
+            "pdf_page": 9,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಾಳು ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ (70-75 ದಿನ) ತೇವಾಂಶದ ಕೊರತೆಯಿದ್ದರೆ ನೀರು ಒದಗಿಸುವುದು."
+          }
+        },
+        {
+          "stage_id": "maturity_harvest",
+          "stage_name_english": "Maturity & Harvesting Stage",
+          "stage_name_kannada": "ಕಾಳು ಬಲಿಯುವ ಮತ್ತು ಕಟಾವು ಹಂತ",
+          "das_window": "110-125 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 13,
+            "pdf_page": 9,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಾಳುಗಳು ಗಟ್ಟಿಯಾಗಿ ಕಪ್ಪು ಚುಕ್ಕೆ ಕಾಣಿಸಿಕೊಂಡಾಗ ಕಟಾವು ಮಾಡಬೇಕು."
+          }
+        }
+      ]
+    },
+    "groundnut": {
+      "crop_id": "groundnut",
+      "crop_name_english": "Groundnut",
+      "crop_name_kannada": "ಕಡಲೆಕಾಯಿ",
+      "growth_stages": [
+        {
+          "stage_id": "vegetative",
+          "stage_name_english": "Vegetative Growth Stage",
+          "stage_name_kannada": "ಸಸ್ಯ ಬೆಳವಣಿಗೆ ಹಂತ",
+          "das_window": "15-30 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 71,
+            "pdf_page": 41,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಬೆಳವಣಿಗೆಯ ಆರಂಭಿಕ ಹಂತದಲ್ಲಿ ಕಳೆ ತೆಗೆದು ಮಣ್ಣನ್ನು ಹಗುರಗೊಳಿಸಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "flowering",
+          "stage_name_english": "Flowering Stage",
+          "stage_name_kannada": "ಹೂ ಬಿಡುವ ಹಂತ",
+          "das_window": "30-45 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "moisture_stress": "CRITICAL - moisture stress at flowering impairs flower production and fertilization."
+          },
+          "mitigation_practices": [
+            "Ensure adequate soil moisture during flowering (30-40 DAS)."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 72,
+            "pdf_page": 41,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹೂ ಬಿಡುವ ಹಂತ (30-35 ದಿನ) ಮತ್ತು ಊಡ ಹೊಡೆಯುವ ಹಂತಗಳಲ್ಲಿ ತೇವಾಂಶದ ಕೊರತೆಯಾಗದಂತೆ ನೀರು ಒದಗಿಸಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "pegging",
+          "stage_name_english": "Peg Penetration / Pegging Stage",
+          "stage_name_kannada": "ಊಡ ಹೊಡೆಯುವ ಹಂತ",
+          "das_window": "45-60 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "soil_hardness": "Dry soil hardens surface and blocks pegs from penetrating soil, resulting in severe pod yield loss."
+          },
+          "mitigation_practices": [
+            "Maintain friable, moist soil surface; provide irrigation at 45-50 DAS; avoid intercultivation after pegging starts."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 72,
+            "pdf_page": 41,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಊಡ ಹೊಡೆಯುವ ಸಮಯದಲ್ಲಿ (40-50 ದಿನ) ಮಣ್ಣಿನಲ್ಲಿ ತೇವಾಂಶವಿರಬೇಕು, ಈ ಹಂತದಲ್ಲಿ ಎಡೆಯಿಡುವುದನ್ನು ನಿಲ್ಲಿಸಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "pod_development",
+          "stage_name_english": "Pod Development & Seed Filling",
+          "stage_name_kannada": "ಕಾಯಿ ಕಟ್ಟುವ ಮತ್ತು ಬೀಜ ತುಂಬುವ ಹಂತ",
+          "das_window": "65-85 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "moisture_stress": "Drought stress reduces kernel size and causes blind nuts (pops)."
+          },
+          "mitigation_practices": [
+            "Provide irrigation at 70-75 DAS during pod filling."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 72,
+            "pdf_page": 41,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಾಯಿ ಬೆಳೆಯುವ ಹಂತದಲ್ಲಿ (70-75 ದಿನ) ನೀರು ಕೊಡುವುದು ಅತ್ಯಗತ್ಯ."
+          }
+        },
+        {
+          "stage_id": "maturity_harvest",
+          "stage_name_english": "Maturity & Harvesting",
+          "stage_name_kannada": "ಪಕ್ವತೆ ಮತ್ತು ಕಟಾವು ಹಂತ",
+          "das_window": "100-115 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 73,
+            "pdf_page": 42,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಎಲೆಗಳು ಹಳದಿಯಾಗಿ ಉದುರಿದಾಗ ಹಾಗೂ ಕಾಯಿಯ ಒಳಭಾಗ ಕಪ್ಪು ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿದಾಗ ಕಟಾವು ಮಾಡಬೇಕು."
+          }
+        }
+      ]
+    },
+    "cotton": {
+      "crop_id": "cotton",
+      "crop_name_english": "Cotton",
+      "crop_name_kannada": "ಹತ್ತಿ",
+      "growth_stages": [
+        {
+          "stage_id": "vegetative",
+          "stage_name_english": "Vegetative Stage",
+          "stage_name_kannada": "ಸಸ್ಯ ಬೆಳವಣಿಗೆ ಹಂತ",
+          "das_window": "20-45 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 112,
+            "pdf_page": 63,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಸಸಿಗಳನ್ನು ತೆಳುಗೊಳಿಸಿ ಹೆಕ್ಟೇರಿಗೆ ನಿಗದಿತ ಸಸಿಗಳ ಸಂಖ್ಯೆ ಕಾಪಾಡಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "square_formation",
+          "stage_name_english": "Square Formation Stage",
+          "stage_name_kannada": "ಮೊಗ್ಗು (ಚೌಕ) ಬಿಡುವ ಹಂತ",
+          "das_window": "50-65 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "moisture_thermal_stress": "Water deficit or severe heat leads to heavy square shedding."
+          },
+          "mitigation_practices": [
+            "Provide furrow irrigation at square initiation if rainfall fails."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 114,
+            "pdf_page": 64,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಮೊಗ್ಗು ಬಿಡುವ ಹಂತದಲ್ಲಿ ಮತ್ತು ಹೂ ಬಿಡುವ ಹಂತದಲ್ಲಿ ತೇವಾಂಶದ ಕೊರತೆಯಾದರೆ ಮೊಗ್ಗುಗಳು ಉದುರುತ್ತವೆ."
+          }
+        },
+        {
+          "stage_id": "flowering",
+          "stage_name_english": "Peak Flowering Stage",
+          "stage_name_kannada": "ಹೂವಾಡುವ ಹಂತ",
+          "das_window": "70-90 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "stress": "Drought induces flower drop; cloudy weather induces bollworm attack."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 114,
+            "pdf_page": 64,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹೂ ಬಿಡುವ ಹಂತದಲ್ಲಿ ನೀರಾವರಿ ಒದಗಿಸುವುದು ಕಡ್ಡಾಯ."
+          }
+        },
+        {
+          "stage_id": "boll_development",
+          "stage_name_english": "Boll Development & Maturation",
+          "stage_name_kannada": "ಕಾಯಿ ಕಟ್ಟುವ ಮತ್ತು ಬಲಿಯುವ ಹಂತ",
+          "das_window": "95-130 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "moisture_stress": "Water stress at boll formation causes premature boll opening and fiber quality deterioration."
+          },
+          "mitigation_practices": [
+            "Apply irrigation at alternate furrows to save water while sustaining boll growth."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 114,
+            "pdf_page": 64,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಾಯಿ ಬೆಳೆಯುವ ಹಂತದಲ್ಲಿ ತೇವಾಂಶದ ಕೊರತೆಯಾಗದಂತೆ ಎಚ್ಚರವಹಿಸಬೇಕು."
+          }
+        }
+      ]
+    },
+    "maize": {
+      "crop_id": "maize",
+      "crop_name_english": "Maize",
+      "crop_name_kannada": "ಮೆಕ್ಕೆಜೋಳ",
+      "growth_stages": [
+        {
+          "stage_id": "knee_high_vegetative",
+          "stage_name_english": "Knee-High Vegetative Stage",
+          "stage_name_kannada": "ಮಂಡಿಯುದ್ದ ಬೆಳೆಯುವ ಹಂತ",
+          "das_window": "25-35 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "waterlogging": "High sensitivity to water stagnation; causes yellowing and stunted growth."
+          },
+          "mitigation_practices": [
+            "Provide drainage; top dress nitrogen followed by light irrigation if dry."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 24,
+            "pdf_page": 15,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಮಂಡಿಯುದ್ದ ಬೆಳೆಯುವ ಹಂತ (30-35 ದಿನ) ಮತ್ತು ತೆನೆ ಬಿಡುವ ಹಂತಗಳಲ್ಲಿ ತೇವಾಂಶ ಅತ್ಯಗತ್ಯ."
+          }
+        },
+        {
+          "stage_id": "tasseling_silking",
+          "stage_name_english": "Tasseling & Silking Stage",
+          "stage_name_kannada": "ಗಂಡು ಮತ್ತು ಹೆಣ್ಣು ಹೂ ಬಿಡುವ ಹಂತ",
+          "das_window": "45-60 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "moisture_heat_stress": "MOST CRITICAL - drought or high temperature (>38°C) desilicates pollen, causing poor seed set and barren cobs."
+          },
+          "mitigation_practices": [
+            "Maintain soil moisture at field capacity during tasseling/silking."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 24,
+            "pdf_page": 15,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ತೆನೆ ಬಿಡುವ ಮತ್ತು ರೇಷ್ಮೆ ಹೊರಬರುವ ಹಂತದಲ್ಲಿ (45-55 ದಿನ) ನೀರಿನ ಕೊರತೆಯಾದರೆ ಇಳುವರಿ ಶೇ. 40-50 ರಷ್ಟು ಕಡಿಮೆಯಾಗುತ್ತದೆ."
+          }
+        },
+        {
+          "stage_id": "grain_filling",
+          "stage_name_english": "Grain Filling & Milk / Dough Stage",
+          "stage_name_kannada": "ಕಾಳು ಹಾಲು ತುಂಬುವ ಹಂತ",
+          "das_window": "65-80 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "drought": "Moisture deficit leads to chaffy and poorly filled kernels."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 24,
+            "pdf_page": 15,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಾಳು ಹಾಲು ತುಂಬುವ ಹಂತದಲ್ಲಿ (65-75 ದಿನ) ನೀರಾವರಿ ಒದಗಿಸುವುದು."
+          }
+        }
+      ]
+    },
+    "red_gram": {
+      "crop_id": "red_gram",
+      "crop_name_english": "Red Gram / Pigeonpea",
+      "crop_name_kannada": "ತೊಗರಿ",
+      "growth_stages": [
+        {
+          "stage_id": "branching_vegetative",
+          "stage_name_english": "Branching Stage",
+          "stage_name_kannada": "ಕವಲೊಡೆಯುವ ಹಂತ",
+          "das_window": "35-50 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 43,
+            "pdf_page": 25,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಬೆಳೆಗೆ ಆರಂಭದಲ್ಲಿ ಕಳೆ ಇಲ್ಲದಂತೆ ನೋಡಿಕೊಳ್ಳಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "flowering",
+          "stage_name_english": "Flower Bud & Flowering Stage",
+          "stage_name_kannada": "ಹೂ ಬಿಡುವ ಹಂತ",
+          "das_window": "70-90 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "drought_stress": "Severe dry spells during flowering cause heavy flower drop."
+          },
+          "mitigation_practices": [
+            "Apply protective irrigation if rain fails during flowering."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 44,
+            "pdf_page": 25,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹೂವಾಡುವ ಹಂತದಲ್ಲಿ ಮತ್ತು ಕಾಯಿ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ಮಳೆಯ ಅಭಾವವಿದ್ದಾಗ ರಕ್ಷಣಾತ್ಮಕ ನೀರಾವರಿ ನೀಡುವುದು."
+          }
+        },
+        {
+          "stage_id": "pod_development",
+          "stage_name_english": "Pod Development & Grain Filling",
+          "stage_name_kannada": "ಕಾಯಿ ಬೆಳೆಯುವ ಮತ್ತು ಕಾಳು ತುಂಬುವ ಹಂತ",
+          "das_window": "100-130 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "moisture_stress": "Moisture deficit at pod filling reduces seed size and weight."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 44,
+            "pdf_page": 25,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಾಯಿ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ತೇವಾಂಶದ ಕೊರತೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಬೇಕು."
+          }
+        }
+      ]
+    },
+    "soybean": {
+      "crop_id": "soybean",
+      "crop_name_english": "Soybean",
+      "crop_name_kannada": "ಸೋಯಾಬೀನ್",
+      "growth_stages": [
+        {
+          "stage_id": "vegetative",
+          "stage_name_english": "Vegetative Stage",
+          "stage_name_kannada": "ಸಸ್ಯ ಬೆಳವಣಿಗೆ ಹಂತ",
+          "das_window": "15-30 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 63,
+            "pdf_page": 37,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಸೋಯಾಬೀನ್ ಬೆಳೆಗೆ ಬಿತ್ತನೆಯಾದ 30 ದಿನಗಳವರೆಗೆ ಕಳೆ ರಹಿತವಾಗಿರಿಸುವುದು ಮುಖ್ಯ."
+          }
+        },
+        {
+          "stage_id": "flowering",
+          "stage_name_english": "Flowering Stage",
+          "stage_name_kannada": "ಹೂ ಬಿಡುವ ಹಂತ",
+          "das_window": "35-50 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "moisture_stress": "Critical sensitivity to drought; induces flower and pod abortion."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 64,
+            "pdf_page": 37,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹೂ ಬಿಡುವ ಹಂತ (35-40 ದಿನ) ಮತ್ತು ಕಾಯಿ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ತೇವಾಂಶದ ಕೊರತೆಯಾಗದಂತೆ ನೀರಾವರಿ ನೀಡುವುದು."
+          }
+        },
+        {
+          "stage_id": "pod_filling",
+          "stage_name_english": "Pod Filling Stage",
+          "stage_name_kannada": "ಕಾಯಿ ತುಂಬುವ ಹಂತ",
+          "das_window": "55-75 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "drought_stress": "Moisture stress drastically reduces 100-seed weight."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 64,
+            "pdf_page": 37,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಾಯಿಗಳಲ್ಲಿ ಕಾಳು ತುಂಬುವ ಹಂತದಲ್ಲಿ ನೀರಿನ ಅಭಾವವಾದರೆ ಇಳುವರಿ ಗಣನೀಯವಾಗಿ ಕುಸಿಯುತ್ತದೆ."
+          }
+        }
+      ]
+    },
+    "chilli": {
+      "crop_id": "chilli",
+      "crop_name_english": "Chilli",
+      "crop_name_kannada": "ಮೆಣಸಿನಕಾಯಿ",
+      "growth_stages": [
+        {
+          "stage_id": "transplanting_establishment",
+          "stage_name_english": "Transplanting & Establishment",
+          "stage_name_kannada": "ನಾಟಿ ಮತ್ತು ಬೇರೂರುವ ಹಂತ",
+          "das_window": "0-20 DAT",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "transplant_shock": "Moisture deficit at transplanting causes high seedling mortality."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 178,
+            "pdf_page": 99,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ನಾಟಿ ಮಾಡಿದ ತಕ್ಷಣ ಮತ್ತು ಮೂರನೇ ದಿನಕ್ಕೆ ಜೀವ ನೀರಾವರಿ ಒದಗಿಸಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "flowering_fruit_setting",
+          "stage_name_english": "Flowering & Fruit Setting",
+          "stage_name_kannada": "ಹೂವಾಡುವ ಮತ್ತು ಕಾಯಿ ಕಚ್ಚುವ ಹಂತ",
+          "das_window": "45-75 DAT",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "high_temp_stress": "Temperatures >35°C or water stress trigger severe flower and young fruit drop."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 179,
+            "pdf_page": 100,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹೂ ಬಿಡುವ ಮತ್ತು ಕಾಯಿ ಕಚ್ಚುವ ಸಮಯದಲ್ಲಿ ನಿಯಮಿತ ನೀರಾವರಿ ಅಗತ್ಯ, ನೀರಿನ ಕೊರತೆಯಾದರೆ ಹೂ-ಪಿಂಚು ಉದುರುತ್ತವೆ."
+          }
+        },
+        {
+          "stage_id": "fruit_maturation_harvest",
+          "stage_name_english": "Fruit Development & Pickings",
+          "stage_name_kannada": "ಕಾಯಿ ಬಲಿಯುವ ಮತ್ತು ಕೊಯ್ಲು ಹಂತ",
+          "das_window": "85-150 DAT",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 180,
+            "pdf_page": 100,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಾಯಿ ಕೊಯ್ಲಿನ ಅವಧಿಯಲ್ಲಿ ಮಣ್ಣಿನಲ್ಲಿ ಹದವಾದ ತೇವಾಂಶವಿರಬೇಕು."
+          }
+        }
+      ]
+    },
+    "onion": {
+      "crop_id": "onion",
+      "crop_name_english": "Onion",
+      "crop_name_kannada": "ಈರುಳ್ಳಿ",
+      "growth_stages": [
+        {
+          "stage_id": "establishment_vegetative",
+          "stage_name_english": "Establishment & Vegetative Growth",
+          "stage_name_kannada": "ನಾಟಿ ಮತ್ತು ಎಲೆ ಬೆಳವಣಿಗೆ ಹಂತ",
+          "das_window": "0-35 DAT",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 196,
+            "pdf_page": 110,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ನಾಟಿ ಮಾಡಿದ ಕೂಡಲೇ ಮತ್ತು ಸಸಿಗಳು ಬೇರೂರುವವರೆಗೆ ಲಘು ನೀರಾವರಿ ನೀಡಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "bulb_initiation_development",
+          "stage_name_english": "Bulb Initiation & Enlargement",
+          "stage_name_kannada": "ಗೆಡ್ಡೆ ಕಟ್ಟುವ ಮತ್ತು ಬೆಳೆಯುವ ಹಂತ",
+          "das_window": "45-75 DAT",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "moisture_fluctuation": "Alternate drying and heavy watering causes bulb splitting and double bulbs."
+          },
+          "mitigation_practices": [
+            "Maintain uniform, light, frequent irrigations (every 6-8 days in red soil, 10-12 days in black soil)."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 197,
+            "pdf_page": 110,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಗೆಡ್ಡೆ ಕಟ್ಟುವ ಮತ್ತು ದಪ್ಪಗಾಗುವ ಹಂತದಲ್ಲಿ ನೀರಿನ ಕೊರತೆಯಾಗಬಾರದು. ನೀರಿನ ಏರಿಳಿತವಾದರೆ ಗೆಡ್ಡೆಗಳು ಸೀಳುತ್ತವೆ."
+          }
+        },
+        {
+          "stage_id": "maturity_harvest",
+          "stage_name_english": "Maturity (Neck Fall) & Harvesting",
+          "stage_name_kannada": "ಕುತ್ತಿಗೆ ಮುರಿಯುವ ಮತ್ತು ಕಟಾವು ಹಂತ",
+          "das_window": "85-105 DAT",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "irrigation_withholding": "Stop irrigation 10-15 days before harvest to enhance storage life and prevent rotting."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 198,
+            "pdf_page": 111,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಟಾವಿಗೆ 10-15 ದಿನಗಳ ಮುಂಚಿತವಾಗಿ ನೀರು ಕೊಡುವುದನ್ನು ನಿಲ್ಲಿಸಬೇಕು."
+          }
+        }
+      ]
+    },
+    "wheat": {
+      "crop_id": "wheat",
+      "crop_name_english": "Wheat",
+      "crop_name_kannada": "ಗೋಧಿ",
+      "growth_stages": [
+        {
+          "stage_id": "crown_root_initiation_cri",
+          "stage_name_english": "Crown Root Initiation (CRI) Stage",
+          "stage_name_kannada": "ಕಿರೀಟ ಬೇರು ಬಿಡುವ ಹಂತ",
+          "das_window": "20-25 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "cri_sensitivity": "MOST CRITICAL - moisture stress at CRI leads to severe tillering failure and up to 35-40% yield drop."
+          },
+          "mitigation_practices": [
+            "Provide first irrigation strictly at 20-25 DAS (CRI stage)."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 32,
+            "pdf_page": 19,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಿರೀಟ ಬೇರು ಬಿಡುವ ಹಂತ (20-25 ದಿನ): ಇದು ಗೋಧಿ ಬೆಳೆಗೆ ಅತ್ಯಂತ ಮಹತ್ವದ ಹಂತ, ಈ ಹಂತದಲ್ಲಿ ಮೊದಲ ನೀರಾವರಿ ಕಡ್ಡಾಯವಾಗಿ ನೀಡಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "tillering_jointing",
+          "stage_name_english": "Tillering & Late Jointing Stage",
+          "stage_name_kannada": "ಕವಲೊಡೆಯುವ ಮತ್ತು ಗಿಣ್ಣು ಕಟ್ಟುವ ಹಂತ",
+          "das_window": "40-45 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 32,
+            "pdf_page": 19,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕವಲೊಡೆಯುವ ಹಂತ (40-45 ದಿನ) ಹಾಗೂ ಗಿಣ್ಣು ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ಎರಡನೇ ಮತ್ತು ಮೂರನೇ ನೀರಾವರಿ ಒದಗಿಸಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "flowering",
+          "stage_name_english": "Flowering / Heading Stage",
+          "stage_name_kannada": "ಹೂವಾಡುವ ಮತ್ತು ತೆನೆ ಹೊರಬರುವ ಹಂತ",
+          "das_window": "60-65 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "thermal_heat_stress": "High temperatures during flowering accelerate heading and cause floret sterility."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 32,
+            "pdf_page": 19,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹೂವಾಡುವ ಹಂತ (60-65 ದಿನ): ತೆನೆ ಹೊರಬಂದು ಹೂ ಬಿಡುವಾಗ ನೀರಿನ ಅಭಾವವಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "milk_dough",
+          "stage_name_english": "Milk & Dough Stage",
+          "stage_name_kannada": "ಹಾಲು ಮತ್ತು ಹಿಟ್ಟು ತುಂಬುವ ಹಂತ",
+          "das_window": "80-85 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "terminal_heat": "Terminal dry heat accelerates drying, causing shriveled grains."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 32,
+            "pdf_page": 19,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಾಳು ಹಾಲು ತುಂಬುವ (80-85 ದಿನ) ಮತ್ತು ಹಿಟ್ಟು ತುಂಬುವ ಹಂತದಲ್ಲಿ ನೀರಾವರಿ ನೀಡುವುದು."
+          }
+        }
+      ]
+    },
+    "sunflower": {
+      "crop_id": "sunflower",
+      "crop_name_english": "Sunflower",
+      "crop_name_kannada": "ಸೂರ್ಯಕಾಂತಿ",
+      "growth_stages": [
+        {
+          "stage_id": "button_bud_stage",
+          "stage_name_english": "Button / Star Bud Stage",
+          "stage_name_kannada": "ಮೊಗ್ಗು ಬರುವ ಹಂತ",
+          "das_window": "30-35 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "moisture_stress": "Moisture deficit at button stage reduces flower head diameter."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 82,
+            "pdf_page": 47,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಮೊಗ್ಗು ಬಿಡುವ ಹಂತ (30-35 ದಿನ), ಹೂ ಬಿಡುವ ಹಂತ ಮತ್ತು ಬೀಜ ತುಂಬುವ ಹಂತಗಳಲ್ಲಿ ನೀರು ಕೊಡುವುದು ಅಗತ್ಯ."
+          }
+        },
+        {
+          "stage_id": "flowering",
+          "stage_name_english": "Flowering Stage",
+          "stage_name_kannada": "ಹೂವಾಡುವ ಹಂತ",
+          "das_window": "45-55 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "pollinator_activity": "Heavy continuous rains impair bee pollination and seed set."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 82,
+            "pdf_page": 47,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹೂ ಬಿಡುವ ಸಮಯದಲ್ಲಿ ನೀರಿನ ಕೊರತೆಯಾಗದಂತೆ ಎಚ್ಚರವಹಿಸಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "seed_filling",
+          "stage_name_english": "Seed Setting & Grain Filling",
+          "stage_name_kannada": "ಬೀಜ ಕಟ್ಟುವ ಮತ್ತು ತುಂಬುವ ಹಂತ",
+          "das_window": "65-80 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "seed_emptiness": "Moisture deficit causes central floret emptiness (chaffy seeds)."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 82,
+            "pdf_page": 47,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಬೀಜ ತುಂಬುವ ಹಂತದಲ್ಲಿ (65-70 ದಿನ) ನೀರು ಕೊಡುವುದರಿಂದ ಬೀಜಗಳು ಗಟ್ಟಿಯಾಗಿ ತುಂಬುತ್ತವೆ."
+          }
+        }
+      ]
+    },
+    "safflower": {
+      "crop_id": "safflower",
+      "crop_name_english": "Safflower",
+      "crop_name_kannada": "ಕುಸುಬೆ",
+      "growth_stages": [
+        {
+          "stage_id": "rosette_stage",
+          "stage_name_english": "Rosette Stage",
+          "stage_name_kannada": "ರೋಸೆಟ್ ಹಂತ",
+          "das_window": "20-35 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "drought_tolerance": "Deep taproot enables strong drought tolerance during rosette stage."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 91,
+            "pdf_page": 51,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ರೋಸೆಟ್ ಹಂತದಲ್ಲಿ ಆಳವಾದ ಬೇರು ಬಿಟ್ಟು ಬರವನ್ನು ತಡೆದುಕೊಳ್ಳುತ್ತದೆ."
+          }
+        },
+        {
+          "stage_id": "elongation_branching",
+          "stage_name_english": "Stem Elongation & Branching",
+          "stage_name_kannada": "ಕಾಂಡ ಬೆಳವಣಿಗೆ ಮತ್ತು ಕವಲೊಡೆಯುವ ಹಂತ",
+          "das_window": "45-55 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "mitigation_practices": [
+            "Apply one protective irrigation at 45-50 DAS if soil is severely depleted."
+          ],
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 92,
+            "pdf_page": 52,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕವಲೊಡೆಯುವ ಹಂತದಲ್ಲಿ (45-50 ದಿನ) ಒಂದು ರಕ್ಷಣಾತ್ಮಕ ನೀರು ನೀಡಿದರೆ ಶೇ. 40-50 ಹೆಚ್ಚು ಇಳುವರಿ ಬರುತ್ತದೆ."
+          }
+        },
+        {
+          "stage_id": "flowering_seed_setting",
+          "stage_name_english": "Flowering & Seed Setting",
+          "stage_name_kannada": "ಹೂವಾಡುವ ಮತ್ತು ಕಾಳು ಕಟ್ಟುವ ಹಂತ",
+          "das_window": "70-85 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 92,
+            "pdf_page": 52,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹೂ ಬಿಡುವ ಹಂತದಲ್ಲಿ (70-75 ದಿನ) ತೇವಾಂಶವಿದ್ದರೆ ಎರಡನೇ ನೀರಾವರಿ ಒದಗಿಸುವುದು."
+          }
+        }
+      ]
+    },
+    "bajra": {
+      "crop_id": "bajra",
+      "crop_name_english": "Bajra / Pearl Millet",
+      "crop_name_kannada": "ಸಜ್ಜೆ",
+      "growth_stages": [
+        {
+          "stage_id": "tillering",
+          "stage_name_english": "Tillering Stage",
+          "stage_name_kannada": "ಕವಲೊಡೆಯುವ ಹಂತ",
+          "das_window": "20-30 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 38,
+            "pdf_page": 22,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕವಲೊಡೆಯುವ ಹಂತದಲ್ಲಿ ಕಳೆ ತೆಗೆದು ಮಣ್ಣು ಸಡಿಲಗೊಳಿಸಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "booting_flowering",
+          "stage_name_english": "Booting & Flowering Stage",
+          "stage_name_kannada": "ತೆನೆ ಹೊರಬರುವ ಮತ್ತು ಹೂವಾಡುವ ಹಂತ",
+          "das_window": "40-55 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "drought_sensitivity": "Moisture stress during boot leaf/flowering severely impairs grain setting."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 39,
+            "pdf_page": 23,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ತೆನೆ ಹೊರಬರುವ ಮತ್ತು ಹೂ ಬಿಡುವ ಹಂತದಲ್ಲಿ ತೇವಾಂಶದ ಕೊರತೆಯಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "grain_fill",
+          "stage_name_english": "Grain Filling Stage",
+          "stage_name_kannada": "ಕಾಳು ಕಟ್ಟುವ ಹಂತ",
+          "das_window": "60-75 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 39,
+            "pdf_page": 23,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಾಳು ಬೆಳೆಯುವ ಹಂತದಲ್ಲಿ ಮಳೆಯಿಲ್ಲದಿದ್ದರೆ ಒಂದು ರಕ್ಷಣಾತ್ಮಕ ನೀರು ಕೊಡುವುದು."
+          }
+        }
+      ]
+    },
+    "greengram_blackgram": {
+      "crop_id": "greengram_blackgram",
+      "crop_name_english": "Greengram & Blackgram",
+      "crop_name_kannada": "ಹೆಸರು ಮತ್ತು ಉದ್ದು",
+      "growth_stages": [
+        {
+          "stage_id": "vegetative",
+          "stage_name_english": "Vegetative Stage",
+          "stage_name_kannada": "ಸಸ್ಯ ಬೆಳವಣಿಗೆ ಹಂತ",
+          "das_window": "15-25 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 56,
+            "pdf_page": 33,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಆರಂಭಿಕ ಹಂತದಲ್ಲಿ ಕಳೆ ರಹಿತವಾಗಿರಿಸುವುದು."
+          }
+        },
+        {
+          "stage_id": "flowering",
+          "stage_name_english": "Flowering Stage",
+          "stage_name_kannada": "ಹೂ ಬಿಡುವ ಹಂತ",
+          "das_window": "30-40 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "waterlogging": "Extremely sensitive to standing water; causes immediate yellowing and root rot."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 57,
+            "pdf_page": 33,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹೂ ಬಿಡುವ ಸಮಯದಲ್ಲಿ ಮತ್ತು ಕಾಯಿ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ತೇವಾಂಶದ ಕೊರತೆಯಾದರೆ ರಕ್ಷಣಾತ್ಮಕ ನೀರು ಒದಗಿಸಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "pod_maturation",
+          "stage_name_english": "Pod Maturation & Pickings",
+          "stage_name_kannada": "ಕಾಯಿ ಬಲಿಯುವ ಹಂತ",
+          "das_window": "50-65 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "unseasonal_rain": "Rain at maturity causes in-pod sprouting of grains."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 57,
+            "pdf_page": 33,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಾಯಿಗಳು ಕಪ್ಪಾಗಿ ಒಣಗಿದಾಗ ತಕ್ಷಣ ಕೊಯ್ಲು ಮಾಡಬೇಕು."
+          }
+        }
+      ]
+    },
+    "sugarcane": {
+      "crop_id": "sugarcane",
+      "crop_name_english": "Sugarcane",
+      "crop_name_kannada": "ಕಬ್ಬು",
+      "growth_stages": [
+        {
+          "stage_id": "germination",
+          "stage_name_english": "Germination Phase",
+          "stage_name_kannada": "ಮೊಳಕೆ ಹಂತ",
+          "das_window": "0-35 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 134,
+            "pdf_page": 75,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಬ್ಬು ನಾಟಿ ಮಾಡಿದ ತಕ್ಷಣ ಮತ್ತು 7-8 ದಿನಗಳ ಅಂತರದಲ್ಲಿ ಮೊಳಕೆ ಬರುವವರೆಗೆ ನೀರು ಹಾಯಿಸಬೇಕು."
+          }
+        },
+        {
+          "stage_id": "formative_tillering",
+          "stage_name_english": "Formative & Tillering Stage",
+          "stage_name_kannada": "ಮರಿ ಒಡೆಯುವ ಹಂತ",
+          "das_window": "35-100 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "moisture_stress": "CRITICAL - moisture stress reduces tiller production and stalk density."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 136,
+            "pdf_page": 76,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಮರಿ ಒಡೆಯುವ ಹಂತ (60-120 ದಿನ): ಇದು ಕಬ್ಬಿನ ಬೆಳೆಗೆ ಅತ್ಯಂತ ಮಹತ್ವದ ಹಂತ, ನಿಯಮಿತ ನೀರಾವರಿ ಕಡ್ಡಾಯ."
+          }
+        },
+        {
+          "stage_id": "grand_growth",
+          "stage_name_english": "Grand Growth / Cane Elongation Stage",
+          "stage_name_kannada": "ಕಾಂಡ ಬೆಳೆಯುವ (ಗ್ರ್ಯಾಂಡ್ ಗ್ರೋತ್) ಹಂತ",
+          "das_window": "100-270 DAS",
+          "is_critical_moisture_stage": true,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "drought_stress": "Water deficit shortens internodes and reduces cane tonnage."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 136,
+            "pdf_page": 76,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಾಂಡ ಬೆಳೆಯುವ ಅವಧಿಯಲ್ಲಿ ಗರಿಷ್ಠ ಪ್ರಮಾಣದ ನೀರು ಅಗತ್ಯವಿರುತ್ತದೆ."
+          }
+        },
+        {
+          "stage_id": "ripening_maturity",
+          "stage_name_english": "Ripening & Maturity Phase",
+          "stage_name_kannada": "ಪಕ್ವತೆ ಮತ್ತು ಸಕ್ಕರೆ ತುಂಬುವ ಹಂತ",
+          "das_window": "270-360 DAS",
+          "is_critical_moisture_stage": false,
+          "classification": "AUTHENTICATED_PRIMARY",
+          "audit_disposition": "AUTHENTICATED_PRIMARY",
+          "stress_sensitivity": {
+            "irrigation_withholding": "Withhold irrigation 15-20 days before harvest to build sucrose concentration."
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 137,
+            "pdf_page": 76,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಟಾವಿಗೆ 15 ದಿನಗಳ ಮುಂಚಿತವಾಗಿ ನೀರು ಕೊಡುವುದನ್ನು ನಿಲ್ಲಿಸುವುದರಿಂದ ಸಕ್ಕರೆ ಇಳುವರಿ ಹೆಚ್ಚುತ್ತದೆ."
+          }
+        }
+      ]
+    }
+  }
+}

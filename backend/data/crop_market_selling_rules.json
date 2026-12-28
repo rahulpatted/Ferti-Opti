@@ -1,0 +1,799 @@
+{
+  "catalog_metadata": {
+    "schema_version": "1.1.0",
+    "catalog_name": "Agricultural Market Policy & Mandi Selling Evidence Catalog",
+    "governance_scope": "Statutory Minimum Support Prices (MSP), Fair & Remunerative Prices (FRP), and Karnataka APMC Mandi Infrastructure",
+    "primary_authorities": [
+      "Commission for Agricultural Costs and Prices (CACP), Department of Agriculture & Farmers Welfare (DAC&FW), Government of India",
+      "Cabinet Committee on Economic Affairs (CCEA), Government of India",
+      "Karnataka State Agricultural Marketing Board (KSAMB) APMC Directory"
+    ],
+    "workflow_status": "FROZEN",
+    "total_supported_crops": 15,
+    "classification_standards": {
+      "primary_current": "PRIMARY_CURRENT",
+      "primary_historical": "PRIMARY_HISTORICAL",
+      "derived": "DERIVED",
+      "model_output": "MODEL_OUTPUT",
+      "risk_signal": "ENGINE_RISK_SIGNAL",
+      "missing": "NOT_SPECIFIED_IN_SOURCE",
+      "unsupported": "NOT_COVERED"
+    }
+  },
+  "crops": {
+    "bengal_gram": {
+      "crop_id": "bengal_gram",
+      "crop_name": "Bengal Gram / Chickpea",
+      "statutory_price_support": {
+        "pricing_mechanism": "MINIMUM_SUPPORT_PRICE",
+        "is_covered": true,
+        "notified_msp_rs_qtl": 5440.0,
+        "marketing_season": "Rabi Marketing Season (RMS) 2024-25",
+        "procurement_agency": "National Agricultural Cooperative Marketing Federation of India (NAFED) / State Agencies under PSS",
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "CACP Price Policy for Rabi Crops 2024-25 / DAC&FW Notification",
+        "source_reference": "Table 1.1: Minimum Support Prices for Rabi Crops",
+        "source_excerpt": "The Minimum Support Price for Gram (Bengal Gram) is notified at Rs. 5440 per quintal for RMS 2024-25."
+      },
+      "apmc_mandi_channels": [
+        {
+          "mandi_id": "gadag_apmc",
+          "mandi_name": "Gadag APMC Mandi",
+          "district": "Gadag",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Gadag Market Yard"
+        },
+        {
+          "mandi_id": "dharwad_apmc",
+          "mandi_name": "Dharwad APMC Mandi",
+          "district": "Dharwad",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Dharwad Market Yard"
+        },
+        {
+          "mandi_id": "hubballi_apmc",
+          "mandi_name": "Hubballi (Amaragol) APMC Mandi",
+          "district": "Dharwad",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Hubballi Market Yard"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "faq_moisture_standard_pct": 12.0,
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "DAC&FW Fair Average Quality (FAQ) Specifications for Pulses",
+        "source_excerpt": "Moisture content shall not exceed 12.0 per cent by weight for FAQ procurement."
+      },
+      "unspecified_market_attributes": {
+        "private_trader_margin_markup": "NOT_SPECIFIED_IN_SOURCE",
+        "future_price_forecast_statutory_guarantee": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    },
+    "rabi_jowar": {
+      "crop_id": "rabi_jowar",
+      "crop_name": "Rabi Jowar / Sorghum",
+      "statutory_price_support": {
+        "pricing_mechanism": "MINIMUM_SUPPORT_PRICE",
+        "is_covered": true,
+        "notified_msp_rs_qtl": 3225.0,
+        "marketing_season": "Kharif/Rabi Marketing Season 2023-24 / 2024-25",
+        "variety_grade": "Jowar (Maldandi)",
+        "procurement_agency": "Food Corporation of India (FCI) / Karnataka Food & Civil Supplies Corporation (KFCSC)",
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "CACP Price Policy for Kharif/Rabi Crops / DAC&FW Notification",
+        "source_reference": "Table 1.1: MSP for Kharif Crops - Jowar Maldandi",
+        "source_excerpt": "The Minimum Support Price for Jowar (Maldandi) is notified at Rs. 3225 per quintal."
+      },
+      "apmc_mandi_channels": [
+        {
+          "mandi_id": "gadag_apmc",
+          "mandi_name": "Gadag APMC Mandi",
+          "district": "Gadag",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Gadag Market Yard"
+        },
+        {
+          "mandi_id": "bagalkot_apmc",
+          "mandi_name": "Bagalkot APMC Mandi",
+          "district": "Bagalkot",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Bagalkot Market Yard"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "faq_moisture_standard_pct": 12.0,
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "DAC&FW Fair Average Quality (FAQ) Specifications for Coarse Cereals",
+        "source_excerpt": "Moisture content shall not exceed 12.0 per cent by weight for FAQ procurement."
+      },
+      "unspecified_market_attributes": {
+        "fodder_market_rate_statutory": "NOT_SPECIFIED_IN_SOURCE",
+        "private_trader_margin_markup": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    },
+    "groundnut": {
+      "crop_id": "groundnut",
+      "crop_name": "Groundnut / Peanut",
+      "statutory_price_support": {
+        "pricing_mechanism": "MINIMUM_SUPPORT_PRICE",
+        "is_covered": true,
+        "notified_msp_rs_qtl": 6377.0,
+        "marketing_season": "Kharif Marketing Season (KMS) 2023-24",
+        "procurement_agency": "NAFED under Price Support Scheme (PSS)",
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "CACP Price Policy for Kharif Crops 2023-24 / DAC&FW Notification",
+        "source_reference": "Table 1.1: MSP for Oilseeds - Groundnut-in-shell",
+        "source_excerpt": "The Minimum Support Price for Groundnut (in shell) is notified at Rs. 6377 per quintal for KMS 2023-24."
+      },
+      "apmc_mandi_channels": [
+        {
+          "mandi_id": "gadag_apmc",
+          "mandi_name": "Gadag APMC Mandi",
+          "district": "Gadag",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Gadag Market Yard"
+        },
+        {
+          "mandi_id": "hubballi_apmc",
+          "mandi_name": "Hubballi APMC Mandi",
+          "district": "Dharwad",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Hubballi Market Yard"
+        },
+        {
+          "mandi_id": "haveri_apmc",
+          "mandi_name": "Haveri APMC Mandi",
+          "district": "Haveri",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Haveri Market Yard"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "faq_moisture_standard_pct": 9.0,
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "DAC&FW Fair Average Quality (FAQ) Specifications for Oilseeds",
+        "source_excerpt": "Moisture content shall not exceed 9.0 per cent by weight for FAQ Groundnut in shell."
+      },
+      "unspecified_market_attributes": {
+        "oil_mill_crushing_premium_statutory": "NOT_SPECIFIED_IN_SOURCE",
+        "private_trader_margin_markup": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    },
+    "cotton": {
+      "crop_id": "cotton",
+      "crop_name": "Cotton",
+      "statutory_price_support": {
+        "pricing_mechanism": "MINIMUM_SUPPORT_PRICE",
+        "is_covered": true,
+        "notified_msp_medium_staple_rs_qtl": 6620.0,
+        "notified_msp_long_staple_rs_qtl": 7020.0,
+        "marketing_season": "Cotton Season 2023-24",
+        "procurement_agency": "Cotton Corporation of India (CCI)",
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "CACP Price Policy for Kharif Crops 2023-24 / DAC&FW Notification",
+        "source_reference": "Table 1.1: MSP for Commercial Crops - Raw Cotton (Kapas)",
+        "source_excerpt": "The Minimum Support Price for Medium Staple Cotton is Rs. 6620/qtl and Long Staple Cotton is Rs. 7020/qtl for 2023-24."
+      },
+      "apmc_mandi_channels": [
+        {
+          "mandi_id": "gadag_apmc",
+          "mandi_name": "Gadag APMC Mandi",
+          "district": "Gadag",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Gadag Market Yard"
+        },
+        {
+          "mandi_id": "ranebennur_apmc",
+          "mandi_name": "Ranebennur APMC Mandi",
+          "district": "Haveri",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Ranebennur Market Yard"
+        },
+        {
+          "mandi_id": "hubballi_apmc",
+          "mandi_name": "Hubballi APMC Mandi",
+          "district": "Dharwad",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Hubballi Market Yard"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "faq_moisture_standard_pct": 8.0,
+        "max_tolerance_moisture_pct": 12.0,
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "Cotton Corporation of India FAQ Procurement Guidelines",
+        "source_excerpt": "Standard moisture content for raw cotton is 8%; moisture up to 12% is acceptable with proportional weight deduction."
+      },
+      "unspecified_market_attributes": {
+        "ginning_mill_private_premium": "NOT_SPECIFIED_IN_SOURCE",
+        "yarn_export_parity_statutory": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    },
+    "maize": {
+      "crop_id": "maize",
+      "crop_name": "Maize / Corn",
+      "statutory_price_support": {
+        "pricing_mechanism": "MINIMUM_SUPPORT_PRICE",
+        "is_covered": true,
+        "notified_msp_rs_qtl": 2090.0,
+        "marketing_season": "Kharif Marketing Season (KMS) 2023-24",
+        "procurement_agency": "FCI / State Agencies under PSS",
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "CACP Price Policy for Kharif Crops 2023-24 / DAC&FW Notification",
+        "source_reference": "Table 1.1: MSP for Cereals - Maize",
+        "source_excerpt": "The Minimum Support Price for Maize is notified at Rs. 2090 per quintal for KMS 2023-24."
+      },
+      "apmc_mandi_channels": [
+        {
+          "mandi_id": "haveri_apmc",
+          "mandi_name": "Haveri APMC Mandi",
+          "district": "Haveri",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Haveri Market Yard"
+        },
+        {
+          "mandi_id": "ranebennur_apmc",
+          "mandi_name": "Ranebennur APMC Mandi",
+          "district": "Haveri",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Ranebennur Market Yard"
+        },
+        {
+          "mandi_id": "gadag_apmc",
+          "mandi_name": "Gadag APMC Mandi",
+          "district": "Gadag",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Gadag Market Yard"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "faq_moisture_standard_pct": 14.0,
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "DAC&FW Fair Average Quality (FAQ) Specifications for Coarse Grains",
+        "source_excerpt": "Moisture content shall not exceed 14.0 per cent by weight for FAQ Maize procurement."
+      },
+      "unspecified_market_attributes": {
+        "poultry_feed_industry_demand_forecast": "NOT_SPECIFIED_IN_SOURCE",
+        "starch_industry_premium": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    },
+    "red_gram": {
+      "crop_id": "red_gram",
+      "crop_name": "Red Gram / Pigeonpea / Tur",
+      "statutory_price_support": {
+        "pricing_mechanism": "MINIMUM_SUPPORT_PRICE",
+        "is_covered": true,
+        "notified_msp_rs_qtl": 7000.0,
+        "marketing_season": "Kharif Marketing Season (KMS) 2023-24",
+        "procurement_agency": "NAFED / National Consumer Cooperative Federation (NCCF)",
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "CACP Price Policy for Kharif Crops 2023-24 / DAC&FW Notification",
+        "source_reference": "Table 1.1: MSP for Pulses - Tur (Arhar)",
+        "source_excerpt": "The Minimum Support Price for Tur (Arhar / Red Gram) is notified at Rs. 7000 per quintal for KMS 2023-24."
+      },
+      "apmc_mandi_channels": [
+        {
+          "mandi_id": "kalaburagi_apmc",
+          "mandi_name": "Kalaburagi (Gulbarga) APMC Mandi",
+          "district": "Kalaburagi",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Kalaburagi Market Yard"
+        },
+        {
+          "mandi_id": "gadag_apmc",
+          "mandi_name": "Gadag APMC Mandi",
+          "district": "Gadag",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Gadag Market Yard"
+        },
+        {
+          "mandi_id": "dharwad_apmc",
+          "mandi_name": "Dharwad APMC Mandi",
+          "district": "Dharwad",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Dharwad Market Yard"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "faq_moisture_standard_pct": 12.0,
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "DAC&FW Fair Average Quality (FAQ) Specifications for Pulses",
+        "source_excerpt": "Moisture content shall not exceed 12.0 per cent by weight for FAQ procurement."
+      },
+      "unspecified_market_attributes": {
+        "dal_mill_processing_margin": "NOT_SPECIFIED_IN_SOURCE",
+        "private_trader_margin_markup": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    },
+    "soybean": {
+      "crop_id": "soybean",
+      "crop_name": "Soybean",
+      "statutory_price_support": {
+        "pricing_mechanism": "MINIMUM_SUPPORT_PRICE",
+        "is_covered": true,
+        "notified_msp_rs_qtl": 4600.0,
+        "marketing_season": "Kharif Marketing Season (KMS) 2023-24",
+        "procurement_agency": "NAFED under PSS",
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "CACP Price Policy for Kharif Crops 2023-24 / DAC&FW Notification",
+        "source_reference": "Table 1.1: MSP for Oilseeds - Soybean (Yellow)",
+        "source_excerpt": "The Minimum Support Price for Soybean (Yellow) is notified at Rs. 4600 per quintal for KMS 2023-24."
+      },
+      "apmc_mandi_channels": [
+        {
+          "mandi_id": "belagavi_apmc",
+          "mandi_name": "Belagavi APMC Mandi",
+          "district": "Belagavi",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Belagavi Market Yard"
+        },
+        {
+          "mandi_id": "dharwad_apmc",
+          "mandi_name": "Dharwad APMC Mandi",
+          "district": "Dharwad",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Dharwad Market Yard"
+        },
+        {
+          "mandi_id": "hubballi_apmc",
+          "mandi_name": "Hubballi APMC Mandi",
+          "district": "Dharwad",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Hubballi Market Yard"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "faq_moisture_standard_pct": 12.0,
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "DAC&FW Fair Average Quality (FAQ) Specifications for Oilseeds",
+        "source_excerpt": "Moisture content shall not exceed 12.0 per cent by weight for FAQ Soybean."
+      },
+      "unspecified_market_attributes": {
+        "solvent_extraction_meal_export_parity": "NOT_SPECIFIED_IN_SOURCE",
+        "private_trader_margin_markup": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    },
+    "chilli": {
+      "crop_id": "chilli",
+      "crop_name": "Chilli / Red Pepper",
+      "statutory_price_support": {
+        "pricing_mechanism": "NONE_NO_CENTRAL_MSP",
+        "is_covered": false,
+        "notified_msp_rs_qtl": "NOT_SPECIFIED_IN_SOURCE",
+        "market_intervention_scheme_eligible": true,
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "CACP List of Mandated Agricultural Commodities",
+        "source_excerpt": "Chilli is not covered under the Statutory Minimum Support Price (MSP) mandate; governed by open auction under APMC Act and Market Intervention Scheme (MIS) upon State request."
+      },
+      "apmc_mandi_channels": [
+        {
+          "mandi_id": "byadgi_apmc",
+          "mandi_name": "Byadgi APMC Mandi",
+          "district": "Haveri",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Byadgi Special Market Yard for Chilli"
+        },
+        {
+          "mandi_id": "hubballi_apmc",
+          "mandi_name": "Hubballi APMC Mandi",
+          "district": "Dharwad",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Hubballi Market Yard"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "faq_moisture_standard_pct": "NOT_SPECIFIED_IN_SOURCE",
+        "classification": "NOT_SPECIFIED_IN_SOURCE",
+        "note": "Pricing in Byadgi APMC is determined through commercial sample grading (color, shrivel, capsanthin content) and open e-auction."
+      },
+      "unspecified_market_attributes": {
+        "color_value_oleoresin_statutory_pricing_table": "NOT_SPECIFIED_IN_SOURCE",
+        "cold_storage_subsidy_rate_statutory": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    },
+    "onion": {
+      "crop_id": "onion",
+      "crop_name": "Onion",
+      "statutory_price_support": {
+        "pricing_mechanism": "NONE_NO_CENTRAL_MSP",
+        "is_covered": false,
+        "notified_msp_rs_qtl": "NOT_SPECIFIED_IN_SOURCE",
+        "market_intervention_scheme_eligible": true,
+        "buffer_stocking_agency": "NAFED / NCCF under Price Stabilization Fund (PSF)",
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "Department of Consumer Affairs / CACP List of Mandated Commodities",
+        "source_excerpt": "Onion has no statutory MSP; market stabilization operates via Price Stabilization Fund (PSF) buffer procurement by NAFED/NCCF."
+      },
+      "apmc_mandi_channels": [
+        {
+          "mandi_id": "hubballi_apmc",
+          "mandi_name": "Hubballi APMC Mandi",
+          "district": "Dharwad",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Hubballi Market Yard"
+        },
+        {
+          "mandi_id": "gadag_apmc",
+          "mandi_name": "Gadag APMC Mandi",
+          "district": "Gadag",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Gadag Market Yard"
+        },
+        {
+          "mandi_id": "belagavi_apmc",
+          "mandi_name": "Belagavi APMC Mandi",
+          "district": "Belagavi",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Belagavi Market Yard"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "faq_moisture_standard_pct": "NOT_SPECIFIED_IN_SOURCE",
+        "classification": "NOT_SPECIFIED_IN_SOURCE"
+      },
+      "unspecified_market_attributes": {
+        "export_duty_rate_realtime": "NOT_SPECIFIED_IN_SOURCE",
+        "minimum_export_price_statutory_current": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    },
+    "wheat": {
+      "crop_id": "wheat",
+      "crop_name": "Wheat",
+      "statutory_price_support": {
+        "pricing_mechanism": "MINIMUM_SUPPORT_PRICE",
+        "is_covered": true,
+        "notified_msp_rs_qtl": 2275.0,
+        "marketing_season": "Rabi Marketing Season (RMS) 2024-25",
+        "procurement_agency": "Food Corporation of India (FCI) / State Agencies",
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "CACP Price Policy for Rabi Crops 2024-25 / DAC&FW Notification",
+        "source_reference": "Table 1.1: MSP for Rabi Crops - Wheat",
+        "source_excerpt": "The Minimum Support Price for Wheat is notified at Rs. 2275 per quintal for RMS 2024-25."
+      },
+      "apmc_mandi_channels": [
+        {
+          "mandi_id": "dharwad_apmc",
+          "mandi_name": "Dharwad APMC Mandi",
+          "district": "Dharwad",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Dharwad Market Yard"
+        },
+        {
+          "mandi_id": "belagavi_apmc",
+          "mandi_name": "Belagavi APMC Mandi",
+          "district": "Belagavi",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Belagavi Market Yard"
+        },
+        {
+          "mandi_id": "gadag_apmc",
+          "mandi_name": "Gadag APMC Mandi",
+          "district": "Gadag",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Gadag Market Yard"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "faq_moisture_standard_pct": 12.0,
+        "max_tolerance_moisture_pct": 14.0,
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "Uniform Specifications for Wheat Procurement by FCI",
+        "source_excerpt": "Standard moisture content for wheat procurement shall not exceed 12.0%; up to 14% with value cut."
+      },
+      "unspecified_market_attributes": {
+        "flour_mill_private_premium": "NOT_SPECIFIED_IN_SOURCE",
+        "private_trader_margin_markup": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    },
+    "sunflower": {
+      "crop_id": "sunflower",
+      "crop_name": "Sunflower",
+      "statutory_price_support": {
+        "pricing_mechanism": "MINIMUM_SUPPORT_PRICE",
+        "is_covered": true,
+        "notified_msp_rs_qtl": 6760.0,
+        "marketing_season": "Kharif Marketing Season (KMS) 2023-24",
+        "procurement_agency": "NAFED under PSS",
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "CACP Price Policy for Kharif Crops 2023-24 / DAC&FW Notification",
+        "source_reference": "Table 1.1: MSP for Oilseeds - Sunflower Seed",
+        "source_excerpt": "The Minimum Support Price for Sunflower Seed is notified at Rs. 6760 per quintal for KMS 2023-24."
+      },
+      "apmc_mandi_channels": [
+        {
+          "mandi_id": "gadag_apmc",
+          "mandi_name": "Gadag APMC Mandi",
+          "district": "Gadag",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Gadag Market Yard"
+        },
+        {
+          "mandi_id": "bagalkot_apmc",
+          "mandi_name": "Bagalkot APMC Mandi",
+          "district": "Bagalkot",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Bagalkot Market Yard"
+        },
+        {
+          "mandi_id": "koppal_apmc",
+          "mandi_name": "Koppal APMC Mandi",
+          "district": "Koppal",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Koppal Market Yard"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "faq_moisture_standard_pct": 9.0,
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "DAC&FW Fair Average Quality (FAQ) Specifications for Oilseeds",
+        "source_excerpt": "Moisture content shall not exceed 9.0 per cent by weight for FAQ Sunflower seed."
+      },
+      "unspecified_market_attributes": {
+        "oil_content_differential_pricing_statutory": "NOT_SPECIFIED_IN_SOURCE",
+        "private_trader_margin_markup": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    },
+    "safflower": {
+      "crop_id": "safflower",
+      "crop_name": "Safflower",
+      "kannada_name": "ಕುಸುಬೆ",
+      "statutory_price_support": {
+        "pricing_mechanism": "MINIMUM_SUPPORT_PRICE",
+        "is_covered": true,
+        "notified_msp_rs_qtl": 5800.0,
+        "marketing_season": "Rabi Marketing Season (RMS) 2024-25",
+        "procurement_agency": "NAFED under PSS",
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "CACP Price Policy for Rabi Crops 2024-25 / DAC&FW Notification",
+        "source_reference": "Table 1.1: MSP for Rabi Crops - Safflower",
+        "source_excerpt": "The Minimum Support Price for Safflower is notified at Rs. 5800 per quintal for RMS 2024-25."
+      },
+      "apmc_mandi_channels": [
+        {
+          "mandi_id": "annigeri_apmc",
+          "mandi_name": "Annigeri APMC Mandi",
+          "district": "Dharwad",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Annigeri Market Yard"
+        },
+        {
+          "mandi_id": "gadag_apmc",
+          "mandi_name": "Gadag APMC Mandi",
+          "district": "Gadag",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Gadag Market Yard"
+        },
+        {
+          "mandi_id": "dharwad_apmc",
+          "mandi_name": "Dharwad APMC Mandi",
+          "district": "Dharwad",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Dharwad Market Yard"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "faq_moisture_standard_pct": 9.0,
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "DAC&FW Fair Average Quality (FAQ) Specifications for Oilseeds",
+        "source_excerpt": "Moisture content shall not exceed 9.0 per cent by weight for FAQ Safflower seed."
+      },
+      "unspecified_market_attributes": {
+        "cold_pressed_oil_premium_statutory": "NOT_SPECIFIED_IN_SOURCE",
+        "private_trader_margin_markup": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    },
+    "bajra": {
+      "crop_id": "bajra",
+      "crop_name": "Bajra / Pearl Millet",
+      "statutory_price_support": {
+        "pricing_mechanism": "MINIMUM_SUPPORT_PRICE",
+        "is_covered": true,
+        "notified_msp_rs_qtl": 2500.0,
+        "marketing_season": "Kharif Marketing Season (KMS) 2023-24",
+        "procurement_agency": "State Procurement Agencies / FCI",
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "CACP Price Policy for Kharif Crops 2023-24 / DAC&FW Notification",
+        "source_reference": "Table 1.1: MSP for Cereals - Bajra",
+        "source_excerpt": "The Minimum Support Price for Bajra is notified at Rs. 2500 per quintal for KMS 2023-24."
+      },
+      "apmc_mandi_channels": [
+        {
+          "mandi_id": "bagalkot_apmc",
+          "mandi_name": "Bagalkot APMC Mandi",
+          "district": "Bagalkot",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Bagalkot Market Yard"
+        },
+        {
+          "mandi_id": "koppal_apmc",
+          "mandi_name": "Koppal APMC Mandi",
+          "district": "Koppal",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Koppal Market Yard"
+        },
+        {
+          "mandi_id": "gadag_apmc",
+          "mandi_name": "Gadag APMC Mandi",
+          "district": "Gadag",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Gadag Market Yard"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "faq_moisture_standard_pct": 12.0,
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "DAC&FW Fair Average Quality (FAQ) Specifications for Coarse Cereals",
+        "source_excerpt": "Moisture content shall not exceed 12.0 per cent by weight for FAQ Bajra."
+      },
+      "unspecified_market_attributes": {
+        "millet_processing_value_addition_statutory": "NOT_SPECIFIED_IN_SOURCE",
+        "private_trader_margin_markup": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    },
+    "greengram_blackgram": {
+      "crop_id": "greengram_blackgram",
+      "crop_name": "Greengram & Blackgram / Pulses",
+      "statutory_price_support": {
+        "pricing_mechanism": "MINIMUM_SUPPORT_PRICE",
+        "is_covered": true,
+        "notified_msp_moong_greengram_rs_qtl": 8558.0,
+        "notified_msp_urad_blackgram_rs_qtl": 6950.0,
+        "marketing_season": "Kharif Marketing Season (KMS) 2023-24",
+        "procurement_agency": "NAFED under PSS",
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "CACP Price Policy for Kharif Crops 2023-24 / DAC&FW Notification",
+        "source_reference": "Table 1.1: MSP for Pulses - Moong and Urad",
+        "source_excerpt": "The Minimum Support Price for Moong is Rs. 8558/qtl and Urad is Rs. 6950/qtl for KMS 2023-24."
+      },
+      "apmc_mandi_channels": [
+        {
+          "mandi_id": "gadag_apmc",
+          "mandi_name": "Gadag APMC Mandi",
+          "district": "Gadag",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Gadag Market Yard"
+        },
+        {
+          "mandi_id": "dharwad_apmc",
+          "mandi_name": "Dharwad APMC Mandi",
+          "district": "Dharwad",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Dharwad Market Yard"
+        },
+        {
+          "mandi_id": "kalaburagi_apmc",
+          "mandi_name": "Kalaburagi APMC Mandi",
+          "district": "Kalaburagi",
+          "state": "Karnataka",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "KSAMB Directory",
+          "source_reference": "KSAMB Major Regulated Markets Directory - Kalaburagi Market Yard"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "faq_moisture_standard_pct": 12.0,
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "DAC&FW Fair Average Quality (FAQ) Specifications for Pulses",
+        "source_excerpt": "Moisture content shall not exceed 12.0 per cent by weight for FAQ procurement."
+      },
+      "unspecified_market_attributes": {
+        "festival_demand_premium_statutory": "NOT_SPECIFIED_IN_SOURCE",
+        "private_trader_margin_markup": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    },
+    "sugarcane": {
+      "crop_id": "sugarcane",
+      "crop_name": "Sugarcane",
+      "statutory_price_support": {
+        "pricing_mechanism": "FAIR_AND_REMUNERATIVE_PRICE_FRP",
+        "is_covered": true,
+        "notified_frp_rs_qtl": 315.0,
+        "base_recovery_rate_pct": 10.25,
+        "premium_per_0_1_pct_recovery_rs": 3.07,
+        "marketing_season": "Sugar Season 2023-24 (October-September)",
+        "statutory_authority": "Cabinet Committee on Economic Affairs (CCEA) / Ministry of Consumer Affairs, Food and Public Distribution",
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "Sugarcane (Control) Order, 1966 / CCEA Notification on FRP",
+        "source_reference": "CCEA Notification on FRP of Sugarcane for Sugar Season 2023-24",
+        "source_excerpt": "The Fair and Remunerative Price (FRP) of sugarcane for Sugar Season 2023-24 is fixed at Rs. 315 per quintal linked to a basic recovery rate of 10.25%."
+      },
+      "delivery_channels": [
+        {
+          "channel_type": "DIRECT_SUGAR_FACTORY_GATE",
+          "description": "Direct delivery to licensed cooperative/private sugar mills within the assigned factory command area.",
+          "classification": "PRIMARY_CURRENT",
+          "source_authority": "Karnataka Sugarcane (Regulation of Distribution and Price) Act",
+          "source_reference": "Factory Command Zone Allocation Guidelines"
+        }
+      ],
+      "statutory_procurement_conditions": {
+        "statutory_payment_timeline_days": 14,
+        "classification": "PRIMARY_CURRENT",
+        "source_document": "Sugarcane (Control) Order, 1966 - Clause 3(3)",
+        "source_excerpt": "Payment of cane price shall be made within 14 days from the date of delivery of sugarcane."
+      },
+      "unspecified_market_attributes": {
+        "jaggery_open_market_statutory_price": "NOT_SPECIFIED_IN_SOURCE",
+        "crushing_delay_penalty_private_negotiation": "NOT_SPECIFIED_IN_SOURCE"
+      }
+    }
+  }
+}

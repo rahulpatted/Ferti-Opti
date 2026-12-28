@@ -1,0 +1,86 @@
+{
+  "gadag": {
+    "taluk": "Gadag",
+    "ph": 7.6,
+    "ec": 0.49,
+    "oc": 1.18,
+    "n_kg_acre": 83.55,
+    "p_kg_acre": 7.54,
+    "k_kg_acre": 117.8,
+    "n_kg_ha": 206.46,
+    "p_kg_ha": 18.63,
+    "k_kg_ha": 291.09
+  },
+  "gajendragad": {
+    "taluk": "Gajendragad",
+    "ph": 7.14,
+    "ec": 0.71,
+    "oc": 0.29,
+    "n_kg_acre": 100.29,
+    "p_kg_acre": 7.1,
+    "k_kg_acre": 172.7,
+    "n_kg_ha": 247.82,
+    "p_kg_ha": 17.54,
+    "k_kg_ha": 426.75
+  },
+  "lakshmeshwar": {
+    "taluk": "Lakshmeshwar",
+    "ph": 7.62,
+    "ec": 0.5,
+    "oc": 0.44,
+    "n_kg_acre": 71.29,
+    "p_kg_acre": 3.61,
+    "k_kg_acre": 104.13,
+    "n_kg_ha": 176.16,
+    "p_kg_ha": 8.92,
+    "k_kg_ha": 257.31
+  },
+  "mundargi": {
+    "taluk": "Mundargi",
+    "ph": 7.52,
+    "ec": 0.47,
+    "oc": 0.45,
+    "n_kg_acre": 75.25,
+    "p_kg_acre": 3.74,
+    "k_kg_acre": 102.37,
+    "n_kg_ha": 185.95,
+    "p_kg_ha": 9.24,
+    "k_kg_ha": 252.96
+  },
+  "nargund": {
+    "taluk": "Nargund",
+    "ph": 7.83,
+    "ec": 0.62,
+    "oc": 0.39,
+    "n_kg_acre": 83.54,
+    "p_kg_acre": 6.29,
+    "k_kg_acre": 155.19,
+    "n_kg_ha": 206.43,
+    "p_kg_ha": 15.54,
+    "k_kg_ha": 383.48
+  },
+  "ron": {
+    "taluk": "Ron",
+    "ph": 7.43,
+    "ec": 0.4,
+    "oc": 0.4,
+    "n_kg_acre": 46.09,
+    "p_kg_acre": 8.94,
+    "k_kg_acre": 167.46,
+    "n_kg_ha": 113.89,
+    "p_kg_ha": 22.09,
+    "k_kg_ha": 413.8
+  },
+  "shirahatti": {
+    "taluk": "Shirahatti",
+    "ph": 7.41,
+    "ec": 0.39,
+    "oc": 0.46,
+    "n_kg_acre": 80.63,
+    "p_kg_acre": 7.07,
+    "k_kg_acre": 116.72,
+    "n_kg_ha": 199.24,
+    "p_kg_ha": 17.47,
+    "k_kg_ha": 288.42
+  }
+}

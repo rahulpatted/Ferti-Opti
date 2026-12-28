@@ -1,0 +1,234 @@
+{
+  "schema_version": "1.0.0",
+  "governing_authority": "UAS Dharwad Package of Practices",
+  "crops": {
+    "groundnut": {
+      "crop_name": "Groundnut",
+      "explicit_inm_package": true,
+      "organic_package": {
+        "fym_tonnes_acre_range": [3.0, 4.0],
+        "derived_fym_tonnes_acre": 3.5,
+        "fym_tonnes_ha_range": [7.41, 9.88],
+        "derived_fym_tonnes_ha": 8.65,
+        "seed_treatments": [
+          {
+            "inoculant": "Rhizobium",
+            "dose_g_kg_seed": 10.0,
+            "dose_g_ha": 500.0,
+            "application_method": "seed_treatment_jaggery_slurry",
+            "provenance": {
+              "source_type": "PRIMARY_SOURCE",
+              "source_document": "UAS_DHARWAD_POP_2014",
+              "book_page": 143,
+              "pdf_page": 71,
+              "text_classification": "NORMALIZED_PRIMARY",
+              "source_prescription": "ಬಿತ್ತನೆಗೆ ಮುನ್ನ ಬೀಜಗಳಿಗೆ ಪ್ರತಿ ಕಿ.ಗ್ರಾಂಗೆ 10 ಗ್ರಾಂ ರೈಜೋಬಿಯಂ ಮತ್ತು 10 ಗ್ರಾಂ ರಂಜಕ ಕರಗಿಸುವ ಜೀವಾಣು (ಪಿ.ಎಸ್.ಬಿ) ಕಲ್ಚರ್ ಅನ್ನು ಬೆಲ್ಲದ ಅಂಟಿನೊಂದಿಗೆ ಲೇಪಿಸಬೇಕು."
+            }
+          },
+          {
+            "inoculant": "PSB (Phosphate Solubilizing Bacteria)",
+            "dose_g_kg_seed": 10.0,
+            "dose_g_ha": 500.0,
+            "application_method": "seed_treatment_jaggery_slurry",
+            "provenance": {
+              "source_type": "PRIMARY_SOURCE",
+              "source_document": "UAS_DHARWAD_POP_2014",
+              "book_page": 143,
+              "pdf_page": 71,
+              "text_classification": "NORMALIZED_PRIMARY",
+              "source_prescription": "ಪ್ರತಿ ಕಿ.ಗ್ರಾಂ ಬೀಜಕ್ಕೆ 10 ಗ್ರಾಂ ಪಿ.ಎಸ್.ಬಿ."
+            }
+          }
+        ],
+        "soil_amendments": [
+          {
+            "product": "Gypsum",
+            "dose_kg_ha": 500.0,
+            "dose_kg_acre": 200.0,
+            "stage": "30-40 DAS (pegging)",
+            "provenance": {
+              "source_type": "PRIMARY_SOURCE",
+              "source_document": "UAS_DHARWAD_POP_2014",
+              "book_page": 144,
+              "pdf_page": 71,
+              "text_classification": "NORMALIZED_PRIMARY",
+              "source_prescription": "ಕಡಲೆಕಾಯಿ ಬೆಳೆಗೆ 30-40 ದಿನಗಳಲ್ಲಿ 500 ಕಿ.ಗ್ರಾಂ ಜಿಪ್ಸಂ."
+            }
+          }
+        ]
+      }
+    },
+    "bengal_gram": {
+      "crop_name": "Bengal Gram / Chickpea",
+      "explicit_inm_package": false,
+      "organic_package": {
+        "fym_tonnes_acre_range": [2.0, 2.0],
+        "derived_fym_tonnes_acre": 2.0,
+        "fym_tonnes_ha_range": [5.0, 5.0],
+        "derived_fym_tonnes_ha": 5.0,
+        "seed_treatments": [
+          {
+            "inoculant": "Rhizobium",
+            "dose_g_kg_seed": 10.0,
+            "dose_g_ha": 500.0,
+            "application_method": "seed_treatment_jaggery_slurry",
+            "provenance": {
+              "source_type": "PRIMARY_SOURCE",
+              "source_document": "UAS_DHARWAD_POP_2014",
+              "book_page": 128,
+              "pdf_page": 64,
+              "text_classification": "NORMALIZED_PRIMARY",
+              "source_prescription": "ಕಡಲೆ ಬೀಜಗಳಿಗೆ ಪ್ರತಿ ಕಿ.ಗ್ರಾಂಗೆ 10 ಗ್ರಾಂ ರೈಜೋಬಿಯಂ ಜೀವಾಣು ಗೊಬ್ಬರ ಬೆಲ್ಲದ ನೀರಿನೊಂದಿಗೆ ಲೇಪಿಸಬೇಕು."
+            }
+          },
+          {
+            "inoculant": "PSB (Phosphate Solubilizing Bacteria)",
+            "dose_g_kg_seed": 10.0,
+            "dose_g_ha": 500.0,
+            "application_method": "seed_treatment_jaggery_slurry",
+            "provenance": {
+              "source_type": "PRIMARY_SOURCE",
+              "source_document": "UAS_DHARWAD_POP_2014",
+              "book_page": 128,
+              "pdf_page": 64,
+              "text_classification": "NORMALIZED_PRIMARY",
+              "source_prescription": "ಪ್ರತಿ ಕಿ.ಗ್ರಾಂ ಬೀಜಕ್ಕೆ 10 ಗ್ರಾಂ ಪಿ.ಎಸ್.ಬಿ."
+            }
+          }
+        ]
+      }
+    },
+    "red_gram": {
+      "crop_name": "Red Gram / Pigeonpea",
+      "explicit_inm_package": false,
+      "organic_package": {
+        "fym_tonnes_acre_range": [2.0, 3.0],
+        "derived_fym_tonnes_acre": 2.5,
+        "fym_tonnes_ha_range": [5.0, 7.41],
+        "derived_fym_tonnes_ha": 6.2,
+        "seed_treatments": [
+          {
+            "inoculant": "Rhizobium",
+            "dose_g_kg_seed": 10.0,
+            "dose_g_ha": 500.0,
+            "application_method": "seed_treatment_jaggery_slurry",
+            "provenance": {
+              "source_type": "PRIMARY_SOURCE",
+              "source_document": "UAS_DHARWAD_POP_2014",
+              "book_page": 110,
+              "pdf_page": 55,
+              "text_classification": "NORMALIZED_PRIMARY",
+              "source_prescription": "ತೊಗರಿ ಬೀಜಗಳಿಗೆ ಪ್ರತಿ ಕಿ.ಗ್ರಾಂಗೆ 10 ಗ್ರಾಂ ರೈಜೋಬಿಯಂ ಬೆರೆಸಿ ಬಿತ್ತನೆ ಮಾಡಬೇಕು."
+            }
+          }
+        ]
+      }
+    },
+    "soybean": {
+      "crop_name": "Soybean",
+      "explicit_inm_package": false,
+      "organic_package": {
+        "fym_tonnes_acre_range": [2.0, 3.0],
+        "derived_fym_tonnes_acre": 2.5,
+        "fym_tonnes_ha_range": [5.0, 7.41],
+        "derived_fym_tonnes_ha": 6.2,
+        "seed_treatments": [
+          {
+            "inoculant": "Rhizobium",
+            "dose_g_kg_seed": 10.0,
+            "dose_g_ha": 500.0,
+            "application_method": "seed_treatment_jaggery_slurry",
+            "provenance": {
+              "source_type": "PRIMARY_SOURCE",
+              "source_document": "UAS_DHARWAD_POP_2014",
+              "book_page": 136,
+              "pdf_page": 76,
+              "text_classification": "NORMALIZED_PRIMARY",
+              "source_prescription": "ಸೋಯಾಅವರೆ ಬೀಜಗಳಿಗೆ ಪ್ರತಿ ಕಿ.ಗ್ರಾಂಗೆ 10 ಗ್ರಾಂ ರೈಜೋಬಿಯಂ ಕಲ್ಚರ್ ಲೇಪಿಸಬೇಕು."
+            }
+          }
+        ]
+      }
+    },
+    "maize": {
+      "crop_name": "Maize",
+      "explicit_inm_package": false,
+      "organic_package": {
+        "fym_tonnes_acre_range": [2.5, 4.0],
+        "derived_fym_tonnes_acre": 3.25,
+        "fym_tonnes_ha_range": [6.18, 9.88],
+        "derived_fym_tonnes_ha": 8.03,
+        "seed_treatments": [
+          {
+            "inoculant": "Azospirillum",
+            "dose_g_kg_seed": 20.0,
+            "dose_g_ha": 1000.0,
+            "application_method": "seed_treatment",
+            "provenance": {
+              "source_type": "PRIMARY_SOURCE",
+              "source_document": "UAS_DHARWAD_POP_2014",
+              "book_page": 90,
+              "pdf_page": 46,
+              "text_classification": "NORMALIZED_PRIMARY",
+              "source_prescription": "ಮೆಕ್ಕೆಜೋಳ ಬೆಳೆಗೆ ಎಕರೆಗೆ 2.5-4 ಟನ್ ತಿಪ್ಪೆ ಗೊಬ್ಬರ ಮತ್ತು ಅಜೋಸ್ಪೈರಿಲಂ ಜೀವಾಣು ಲೇಪನ."
+            }
+          }
+        ]
+      }
+    },
+    "cotton_bt": {
+      "crop_name": "Bt Cotton",
+      "explicit_inm_package": false,
+      "organic_package": {
+        "fym_tonnes_ha_range": [10.0, 12.5],
+        "derived_fym_tonnes_ha": 11.25,
+        "fym_tonnes_acre_range": [4.05, 5.06],
+        "derived_fym_tonnes_acre": 4.55,
+        "seed_treatments": [],
+        "provenance": {
+          "source_type": "PRIMARY_SOURCE",
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "book_page": 213,
+          "pdf_page": 114,
+          "text_classification": "NORMALIZED_PRIMARY",
+          "source_prescription": "ಹತ್ತಿ ಬೆಳೆಗೆ ಹೆಕ್ಟೇರಿಗೆ 10-12.5 ಟನ್ ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ."
+        }
+      }
+    }
+  },
+  "liquid_bio_formulations_advisory": {
+    "jeevamrutha": {
+      "name": "Jeevamrutha",
+      "category": "ORGANIC_LIQUID_BIO_ENHANCER",
+      "application_method": "with_irrigation_water_or_soil_drenching",
+      "rate_litres_per_acre": 200,
+      "rate_litres_per_ha_derived": 500,
+      "schedule": "Applied once every 21-30 days through irrigation water",
+      "provenance": {
+        "source_type": "PRIMARY_SOURCE",
+        "source_document": "UAS_DHARWAD_POP_2014",
+        "book_page": 282,
+        "pdf_page": 156,
+        "text_classification": "NORMALIZED_PRIMARY",
+        "source_prescription": "ಜೀವಾಮೃತ: ಪ್ರತಿ ಎಕರೆಗೆ 200 ಲೀಟರ್ ನೀರಾವರಿ ನೀರಿನೊಂದಿಗೆ."
+      },
+      "status": "ADVISORY_ONLY"
+    },
+    "panchagavya": {
+      "name": "Panchagavya",
+      "category": "ORGANIC_FOLIAR_GROWTH_STIMULANT",
+      "application_method": "foliar_spray",
+      "concentration_percent": 3.0,
+      "schedule": "Foliar spray at 30, 45, and 60 DAS",
+      "provenance": {
+        "source_type": "PRIMARY_SOURCE",
+        "source_document": "UAS_DHARWAD_POP_2014",
+        "book_page": 282,
+        "pdf_page": 156,
+        "text_classification": "NORMALIZED_PRIMARY",
+        "source_prescription": "ಪಂಚಗವ್ಯ: ಶೇ. 3 ರ ದ್ರಾವಣ ಸಿಂಪಡಣೆ."
+      },
+      "status": "ADVISORY_ONLY"
+    }
+  }
+}

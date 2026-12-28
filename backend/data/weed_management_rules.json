@@ -1,0 +1,933 @@
+{
+  "schema_version": "1.0.0",
+  "governing_authority": "UAS Dharwad Package of Practices Chapter 10 (Book pp. 291-304)",
+  "crops": {
+    "paddy_direct": {
+      "crop_id": "paddy_direct",
+      "crop_name": "Paddy / Rice (Direct Seeded)",
+      "management_practices": [
+        {
+          "practice_id": "paddy_direct_pre_em_pendimethalin",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 3],
+          "derived_das": 1,
+          "target_weeds": "Annual monocots, dicots, and sedges",
+          "herbicide_active_ingredient": "Pendimethalin 30 EC",
+          "rate_ai_kg_ha": 1.0,
+          "commercial_dose_ha": "3.3 L/ha",
+          "commercial_dose_acre": "1.33 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Spray on moist soil within 0-3 days of seeding using flat fan nozzle.",
+          "mechanical_followup": "One hand weeding at 30-35 DAS.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 295,
+            "pdf_page": 165,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಬಿತ್ತಿದ ಭತ್ತ: ಬಿತ್ತಿದ 0-3 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 3.3 ಲೀಟರ್ ಪೆಂಡಿಮಿಥಾಲಿನ್ 30 ಇ.ಸಿ ಸಿಂಪಡಿಸಬೇಕು."
+          }
+        },
+        {
+          "practice_id": "paddy_direct_post_em_24d",
+          "timing_stage": "post_emergence",
+          "das_window": [25, 30],
+          "derived_das": 28,
+          "target_weeds": "Broadleaf weeds and sedges",
+          "herbicide_active_ingredient": "2,4-D Sodium Salt 80 WP",
+          "rate_ai_kg_ha": 1.0,
+          "commercial_dose_ha": "1.25 kg/ha",
+          "commercial_dose_acre": "500 g/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Foliar spray on actively growing broadleaf weeds at 25-30 DAS.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 295,
+            "pdf_page": 165,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಬಿತ್ತಿದ 25-30 ದಿನಗಳಲ್ಲಿ ಅಗಲ ಎಲೆಯ ಕಳೆಗಳಿಗೆ 2,4-ಡಿ ಸೋಡಿಯಂ ಸಾಲ್ಟ್."
+          }
+        }
+      ]
+    },
+    "paddy_transplanted": {
+      "crop_id": "paddy_transplanted",
+      "crop_name": "Paddy / Rice (Transplanted)",
+      "management_practices": [
+        {
+          "practice_id": "paddy_transplanted_early_post_butachlor",
+          "timing_stage": "early_post_emergence",
+          "das_window": [3, 5],
+          "derived_das": 4,
+          "target_weeds": "Barnyard grass (Echinochloa) and sedges",
+          "herbicide_active_ingredient": "Butachlor 50 EC",
+          "rate_ai_kg_ha": 1.25,
+          "commercial_dose_ha": "2.5 L/ha",
+          "commercial_dose_acre": "1.0 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Apply at 3-5 days after transplanting in standing thin water layer (2-3 cm).",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 295,
+            "pdf_page": 165,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ನಾಟಿ ಭತ್ತ: ನಾಟಿ ಮಾಡಿದ 3-5 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 2.5 ಲೀಟರ್ ಬೂಟಾಕ್ಲೋರ್ 50 ಇ.ಸಿ."
+          }
+        }
+      ]
+    },
+    "jowar": {
+      "crop_id": "jowar",
+      "crop_name": "Sorghum / Jowar",
+      "management_practices": [
+        {
+          "practice_id": "jowar_pre_em_atrazine",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Annual grasses and broadleaf weeds",
+          "herbicide_active_ingredient": "Atrazine 50 WP",
+          "rate_ai_kg_ha": 0.5,
+          "commercial_dose_ha": "1.0 kg/ha",
+          "commercial_dose_acre": "400 g/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Pre-emergence soil spray within 48 hours of sowing in moist seedbed.",
+          "cautions": "Do not apply if pulses or oilseeds are intercropped with Sorghum.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 296,
+            "pdf_page": 166,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಜೋಳ: ಬಿತ್ತನೆಯಾದ 2 ದಿನಗಳ ಒಳಗೆ ಹೆಕ್ಟೇರಿಗೆ 1.0 ಕಿ.ಗ್ರಾಂ (ಎಕರೆಗೆ 400 ಗ್ರಾಂ) ಅಟ್ರಾಜಿನ್ 50 ಡಬ್ಲ್ಯೂ.ಪಿ ಸಿಂಪಡಿಸಬೇಕು."
+          }
+        },
+        {
+          "practice_id": "jowar_post_em_24d",
+          "timing_stage": "post_emergence",
+          "das_window": [25, 30],
+          "derived_das": 28,
+          "target_weeds": "Striga (ಬೆಂಕಿ ಕಳೆ) and broadleaf weeds",
+          "herbicide_active_ingredient": "2,4-D Sodium Salt 80 WP",
+          "rate_ai_kg_ha": 1.0,
+          "commercial_dose_ha": "1.25 kg/ha",
+          "commercial_dose_acre": "500 g/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Direct post-emergence spray directed between crop rows at 25-30 DAS.",
+          "cautions": "Strictly avoid spray drift onto neighboring legume/pulse fields.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 296,
+            "pdf_page": 166,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಬಿತ್ತಿದ 30 ದಿನಗಳ ನಂತರ ಕಳೆಗಳ ತೀವ್ರತೆ ಇದ್ದಲ್ಲಿ 2,4-ಡಿ ಸೋಡಿಯಂ ಸಾಲ್ಟ್ ಸಿಂಪಡಿಸಬೇಕು."
+          }
+        }
+      ]
+    },
+    "maize": {
+      "crop_id": "maize",
+      "crop_name": "Maize (Corn)",
+      "management_practices": [
+        {
+          "practice_id": "maize_pre_em_atrazine",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Annual grasses and broadleaf weeds",
+          "herbicide_active_ingredient": "Atrazine 50 WP",
+          "rate_ai_kg_ha": 1.0,
+          "commercial_dose_ha": "2.0 kg/ha",
+          "commercial_dose_acre": "800 g/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Uniform soil spray within 0-2 days after sowing in moist seedbed.",
+          "mechanical_followup": "Intercultivation at 30-35 DAS.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 296,
+            "pdf_page": 166,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಮೆಕ್ಕೆಜೋಳ: ಬಿತ್ತನೆಯಾದ 2 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 2.0 ಕಿ.ಗ್ರಾಂ (ಎಕರೆಗೆ 800 ಗ್ರಾಂ) ಅಟ್ರಾಜಿನ್ 50 ಡಬ್ಲ್ಯೂ.ಪಿ."
+          }
+        },
+        {
+          "practice_id": "maize_post_em_24d",
+          "timing_stage": "post_emergence",
+          "das_window": [20, 25],
+          "derived_das": 22,
+          "target_weeds": "Broadleaf weeds",
+          "herbicide_active_ingredient": "2,4-D Sodium Salt 80 WP",
+          "rate_ai_kg_ha": 0.5,
+          "commercial_dose_ha": "625 g/ha",
+          "commercial_dose_acre": "250 g/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Inter-row directed foliar spray at 20-25 DAS.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 296,
+            "pdf_page": 166,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಬಿತ್ತಿದ 20-25 ದಿನಗಳಲ್ಲಿ ಅಗಲ ಎಲೆ ಕಳೆಗಳಿಗೆ 2,4-ಡಿ ಸೋಡಿಯಂ ಸಾಲ್ಟ್ ಸಿಂಪಡಣೆ."
+          }
+        }
+      ]
+    },
+    "bajra": {
+      "crop_id": "bajra",
+      "crop_name": "Bajra (Pearl Millet)",
+      "management_practices": [
+        {
+          "practice_id": "bajra_pre_em_atrazine",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Annual grasses and broadleaves",
+          "herbicide_active_ingredient": "Atrazine 50 WP",
+          "rate_ai_kg_ha": 0.5,
+          "commercial_dose_ha": "1.0 kg/ha",
+          "commercial_dose_acre": "400 g/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Pre-emergence soil application within 48 hours of sowing.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 296,
+            "pdf_page": 166,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಸಜ್ಜೆ: ಬಿತ್ತಿದ 0-2 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 1.0 ಕಿ.ಗ್ರಾಂ ಅಟ್ರಾಜಿನ್ 50 ಡಬ್ಲ್ಯೂ.ಪಿ."
+          }
+        }
+      ]
+    },
+    "wheat": {
+      "crop_id": "wheat",
+      "crop_name": "Wheat",
+      "management_practices": [
+        {
+          "practice_id": "wheat_post_em_24d",
+          "timing_stage": "post_emergence",
+          "das_window": [25, 30],
+          "derived_das": 28,
+          "target_weeds": "Broadleaf weeds (Chenopodium, Convolvulus, Melilotus)",
+          "herbicide_active_ingredient": "2,4-D Sodium Salt 80 WP",
+          "rate_ai_kg_ha": 0.8,
+          "commercial_dose_ha": "1.0 kg/ha",
+          "commercial_dose_acre": "400 g/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Apply at 5-7 leaf stage of crop (25-30 DAS). Do not apply before 4-leaf or after jointing.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 296,
+            "pdf_page": 166,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಗೋಧಿ: ಬೆಳೆ 5-7 ಎಲೆಗಳ ಹಂತದಲ್ಲಿದ್ದಾಗ ಹೆಕ್ಟೇರಿಗೆ 1.0 ಕಿ.ಗ್ರಾಂ 2,4-ಡಿ ಸೋಡಿಯಂ ಸಾಲ್ಟ್."
+          }
+        },
+        {
+          "practice_id": "wheat_post_em_isoproturon",
+          "timing_stage": "post_emergence",
+          "das_window": [25, 30],
+          "derived_das": 28,
+          "target_weeds": "Phalaris minor (ಕಣಿಕೆ ಹುಲ್ಲು) and wild oats",
+          "herbicide_active_ingredient": "Isoproturon 75 WP",
+          "rate_ai_kg_ha": 0.75,
+          "commercial_dose_ha": "1.0 kg/ha",
+          "commercial_dose_acre": "400 g/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Spray at 25-30 DAS in moist soil.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 296,
+            "pdf_page": 166,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಗೋಧಿ: ಹುಲ್ಲು ಜಾತಿಯ ಕಳೆಗಳಿಗೆ ಬಿತ್ತಿದ 25-30 ದಿನಗಳಲ್ಲಿ ಐಸೋಪ್ರೋಟುರಾನ್ 75 ಡಬ್ಲ್ಯೂ.ಪಿ."
+          }
+        }
+      ]
+    },
+    "red_gram": {
+      "crop_id": "red_gram",
+      "crop_name": "Red Gram (Pigeonpea / Tur)",
+      "management_practices": [
+        {
+          "practice_id": "red_gram_pre_em_pendimethalin",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Annual grasses and broadleaves",
+          "herbicide_active_ingredient": "Pendimethalin 30 EC",
+          "rate_ai_kg_ha": 1.3,
+          "commercial_dose_ha": "4.33 L/ha",
+          "commercial_dose_acre": "1.75 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Pre-emergence spray on moist soil within 48 hours of sowing.",
+          "mechanical_followup": "One intercultivation or hand weeding at 30-35 DAS.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 296,
+            "pdf_page": 166,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ತೊಗರಿ: ಬಿತ್ತಿದ 0-2 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 4.33 ಲೀಟರ್ ಪೆಂಡಿಮಿಥಾಲಿನ್ 30 ಇ.ಸಿ ಸಿಂಪಡಿಸಬೇಕು."
+          }
+        },
+        {
+          "practice_id": "red_gram_pre_em_alachlor_alt",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Annual monocots and dicots",
+          "herbicide_active_ingredient": "Alachlor 50 EC",
+          "rate_ai_kg_ha": 1.5,
+          "commercial_dose_ha": "3.0 L/ha",
+          "commercial_dose_acre": "1.2 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Pre-emergence soil spray within 2 days of sowing.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 296,
+            "pdf_page": 166,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಪರ್ಯಾಯವಾಗಿ ಅಲಾಕ್ಲೋರ್ 50 ಇ.ಸಿ ಹೆಕ್ಟೇರಿಗೆ 3.0 ಲೀಟರ್."
+          }
+        }
+      ]
+    },
+    "bengal_gram": {
+      "crop_id": "bengal_gram",
+      "crop_name": "Bengal Gram (Chickpea)",
+      "management_practices": [
+        {
+          "practice_id": "bengal_gram_pre_em_pendimethalin",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Broadleaf and grassy weeds",
+          "herbicide_active_ingredient": "Pendimethalin 30 EC",
+          "rate_ai_kg_ha": 1.3,
+          "commercial_dose_ha": "4.33 L/ha",
+          "commercial_dose_acre": "1.75 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Uniform soil spray immediately after sowing in moist seedbed.",
+          "mechanical_followup": "One hand weeding at 25-30 DAS.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 303,
+            "pdf_page": 168,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಕಡಲೆ: ಬಿತ್ತಿದ 0-2 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 4.33 ಲೀಟರ್ ಪೆಂಡಿಮಿಥಾಲಿನ್ 30 ಇ.ಸಿ."
+          }
+        },
+        {
+          "practice_id": "bengal_gram_pre_em_pendimethalin_cs",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Broadleaf and grassy weeds",
+          "herbicide_active_ingredient": "Pendimethalin 38.7 CS",
+          "rate_ai_kg_ha": 1.0,
+          "commercial_dose_ha": "2.67 L/ha",
+          "commercial_dose_acre": "1.08 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Micro-encapsulated formulation: spray on soil surface at 0-2 DAS.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 303,
+            "pdf_page": 168,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಪರ್ಯಾಯವಾಗಿ ಪೆಂಡಿಮಿಥಾಲಿನ್ 38.7 ಸಿ.ಎಸ್ ಹೆಕ್ಟೇರಿಗೆ 2.67 ಲೀಟರ್."
+          }
+        }
+      ]
+    },
+    "greengram": {
+      "crop_id": "greengram",
+      "crop_name": "Greengram (Moong)",
+      "management_practices": [
+        {
+          "practice_id": "greengram_pre_em_pendimethalin",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Early flush grassy and broadleaf weeds",
+          "herbicide_active_ingredient": "Pendimethalin 30 EC",
+          "rate_ai_kg_ha": 1.3,
+          "commercial_dose_ha": "4.33 L/ha",
+          "commercial_dose_acre": "1.75 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Spray on moist soil surface within 48 hours of sowing.",
+          "mechanical_followup": "One hand weeding at 20-25 DAS.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 304,
+            "pdf_page": 168,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಹೆಸರು: ಬಿತ್ತಿದ 0-2 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 4.33 ಲೀಟರ್ ಪೆಂಡಿಮಿಥಾಲಿನ್ 30 ಇ.ಸಿ."
+          }
+        }
+      ]
+    },
+    "blackgram": {
+      "crop_id": "blackgram",
+      "crop_name": "Blackgram (Urad)",
+      "management_practices": [
+        {
+          "practice_id": "blackgram_pre_em_alachlor",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Annual monocots and dicots",
+          "herbicide_active_ingredient": "Alachlor 50 EC",
+          "rate_ai_kg_ha": 1.3,
+          "commercial_dose_ha": "4.0 L/ha",
+          "commercial_dose_acre": "1.6 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Pre-emergence soil application within 48 hours of sowing.",
+          "mechanical_followup": "One hand weeding at 20-25 DAS.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 296,
+            "pdf_page": 166,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಉದ್ದು: ಬಿತ್ತಿದ 0-2 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 4.0 ಲೀಟರ್ ಅಲಾಕ್ಲೋರ್ 50 ಇ.ಸಿ."
+          }
+        }
+      ]
+    },
+    "cowpea": {
+      "crop_id": "cowpea",
+      "crop_name": "Cowpea (Alasandi)",
+      "management_practices": [
+        {
+          "practice_id": "cowpea_pre_em_alachlor",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Annual grasses and dicots",
+          "herbicide_active_ingredient": "Alachlor 50 EC",
+          "rate_ai_kg_ha": 1.3,
+          "commercial_dose_ha": "4.0 L/ha",
+          "commercial_dose_acre": "1.6 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Spray on moist soil surface within 48 hours of sowing.",
+          "mechanical_followup": "One hand weeding at 20-25 DAS.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 304,
+            "pdf_page": 168,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಅಲಸಂದಿ: ಬಿತ್ತಿದ 0-2 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 4.0 ಲೀಟರ್ ಅಲಾಕ್ಲೋರ್ 50 ಇ.ಸಿ."
+          }
+        }
+      ]
+    },
+    "soybean": {
+      "crop_id": "soybean",
+      "crop_name": "Soybean",
+      "management_practices": [
+        {
+          "practice_id": "soybean_pre_em_alachlor",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Annual grasses and broadleaves",
+          "herbicide_active_ingredient": "Alachlor 50 EC",
+          "rate_ai_kg_ha": 1.6,
+          "commercial_dose_ha": "5.3 L/ha",
+          "commercial_dose_acre": "2.15 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Spray on moist soil surface within 48 hours of sowing.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 296,
+            "pdf_page": 166,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಸೋಯಾಅವರೆ: ಬಿತ್ತಿದ 0-2 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 5.3 ಲೀಟರ್ ಅಲಾಕ್ಲೋರ್ 50 ಇ.ಸಿ."
+          }
+        },
+        {
+          "practice_id": "soybean_post_em_imazethapyr",
+          "timing_stage": "post_emergence",
+          "das_window": [20, 25],
+          "derived_das": 22,
+          "target_weeds": "Broadleaf and grassy weeds",
+          "herbicide_active_ingredient": "Imazethapyr 10 SL",
+          "rate_ai_kg_ha": 0.1,
+          "commercial_dose_ha": "1.0 L/ha",
+          "commercial_dose_acre": "400 ml/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Spray on active weed foliage at 20-25 DAS.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 296,
+            "pdf_page": 167,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಬಿತ್ತಿದ 20-25 ದಿನಗಳಲ್ಲಿ ಇಮಾಜೆಥಾಪೈರ್ 10 ಎಸ್.ಎಲ್ ಹೆಕ್ಟೇರಿಗೆ 1.0 ಲೀಟರ್."
+          }
+        },
+        {
+          "practice_id": "soybean_post_em_quizalofop",
+          "timing_stage": "post_emergence",
+          "das_window": [20, 25],
+          "derived_das": 22,
+          "target_weeds": "Grassy weeds only",
+          "herbicide_active_ingredient": "Quizalofop-ethyl 5 EC",
+          "rate_ai_kg_ha": 0.05,
+          "commercial_dose_ha": "1.0 L/ha",
+          "commercial_dose_acre": "400 ml/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Foliar spray when grassy weeds have 2-4 leaves.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 296,
+            "pdf_page": 167,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಹುಲ್ಲು ಜಾತಿಯ ಕಳೆಗಳಿಗೆ ಕ್ವಿಜಾಲೋಫಾಪ್-ಇಥೈಲ್ 5 ಇ.ಸಿ."
+          }
+        }
+      ]
+    },
+    "groundnut": {
+      "crop_id": "groundnut",
+      "crop_name": "Groundnut (Peanut)",
+      "management_practices": [
+        {
+          "practice_id": "groundnut_pre_em_alachlor",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Grasses and broadleaf weeds",
+          "herbicide_active_ingredient": "Alachlor 50 EC",
+          "rate_ai_kg_ha": 1.2,
+          "commercial_dose_ha": "4.0 L/ha",
+          "commercial_dose_acre": "1.6 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Spray on moist soil within 48 hours of sowing.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 297,
+            "pdf_page": 166,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಕಡಲೆಕಾಯಿ: ಬಿತ್ತಿದ 0-2 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 4.0 ಲೀಟರ್ ಅಲಾಕ್ಲೋರ್ 50 ಇ.ಸಿ."
+          }
+        },
+        {
+          "practice_id": "groundnut_post_em_grasses_quizalofop",
+          "timing_stage": "post_emergence",
+          "das_window": [20, 25],
+          "derived_das": 22,
+          "target_weeds": "Emerged monocot / grassy weeds (Echinochloa, Cynodon)",
+          "herbicide_active_ingredient": "Quizalofop-ethyl 5 EC",
+          "rate_ai_kg_ha": 0.05,
+          "commercial_dose_ha": "1.0 L/ha",
+          "commercial_dose_acre": "400 ml/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Foliar spray when grassy weeds are at 2-4 leaf stage (20-25 DAS).",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 297,
+            "pdf_page": 167,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಬಿತ್ತಿದ 20-25 ದಿನಗಳಲ್ಲಿ ಹುಲ್ಲು ಜಾತಿಯ ಕಳೆಗಳಿಗೆ ಕ್ವಿಜಾಲೋಫಾಪ್-ಇಥೈಲ್ 5 ಇ.ಸಿ."
+          }
+        },
+        {
+          "practice_id": "groundnut_post_em_imazethapyr",
+          "timing_stage": "post_emergence",
+          "das_window": [18, 20],
+          "derived_das": 19,
+          "target_weeds": "Mixed broadleaf and grassy weeds",
+          "herbicide_active_ingredient": "Imazethapyr 10 SL",
+          "rate_ai_kg_ha": 0.1,
+          "commercial_dose_ha": "1.0 L/ha",
+          "commercial_dose_acre": "400 ml/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Early post-emergence spray when weeds are at 3-4 leaf stage (18-20 DAS).",
+          "cautions": "Do not perform mechanical intercultivation after 30-40 DAS to prevent gynophore/peg damage.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 297,
+            "pdf_page": 167,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಬಿತ್ತಿದ 18-20 ದಿನಗಳಲ್ಲಿ ಇಮಾಜೆಥಾಪೈರ್ 10 ಎಸ್.ಎಲ್ ಹೆಕ್ಟೇರಿಗೆ 1.0 ಲೀಟರ್."
+          }
+        }
+      ]
+    },
+    "sunflower": {
+      "crop_id": "sunflower",
+      "crop_name": "Sunflower",
+      "management_practices": [
+        {
+          "practice_id": "sunflower_pre_em_pendimethalin",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Annual grasses and broadleaves",
+          "herbicide_active_ingredient": "Pendimethalin 30 EC",
+          "rate_ai_kg_ha": 1.8,
+          "commercial_dose_ha": "6.0 L/ha",
+          "commercial_dose_acre": "2.4 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Pre-emergence spray within 48 hours of sowing.",
+          "mechanical_followup": "One intercultivation at 30 DAS.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 298,
+            "pdf_page": 167,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಸೂರ್ಯಕಾಂತಿ: ಬಿತ್ತಿದ 0-2 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 6.0 ಲೀಟರ್ ಪೆಂಡಿಮಿಥಾಲಿನ್ 30 ಇ.ಸಿ."
+          }
+        },
+        {
+          "practice_id": "sunflower_pre_plant_fluchloralin",
+          "timing_stage": "pre_plant_incorporation",
+          "das_window": [-2, 0],
+          "derived_das": -1,
+          "target_weeds": "Grasses and broadleaf weed seeds",
+          "herbicide_active_ingredient": "Fluchloralin 45 EC",
+          "rate_ai_kg_ha": 1.2,
+          "commercial_dose_ha": "2.67 L/ha",
+          "commercial_dose_acre": "1.08 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Apply to soil and incorporate immediately into the top 5 cm before sowing.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 298,
+            "pdf_page": 167,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಬಿತ್ತನೆಗೆ ಮುನ್ನ ಫ್ಲೂಕ್ಲೋರಾಲಿನ್ 45 ಇ.ಸಿ ಹೆಕ್ಟೇರಿಗೆ 2.67 ಲೀಟರ್ ಮಣ್ಣಿಗೆ ಸೇರಿಸಬೇಕು."
+          }
+        }
+      ]
+    },
+    "safflower": {
+      "crop_id": "safflower",
+      "crop_name": "Safflower (Kusume)",
+      "management_practices": [
+        {
+          "practice_id": "safflower_pre_em_pendimethalin",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Annual grassy and broadleaf weeds",
+          "herbicide_active_ingredient": "Pendimethalin 30 EC",
+          "rate_ai_kg_ha": 1.3,
+          "commercial_dose_ha": "4.33 L/ha",
+          "commercial_dose_acre": "1.75 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Pre-emergence soil spray within 48 hours of sowing.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 298,
+            "pdf_page": 167,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಕುಸುಮೆ: ಬಿತ್ತಿದ 0-2 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 4.33 ಲೀಟರ್ ಪೆಂಡಿಮಿಥಾಲಿನ್ 30 ಇ.ಸಿ."
+          }
+        }
+      ]
+    },
+    "niger": {
+      "crop_id": "niger",
+      "crop_name": "Niger (Hucchellu)",
+      "management_practices": [
+        {
+          "practice_id": "niger_pre_em_pendimethalin",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Cuscuta and seasonal weeds",
+          "herbicide_active_ingredient": "Pendimethalin 30 EC",
+          "rate_ai_kg_ha": 1.0,
+          "commercial_dose_ha": "3.3 L/ha",
+          "commercial_dose_acre": "1.33 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Spray on moist soil surface within 48 hours of sowing.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 298,
+            "pdf_page": 167,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಹುಚ್ಚೆಳ್ಳು: ಬಿತ್ತಿದ 0-2 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 3.3 ಲೀಟರ್ ಪೆಂಡಿಮಿಥಾಲಿನ್ 30 ಇ.ಸಿ."
+          }
+        }
+      ]
+    },
+    "cotton": {
+      "crop_id": "cotton",
+      "crop_name": "Cotton (Bt / Hybrid / Rainfed)",
+      "management_practices": [
+        {
+          "practice_id": "cotton_pre_em_diuron",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Annual grasses and broadleaf weeds",
+          "herbicide_active_ingredient": "Diuron 80 WP",
+          "rate_ai_kg_ha": 0.5,
+          "commercial_dose_ha": "1.67 kg/ha",
+          "commercial_dose_acre": "670 g/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Spray on soil surface within 48 hours of sowing.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 299,
+            "pdf_page": 167,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಹತ್ತಿ: ಬಿತ್ತಿದ 0-2 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 1.67 ಕಿ.ಗ್ರಾಂ ಡೈಯೂರಾನ್ 80 ಡಬ್ಲ್ಯೂ.ಪಿ."
+          }
+        },
+        {
+          "practice_id": "cotton_post_em_grasses_quizalofop",
+          "timing_stage": "post_emergence",
+          "das_window": [25, 30],
+          "derived_das": 28,
+          "target_weeds": "Grassy weeds",
+          "herbicide_active_ingredient": "Quizalofop-ethyl 5 EC",
+          "rate_ai_kg_ha": 0.05,
+          "commercial_dose_ha": "1.0 L/ha",
+          "commercial_dose_acre": "400 ml/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Post-emergence direct foliar spray between rows at 25-30 DAS.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 299,
+            "pdf_page": 167,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಬಿತ್ತಿದ 25-30 ದಿನಗಳಲ್ಲಿ ಹುಲ್ಲು ಜಾತಿಯ ಕಳೆಗಳಿಗೆ ಕ್ವಿಜಾಲೋಫಾಪ್-ಇಥೈಲ್."
+          }
+        },
+        {
+          "practice_id": "cotton_post_em_pyrithiobac_broadleaf",
+          "timing_stage": "post_emergence",
+          "das_window": [20, 25],
+          "derived_das": 22,
+          "target_weeds": "Broadleaf weeds",
+          "herbicide_active_ingredient": "Pyrithiobac-sodium 10 EC",
+          "rate_ai_kg_ha": 0.1,
+          "commercial_dose_ha": "1.0 L/ha",
+          "commercial_dose_acre": "400 ml/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Direct foliar spray on young broadleaf weeds at 20-25 DAS.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 299,
+            "pdf_page": 167,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಬಿತ್ತಿದ 20-25 ದಿನಗಳಲ್ಲಿ ಅಗಲ ಎಲೆ ಕಳೆಗಳಿಗೆ ಪೈರಿಥಿಯೋಬ್ಯಾಕ್-ಸೋಡಿಯಂ."
+          }
+        }
+      ]
+    },
+    "sugarcane": {
+      "crop_id": "sugarcane",
+      "crop_name": "Sugarcane",
+      "management_practices": [
+        {
+          "practice_id": "sugarcane_pre_em_atrazine",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 3],
+          "derived_das": 2,
+          "target_weeds": "Annual monocots and dicots",
+          "herbicide_active_ingredient": "Atrazine 50 WP",
+          "rate_ai_kg_ha": 1.0,
+          "commercial_dose_ha": "2.0 kg/ha",
+          "commercial_dose_acre": "800 g/acre",
+          "water_volume_l_ha": 600,
+          "application_method": "Spray on soil within 3 days after planting setts in moist furrows.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 300,
+            "pdf_page": 167,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಕಬ್ಬು: ನಾಟಿ ಮಾಡಿದ 3 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 2.0 ಕಿ.ಗ್ರಾಂ ಅಟ್ರಾಜಿನ್ 50 ಡಬ್ಲ್ಯೂ.ಪಿ."
+          }
+        }
+      ]
+    },
+    "potato": {
+      "crop_id": "potato",
+      "crop_name": "Potato",
+      "management_practices": [
+        {
+          "practice_id": "potato_pre_em_metribuzin",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 3],
+          "derived_das": 2,
+          "target_weeds": "Broadleaf and grassy weeds",
+          "herbicide_active_ingredient": "Metribuzin 70 WP",
+          "rate_ai_kg_ha": 0.5,
+          "commercial_dose_ha": "750 g/ha",
+          "commercial_dose_acre": "300 g/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Spray on ridges within 3 days of tuber planting.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 300,
+            "pdf_page": 167,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಆಲೂಗಡ್ಡೆ: ನಾಟಿ ಮಾಡಿದ 3 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 750 ಗ್ರಾಂ ಮೆಟ್ರಿಬುಜಿನ್ 70 ಡಬ್ಲ್ಯೂ.ಪಿ."
+          }
+        }
+      ]
+    },
+    "onion": {
+      "crop_id": "onion",
+      "crop_name": "Onion",
+      "management_practices": [
+        {
+          "practice_id": "onion_transplanted_oxyfluorfen",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 3],
+          "derived_das": 2,
+          "target_weeds": "Annual broadleaf and grassy weeds",
+          "herbicide_active_ingredient": "Oxyfluorfen 23.5 EC",
+          "rate_ai_kg_ha": 0.35,
+          "commercial_dose_ha": "1.47 L/ha",
+          "commercial_dose_acre": "600 ml/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Apply onto moist soil within 3 days after transplanting.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 303,
+            "pdf_page": 168,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಈರುಳ್ಳಿ: ನಾಟಿ ಮಾಡಿದ 3 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 1.47 ಲೀಟರ್ ಆಕ್ಸಿಫ್ಲೋರ್ಫೆನ್ 23.5 ಇ.ಸಿ."
+          }
+        },
+        {
+          "practice_id": "onion_pre_em_pendimethalin",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 3],
+          "derived_das": 1,
+          "target_weeds": "Annual broadleaf and grassy weeds",
+          "herbicide_active_ingredient": "Pendimethalin 30 EC",
+          "rate_ai_kg_ha": 1.0,
+          "commercial_dose_ha": "3.3 L/ha",
+          "commercial_dose_acre": "1.33 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Spray on moist soil within 3 days after transplanting or direct seeding.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 303,
+            "pdf_page": 168,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಪರ್ಯಾಯವಾಗಿ ಪೆಂಡಿಮಿಥಾಲಿನ್ 30 ಇ.ಸಿ ಹೆಕ್ಟೇರಿಗೆ 3.3 ಲೀಟರ್."
+          }
+        }
+      ]
+    },
+    "garlic": {
+      "crop_id": "garlic",
+      "crop_name": "Garlic (Bellulli)",
+      "management_practices": [
+        {
+          "practice_id": "garlic_pre_em_pendimethalin",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 3],
+          "derived_das": 1,
+          "target_weeds": "Grasses and broadleaf weeds",
+          "herbicide_active_ingredient": "Pendimethalin 30 EC",
+          "rate_ai_kg_ha": 1.0,
+          "commercial_dose_ha": "3.3 L/ha",
+          "commercial_dose_acre": "1.33 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Spray on moist soil surface within 3 days of clove planting.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 303,
+            "pdf_page": 168,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಬೆಳ್ಳುಳ್ಳಿ: ನಾಟಿ ಮಾಡಿದ 3 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 3.3 ಲೀಟರ್ ಪೆಂಡಿಮಿಥಾಲಿನ್ 30 ಇ.ಸಿ."
+          }
+        }
+      ]
+    },
+    "chilli": {
+      "crop_id": "chilli",
+      "crop_name": "Chilli",
+      "management_practices": [
+        {
+          "practice_id": "chilli_pre_transplant_pendimethalin",
+          "timing_stage": "pre_transplant",
+          "das_window": [-2, 0],
+          "derived_das": -1,
+          "target_weeds": "Nursery and field weeds",
+          "herbicide_active_ingredient": "Pendimethalin 30 EC",
+          "rate_ai_kg_ha": 1.0,
+          "commercial_dose_ha": "3.3 L/ha",
+          "commercial_dose_acre": "1.33 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Spray on moist soil beds 1-2 days before transplanting.",
+          "mechanical_followup": "Hand weeding at 30 DAT.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 303,
+            "pdf_page": 168,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಮೆಣಸಿನಕಾಯಿ: ನಾಟಿ ಮಾಡುವ ಮುನ್ನ ಹೆಕ್ಟೇರಿಗೆ 3.3 ಲೀಟರ್ ಪೆಂಡಿಮಿಥಾಲಿನ್ 30 ಇ.ಸಿ."
+          }
+        }
+      ]
+    },
+    "coriander": {
+      "crop_id": "coriander",
+      "crop_name": "Coriander (Kothambari)",
+      "management_practices": [
+        {
+          "practice_id": "coriander_pre_em_pendimethalin",
+          "timing_stage": "pre_emergence",
+          "das_window": [0, 2],
+          "derived_das": 1,
+          "target_weeds": "Annual grasses and dicots",
+          "herbicide_active_ingredient": "Pendimethalin 30 EC",
+          "rate_ai_kg_ha": 1.0,
+          "commercial_dose_ha": "3.3 L/ha",
+          "commercial_dose_acre": "1.33 L/acre",
+          "water_volume_l_ha": 500,
+          "application_method": "Spray on moist soil surface within 48 hours of sowing.",
+          "provenance": {
+            "source_type": "PRIMARY_SOURCE",
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "book_page": 303,
+            "pdf_page": 168,
+            "text_classification": "NORMALIZED_PRIMARY",
+            "source_prescription": "ಕೊತ್ತಂಬರಿ: ಬಿತ್ತಿದ 0-2 ದಿನಗಳಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 3.3 ಲೀಟರ್ ಪೆಂಡಿಮಿಥಾಲಿನ್ 30 ಇ.ಸಿ."
+          }
+        }
+      ]
+    }
+  }
+}

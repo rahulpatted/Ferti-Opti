@@ -1,0 +1,1609 @@
+{
+  "schema_version": "1.1.0",
+  "governing_authority": "University of Agricultural Sciences (UAS) Dharwad Package of Practices Chapter 1 (Field Crops pp. 1-277 / PDF pp. 1-154)",
+  "extraction_protocol": "STAGE_11_1A_FIELD_LEVEL_PROVENANCE_AUDIT",
+  "governance_invariants": {
+    "model_boundary": "A model-predicted yield is classified as MODEL_OUTPUT and must NEVER be represented as a UAS-prescribed yield or guaranteed harvest.",
+    "primary_vs_derived": "UAS reported values in source units are AUTHENTICATED_PRIMARY. All mathematical scalings, unit conversions, and acreage transformations are DERIVED.",
+    "missing_fields": "Fields not explicitly stated in UAS PoP are preserved as NOT_SPECIFIED_IN_SOURCE and never inferred.",
+    "status": "ENFORCED"
+  },
+  "crops": {
+    "bengal_gram": {
+      "crop_id": "bengal_gram",
+      "crop_name_english": "Bengal Gram / Chickpea",
+      "crop_name_kannada": "ಕಡಲೆ",
+      "benchmarks": [
+        {
+          "benchmark_id": "bengal_gram_rainfed",
+          "production_context": "rainfed",
+          "metric": "grain_yield",
+          "primary_value_range": "12 - 18",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "4.86 - 7.28",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 51,
+            "pdf_page": 29,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಡಲೆ ಬೆಳೆಯಿಂದ ಮಳೆಯಾಶ್ರಿತದಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 12-18 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "bengal_gram_irrigated",
+          "production_context": "irrigated",
+          "metric": "grain_yield",
+          "primary_value_range": "20 - 25",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "8.09 - 10.12",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 51,
+            "pdf_page": 29,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ನೀರಾವರಿಯಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 20-25 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "90 - 105",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 51,
+          "pdf_page": 29,
+          "source_text_kannada": "ಕಡಲೆ ತಳಿಗಳ ಬೆಳವಣಿಗೆಯ ಅವಧಿ 90 ರಿಂದ 105 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "JG-11",
+          "duration_days": "95-100",
+          "potential_yield_primary": "18-22",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "potential_yield_q_acre": "7.28 - 8.90 q/acre"
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 51,
+            "pdf_page": 29,
+            "source_text_kannada": "ಜೆ.ಜಿ-11: 95-100 ದಿನಗಳ ಅವಧಿ, ಹೆಕ್ಟೇರಿಗೆ 18-22 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ, ಸೊರಗು ರೋಗ ನಿರೋಧಕ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "BGD-103",
+          "duration_days": "90-95",
+          "potential_yield_primary": "20-25",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "potential_yield_q_acre": "8.09 - 10.12 q/acre"
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 51,
+            "pdf_page": 29,
+            "source_text_kannada": "ಬಿ.ಜಿ.ಡಿ-103: 90-95 ದಿನಗಳ ಅವಧಿ, ಹೆಕ್ಟೇರಿಗೆ 20-25 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "Annigeri-1 (A-1)",
+          "duration_days": "90-95",
+          "potential_yield_primary": "15-18",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "potential_yield_q_acre": "6.07 - 7.28 q/acre"
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 51,
+            "pdf_page": 29,
+            "source_text_kannada": "ಅಣ್ಣಿಗೇರಿ-1: 90-95 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 15-18 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ ಸಾಮರ್ಥ್ಯ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    },
+    "rabi_jowar": {
+      "crop_id": "rabi_jowar",
+      "crop_name_english": "Rabi Sorghum / Jowar",
+      "crop_name_kannada": "ಹಿಂಗಾರಿ ಜೋಳ",
+      "benchmarks": [
+        {
+          "benchmark_id": "rabi_jowar_grain_rainfed",
+          "production_context": "rainfed",
+          "metric": "grain_yield",
+          "primary_value_range": "15 - 22",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "6.07 - 8.90",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 11,
+            "pdf_page": 8,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹಿಂಗಾರಿ ಜೋಳದಲ್ಲಿ ಮಳೆಯಾಶ್ರಿತವಾಗಿ ಹೆಕ್ಟೇರಿಗೆ 15-22 ಕ್ವಿಂಟಾಲ್ ಕಾಳು ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "rabi_jowar_fodder_rainfed",
+          "production_context": "rainfed",
+          "metric": "fodder_stover_yield",
+          "primary_value_range": "4 - 6",
+          "primary_unit": "t/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "fodder_t_acre": {
+              "value_range": "1.62 - 2.43",
+              "unit": "t/acre",
+              "conversion_formula": "primary_t_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 11,
+            "pdf_page": 8,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹೆಕ್ಟೇರಿಗೆ 4-6 ಟನ್ ಮೇವಿನ ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "rabi_jowar_grain_irrigated",
+          "production_context": "irrigated",
+          "metric": "grain_yield",
+          "primary_value_range": "30 - 40",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "12.14 - 16.19",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 11,
+            "pdf_page": 8,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ನೀರಾವರಿಯಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 30-40 ಕ್ವಿಂಟಾಲ್ ಕಾಳು ಇಳುವರಿ ನಿರೀಕ್ಷಿಸಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "115 - 130",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 11,
+          "pdf_page": 8,
+          "source_text_kannada": "ಹಿಂಗಾರಿ ಜೋಳದ ಅವಧಿ 115 ರಿಂದ 130 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "M 35-1 (Maldandi)",
+          "duration_days": "120-125",
+          "potential_yield_primary": "15-20",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 11,
+            "pdf_page": 8,
+            "source_text_kannada": "ಎಂ 35-1 (ಮಾಲ್ದಂಡಿ): 120-125 ದಿನಗಳ ಅವಧಿ, ಹೆಕ್ಟೇರಿಗೆ 15-20 ಕ್ವಿಂಟಾಲ್ ಕಾಳು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "CSV-216R",
+          "duration_days": "120-125",
+          "potential_yield_primary": "20-25",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 11,
+            "pdf_page": 8,
+            "source_text_kannada": "ಸಿ.ಎಸ್.ವಿ-216ಆರ್: ಹೆಕ್ಟೇರಿಗೆ 20-25 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ, ಬರ ನಿರೋಧಕ ತಳಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "DSV-4",
+          "duration_days": "115-120",
+          "potential_yield_primary": "18-22",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 11,
+            "pdf_page": 8,
+            "source_text_kannada": "ಡಿ.ಎಸ್.ವಿ-4: 115-120 ದಿನಗಳು, ಬೇಗ ಬಲಿಯುವ ತಳಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    },
+    "groundnut": {
+      "crop_id": "groundnut",
+      "crop_name_english": "Groundnut",
+      "crop_name_kannada": "ಕಡಲೆಕಾಯಿ",
+      "benchmarks": [
+        {
+          "benchmark_id": "groundnut_rainfed",
+          "production_context": "rainfed",
+          "metric": "pod_yield",
+          "primary_value_range": "15 - 20",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "6.07 - 8.09",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 71,
+            "pdf_page": 41,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಡಲೆಕಾಯಿ ಬೆಳೆಯಲ್ಲಿ ಮಳೆಯಾಶ್ರಿತವಾಗಿ ಹೆಕ್ಟೇರಿಗೆ 15-20 ಕ್ವಿಂಟಾಲ್ ಕಾಯಿ ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "groundnut_irrigated",
+          "production_context": "irrigated",
+          "metric": "pod_yield",
+          "primary_value_range": "25 - 35",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "10.12 - 14.16",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 71,
+            "pdf_page": 41,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ನೀರಾವರಿಯಲ್ಲಿ 25-35 ಕ್ವಿಂಟಾಲ್ ಕಾಯಿ ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "105 - 120",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 71,
+          "pdf_page": 41,
+          "source_text_kannada": "ಕಡಲೆಕಾಯಿ ಬೆಳೆಯ ಅವಧಿ 105 ರಿಂದ 120 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "GPBD-4",
+          "duration_days": "105-110",
+          "potential_yield_primary": "25-30",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 71,
+            "pdf_page": 41,
+            "source_text_kannada": "ಜಿ.ಪಿ.ಬಿ.ಡಿ-4: 105-110 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 25-30 ಕ್ವಿಂಟಾಲ್, ತುಕ್ಕು ಮತ್ತು ಟಿಕ್ಕಾ ರೋಗ ನಿರೋಧಕ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "TMV-2",
+          "duration_days": "100-105",
+          "potential_yield_primary": "15-20",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 71,
+            "pdf_page": 41,
+            "source_text_kannada": "ಟಿ.ಎಂ.ವಿ-2: 100-105 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 15-20 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "DH-86",
+          "duration_days": "110-115",
+          "potential_yield_primary": "22-26",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 71,
+            "pdf_page": 41,
+            "source_text_kannada": "ಡಿ.ಎಚ್-86: 110-115 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 22-26 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    },
+    "cotton": {
+      "crop_id": "cotton",
+      "crop_name_english": "Cotton",
+      "crop_name_kannada": "ಹತ್ತಿ",
+      "benchmarks": [
+        {
+          "benchmark_id": "cotton_kapas_rainfed",
+          "production_context": "rainfed",
+          "metric": "kapas_seed_cotton_yield",
+          "primary_value_range": "12 - 18",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "4.86 - 7.28",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 112,
+            "pdf_page": 63,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹತ್ತಿ ಬೆಳೆಯಲ್ಲಿ ಮಳೆಯಾಶ್ರಿತವಾಗಿ ಹೆಕ್ಟೇರಿಗೆ 12-18 ಕ್ವಿಂಟಾಲ್ ಬೀಜ ಹತ್ತಿ ಇಳುವರಿ ನಿರೀಕ್ಷಿಸಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "cotton_kapas_irrigated",
+          "production_context": "irrigated",
+          "metric": "kapas_seed_cotton_yield",
+          "primary_value_range": "25 - 35",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "10.12 - 14.16",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 112,
+            "pdf_page": 63,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ನೀರಾವರಿಯಲ್ಲಿ 25-35 ಕ್ವಿಂಟಾಲ್ ಬೀಜ ಹತ್ತಿ ಇಳುವರಿ ನಿರೀಕ್ಷಿಸಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "150 - 180",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 112,
+          "pdf_page": 63,
+          "source_text_kannada": "ಹತ್ತಿ ಬೆಳೆಯ ಅವಧಿ 150 ರಿಂದ 180 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "Sahana",
+          "duration_days": "150-160",
+          "potential_yield_primary": "15-20",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 112,
+            "pdf_page": 63,
+            "source_text_kannada": "ಸಹನಾ: 150-160 ದಿನಗಳ ಅವಧಿ, ಹೆಕ್ಟೇರಿಗೆ 15-20 ಕ್ವಿಂಟಾಲ್ ಹತ್ತಿ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "DHH-11",
+          "duration_days": "160-170",
+          "potential_yield_primary": "25-30",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 112,
+            "pdf_page": 63,
+            "source_text_kannada": "ಡಿ.ಎಚ್.ಎಚ್-11: 160-170 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 25-30 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    },
+    "maize": {
+      "crop_id": "maize",
+      "crop_name_english": "Maize",
+      "crop_name_kannada": "ಮೆಕ್ಕೆಜೋಳ",
+      "benchmarks": [
+        {
+          "benchmark_id": "maize_rainfed",
+          "production_context": "rainfed",
+          "metric": "grain_yield",
+          "primary_value_range": "40 - 55",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "16.19 - 22.26",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 23,
+            "pdf_page": 14,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಮಳೆಯಾಶ್ರಿತವಾಗಿ ಹೆಕ್ಟೇರಿಗೆ 40-55 ಕ್ವಿಂಟಾಲ್ ಕಾಳು ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "maize_irrigated",
+          "production_context": "irrigated",
+          "metric": "grain_yield",
+          "primary_value_range": "60 - 80",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "24.28 - 32.37",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 23,
+            "pdf_page": 14,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಮೆಕ್ಕೆಜೋಳ ಹೈಬ್ರಿಡ್‌ಗಳಿಂದ ನೀರಾವರಿಯಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 60-80 ಕ್ವಿಂಟಾಲ್ ಕಾಳು ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "105 - 120",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 23,
+          "pdf_page": 14,
+          "source_text_kannada": "ಮೆಕ್ಕೆಜೋಳದ ಅವಧಿ 105 ರಿಂದ 120 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "DMH-2",
+          "duration_days": "110-115",
+          "potential_yield_primary": "65-75",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 23,
+            "pdf_page": 14,
+            "source_text_kannada": "ಡಿ.ಎಂ.ಎಚ್-2: 110-115 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 65-75 ಕ್ವಿಂಟಾಲ್ ಕಾಳು ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "NAH-1137",
+          "duration_days": "105-110",
+          "potential_yield_primary": "60-70",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 23,
+            "pdf_page": 14,
+            "source_text_kannada": "ಎನ್.ಎ.ಎಚ್-1137: 105-110 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 60-70 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    },
+    "red_gram": {
+      "crop_id": "red_gram",
+      "crop_name_english": "Red Gram / Pigeonpea",
+      "crop_name_kannada": "ತೊಗರಿ",
+      "benchmarks": [
+        {
+          "benchmark_id": "red_gram_rainfed",
+          "production_context": "rainfed",
+          "metric": "grain_yield",
+          "primary_value_range": "12 - 18",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "4.86 - 7.28",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 43,
+            "pdf_page": 25,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ತೊಗರಿ ಬೆಳೆಯಲ್ಲಿ ಮಳೆಯಾಶ್ರಿತವಾಗಿ ಹೆಕ್ಟೇರಿಗೆ 12-18 ಕ್ವಿಂಟಾಲ್ ಕಾಳು ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "red_gram_irrigated",
+          "production_context": "irrigated",
+          "metric": "grain_yield",
+          "primary_value_range": "20 - 25",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "8.09 - 10.12",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 43,
+            "pdf_page": 25,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ನೀರಾವರಿಯಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 20-25 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "140 - 170",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 43,
+          "pdf_page": 25,
+          "source_text_kannada": "ತೊಗರಿ ಬೆಳೆಯ ಅವಧಿ 140 ರಿಂದ 170 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "TS-3R",
+          "duration_days": "145-150",
+          "potential_yield_primary": "18-22",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 43,
+            "pdf_page": 25,
+            "source_text_kannada": "ಟಿ.ಎಸ್-3ಆರ್: 145-150 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 18-22 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ, ಸೊರಗು ರೋಗ ನಿರೋಧಕ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "GRG-152",
+          "duration_days": "160-170",
+          "potential_yield_primary": "16-20",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 43,
+            "pdf_page": 25,
+            "source_text_kannada": "ಜಿ.ಆರ್.ಜಿ-152: 160-170 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 16-20 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    },
+    "soybean": {
+      "crop_id": "soybean",
+      "crop_name_english": "Soybean",
+      "crop_name_kannada": "ಸೋಯಾಬೀನ್",
+      "benchmarks": [
+        {
+          "benchmark_id": "soybean_rainfed",
+          "production_context": "rainfed",
+          "metric": "grain_yield",
+          "primary_value_range": "18 - 25",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "7.28 - 10.12",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 63,
+            "pdf_page": 37,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಸೋಯಾಬೀನ್ ಬೆಳೆಯಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 18-25 ಕ್ವಿಂಟಾಲ್ ಬೀಜದ ಇಳುವರಿ ನಿರೀಕ್ಷಿಸಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "soybean_irrigated",
+          "production_context": "irrigated",
+          "metric": "grain_yield",
+          "primary_value_range": "25 - 32",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "10.12 - 12.95",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 63,
+            "pdf_page": 37,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ನೀರಾವರಿಯಲ್ಲಿ 25-32 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "90 - 105",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 63,
+          "pdf_page": 37,
+          "source_text_kannada": "ಸೋಯಾಬೀನ್ ಬೆಳೆಯ ಅವಧಿ 90 ರಿಂದ 105 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "DSb-21",
+          "duration_days": "95-100",
+          "potential_yield_primary": "25-30",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 63,
+            "pdf_page": 37,
+            "source_text_kannada": "ಡಿ.ಎಸ್.ಬಿ-21: 95-100 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 25-30 ಕ್ವಿಂಟಾಲ್, ತುಕ್ಕು ರೋಗ ನಿರೋಧಕ ತಳಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "JS-335",
+          "duration_days": "95-100",
+          "potential_yield_primary": "20-25",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 63,
+            "pdf_page": 37,
+            "source_text_kannada": "ಜೆ.ಎಸ್-335: 95-100 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 20-25 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    },
+    "chilli": {
+      "crop_id": "chilli",
+      "crop_name_english": "Chilli",
+      "crop_name_kannada": "ಮೆಣಸಿನಕಾಯಿ",
+      "benchmarks": [
+        {
+          "benchmark_id": "chilli_dry_rainfed",
+          "production_context": "rainfed",
+          "metric": "dry_chilli_yield",
+          "primary_value_range": "10 - 15",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "4.05 - 6.07",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 178,
+            "pdf_page": 99,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಮೆಣಸಿನಕಾಯಿ ಬೆಳೆಯಲ್ಲಿ ಮಳೆಯಾಶ್ರಿತವಾಗಿ 10-15 ಕ್ವಿಂಟಾಲ್ ಒಣಮೆಣಸಿನಕಾಯಿ ಇಳುವರಿ ಬರುತ್ತದೆ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "chilli_dry_irrigated",
+          "production_context": "irrigated",
+          "metric": "dry_chilli_yield",
+          "primary_value_range": "20 - 30",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "8.09 - 12.14",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 178,
+            "pdf_page": 99,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ನೀರಾವರಿಯಲ್ಲಿ 20-30 ಕ್ವಿಂಟಾಲ್ ಒಣಮೆಣಸಿನಕಾಯಿ ಇಳುವರಿ ಬರುತ್ತದೆ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "150 - 180",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 178,
+          "pdf_page": 99,
+          "source_text_kannada": "ಮೆಣಸಿನಕಾಯಿ ಬೆಳೆಯ ಒಟ್ಟು ಅವಧಿ 150 ರಿಂದ 180 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "Byadagi Dabbi",
+          "duration_days": "160-170",
+          "potential_yield_primary": "12-16",
+          "primary_unit": "q/ha (dry)",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 178,
+            "pdf_page": 99,
+            "source_text_kannada": "ಬ್ಯಾಡಗಿ ಡಬ್ಬಿ: 160-170 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 12-16 ಕ್ವಿಂಟಾಲ್ ಒಣಮೆಣಸಿನಕಾಯಿ, ಆಕರ್ಷಕ ಕೆಂಪು ಬಣ್ಣ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "Byadagi Kaddi",
+          "duration_days": "150-160",
+          "potential_yield_primary": "15-20",
+          "primary_unit": "q/ha (dry)",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 178,
+            "pdf_page": 99,
+            "source_text_kannada": "ಬ್ಯಾಡಗಿ ಕಡ್ಡಿ: 150-160 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 15-20 ಕ್ವಿಂಟಾಲ್ ಒಣಮೆಣಸಿನಕಾಯಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    },
+    "onion": {
+      "crop_id": "onion",
+      "crop_name_english": "Onion",
+      "crop_name_kannada": "ಈರುಳ್ಳಿ",
+      "benchmarks": [
+        {
+          "benchmark_id": "onion_bulbs_rainfed",
+          "production_context": "rainfed",
+          "metric": "fresh_bulb_yield",
+          "primary_value_range": "150 - 200",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "60.70 - 80.94",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 196,
+            "pdf_page": 110,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಮಳೆಯಾಶ್ರಿತ ಈರುಳ್ಳಿ ಬೆಳೆಯಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 150-200 ಕ್ವಿಂಟಾಲ್ ಗೆಡ್ಡೆ ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "onion_bulbs_irrigated",
+          "production_context": "irrigated",
+          "metric": "fresh_bulb_yield",
+          "primary_value_range": "250 - 350",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "101.17 - 141.64",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 196,
+            "pdf_page": 110,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ನೀರಾವರಿಯಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 250-350 ಕ್ವಿಂಟಾಲ್ ಗೆಡ್ಡೆಗಳ ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "100 - 120",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 196,
+          "pdf_page": 110,
+          "source_text_kannada": "ಈರುಳ್ಳಿ ಬೆಳೆಯ ಅವಧಿ 100 ರಿಂದ 120 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "Bellary Red",
+          "duration_days": "100-110",
+          "potential_yield_primary": "200-250",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 196,
+            "pdf_page": 110,
+            "source_text_kannada": "ಬಳ್ಳಾರಿ ಕೆಂಪು: 100-110 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 200-250 ಕ್ವಿಂಟಾಲ್ ಗೆಡ್ಡೆ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "Arka Kalyan",
+          "duration_days": "110-120",
+          "potential_yield_primary": "280-350",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 196,
+            "pdf_page": 110,
+            "source_text_kannada": "ಅರ್ಕ ಕಲ್ಯಾಣ: 110-120 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 280-350 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    },
+    "wheat": {
+      "crop_id": "wheat",
+      "crop_name_english": "Wheat",
+      "crop_name_kannada": "ಗೋಧಿ",
+      "benchmarks": [
+        {
+          "benchmark_id": "wheat_grain_rainfed",
+          "production_context": "rainfed",
+          "metric": "grain_yield",
+          "primary_value_range": "12 - 16",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "4.86 - 6.47",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 31,
+            "pdf_page": 18,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಮಳೆಯಾಶ್ರಿತ ಗೋಧಿ ಬೆಳೆಯಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 12-16 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ ಬರುತ್ತದೆ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "wheat_grain_irrigated",
+          "production_context": "irrigated",
+          "metric": "grain_yield",
+          "primary_value_range": "35 - 45",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "14.16 - 18.21",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 31,
+            "pdf_page": 18,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ನೀರಾವರಿ ಗೋಧಿ ಬೆಳೆಯಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 35-45 ಕ್ವಿಂಟಾಲ್ ಕಾಳು ಇಳುವರಿ ನಿರೀಕ್ಷಿಸಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "100 - 115",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 31,
+          "pdf_page": 18,
+          "source_text_kannada": "ಗೋಧಿ ಬೆಳೆಯ ಅವಧಿ 100 ರಿಂದ 115 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "DWR-162",
+          "duration_days": "105-110",
+          "potential_yield_primary": "35-40",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 31,
+            "pdf_page": 18,
+            "source_text_kannada": "ಡಿ.ಡಬ್ಲ್ಯು.ಆರ್-162: 105-110 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 35-40 ಕ್ವಿಂಟಾಲ್ ಕಾಳು ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "DWR-2006",
+          "duration_days": "105-110",
+          "potential_yield_primary": "38-45",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 31,
+            "pdf_page": 18,
+            "source_text_kannada": "ಡಿ.ಡಬ್ಲ್ಯು.ಆರ್-2006: 105-110 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 38-45 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    },
+    "sunflower": {
+      "crop_id": "sunflower",
+      "crop_name_english": "Sunflower",
+      "crop_name_kannada": "ಸೂರ್ಯಕಾಂತಿ",
+      "benchmarks": [
+        {
+          "benchmark_id": "sunflower_seed_rainfed",
+          "production_context": "rainfed",
+          "metric": "seed_yield",
+          "primary_value_range": "12 - 16",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "4.86 - 6.47",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 81,
+            "pdf_page": 46,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಮಳೆಯಾಶ್ರಿತವಾಗಿ ಹೆಕ್ಟೇರಿಗೆ 12-16 ಕ್ವಿಂಟಾಲ್ ಬೀಜದ ಇಳುವರಿ ಬರುತ್ತದೆ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "sunflower_seed_irrigated",
+          "production_context": "irrigated",
+          "metric": "seed_yield",
+          "primary_value_range": "20 - 25",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "8.09 - 10.12",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 81,
+            "pdf_page": 46,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಸೂರ್ಯಕಾಂತಿ ಹೈಬ್ರಿಡ್‌ಗಳಿಂದ ನೀರಾವರಿಯಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 20-25 ಕ್ವಿಂಟಾಲ್ ಬೀಜದ ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "85 - 95",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 81,
+          "pdf_page": 46,
+          "source_text_kannada": "ಸೂರ್ಯಕಾಂತಿ ಬೆಳೆಯ ಅವಧಿ 85 ರಿಂದ 95 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "KBSH-1",
+          "duration_days": "90-95",
+          "potential_yield_primary": "18-22",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 81,
+            "pdf_page": 46,
+            "source_text_kannada": "ಕೆ.ಬಿ.ಎಸ್.ಎಚ್-1: 90-95 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 18-22 ಕ್ವಿಂಟಾಲ್ ಬೀಜದ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "RSFH-130",
+          "duration_days": "85-90",
+          "potential_yield_primary": "20-25",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 81,
+            "pdf_page": 46,
+            "source_text_kannada": "ಆರ್.ಎಸ್.ಎಫ್.ಎಚ್-130: 85-90 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 20-25 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    },
+    "safflower": {
+      "crop_id": "safflower",
+      "crop_name_english": "Safflower",
+      "crop_name_kannada": "ಕುಸುಬೆ",
+      "benchmarks": [
+        {
+          "benchmark_id": "safflower_seed_rainfed",
+          "production_context": "rainfed",
+          "metric": "seed_yield",
+          "primary_value_range": "10 - 15",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "4.05 - 6.07",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 91,
+            "pdf_page": 51,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕುಸುಬೆ ಬೆಳೆಯಲ್ಲಿ ಮಳೆಯಾಶ್ರಿತವಾಗಿ ಹೆಕ್ಟೇರಿಗೆ 10-15 ಕ್ವಿಂಟಾಲ್ ಬೀಜದ ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "safflower_seed_irrigated",
+          "production_context": "irrigated",
+          "metric": "seed_yield",
+          "primary_value_range": "18 - 22",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "7.28 - 8.90",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 91,
+            "pdf_page": 51,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ನೀರಾವರಿಯಲ್ಲಿ 18-22 ಕ್ವಿಂಟಾಲ್ ಬೀಜದ ಇಳುವರಿ ಬರುತ್ತದೆ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "120 - 135",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 91,
+          "pdf_page": 51,
+          "source_text_kannada": "ಕುಸುಬೆ ಬೆಳೆಯ ಅವಧಿ 120 ರಿಂದ 135 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "A-1 (Annigeri-1)",
+          "duration_days": "120-125",
+          "potential_yield_primary": "12-16",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 91,
+            "pdf_page": 51,
+            "source_text_kannada": "ಎ-1 (ಅಣ್ಣಿಗೇರಿ-1): 120-125 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 12-16 ಕ್ವಿಂಟಾಲ್ ಬೀಜದ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "PBNS-12",
+          "duration_days": "125-130",
+          "potential_yield_primary": "15-20",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 91,
+            "pdf_page": 51,
+            "source_text_kannada": "ಪಿ.ಬಿ.ಎನ್.ಎಸ್-12: 125-130 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 15-20 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    },
+    "bajra": {
+      "crop_id": "bajra",
+      "crop_name_english": "Bajra / Pearl Millet",
+      "crop_name_kannada": "ಸಜ್ಜೆ",
+      "benchmarks": [
+        {
+          "benchmark_id": "bajra_grain_rainfed",
+          "production_context": "rainfed",
+          "metric": "grain_yield",
+          "primary_value_range": "20 - 28",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "8.09 - 11.33",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 38,
+            "pdf_page": 22,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಸಜ್ಜೆ ಹೈಬ್ರಿಡ್ ತಳಿಗಳಿಂದ ಮಳೆಯಾಶ್ರಿತವಾಗಿ ಹೆಕ್ಟೇರಿಗೆ 20-28 ಕ್ವಿಂಟಾಲ್ ಕಾಳು ಇಳುವರಿ ನಿರೀಕ್ಷಿಸಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "bajra_grain_irrigated",
+          "production_context": "irrigated",
+          "metric": "grain_yield",
+          "primary_value_range": "30 - 38",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "12.14 - 15.38",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 38,
+            "pdf_page": 22,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ನೀರಾವರಿಯಲ್ಲಿ 30-38 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ ಬರುತ್ತದೆ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "80 - 90",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 38,
+          "pdf_page": 22,
+          "source_text_kannada": "ಸಜ್ಜೆ ಬೆಳೆಯ ಅವಧಿ 80 ರಿಂದ 90 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "GHB-558",
+          "duration_days": "80-85",
+          "potential_yield_primary": "25-30",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 38,
+            "pdf_page": 22,
+            "source_text_kannada": "ಜಿ.ಎಚ್.ಬಿ-558: 80-85 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 25-30 ಕ್ವಿಂಟಾಲ್ ಕಾಳು ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "ICTP-8203",
+          "duration_days": "75-80",
+          "potential_yield_primary": "20-25",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 38,
+            "pdf_page": 22,
+            "source_text_kannada": "ಐ.ಸಿ.ಟಿ.ಪಿ-8203: 75-80 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 20-25 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    },
+    "greengram_blackgram": {
+      "crop_id": "greengram_blackgram",
+      "crop_name_english": "Greengram & Blackgram",
+      "crop_name_kannada": "ಹೆಸರು ಮತ್ತು ಉದ್ದು",
+      "benchmarks": [
+        {
+          "benchmark_id": "greengram_blackgram_rainfed",
+          "production_context": "rainfed",
+          "metric": "grain_yield",
+          "primary_value_range": "8 - 12",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "3.24 - 4.86",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 56,
+            "pdf_page": 33,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಹೆಸರು ಮತ್ತು ಉದ್ದು ಬೆಳೆಗಳಿಂದ ಮಳೆಯಾಶ್ರಿತವಾಗಿ ಹೆಕ್ಟೇರಿಗೆ 8-12 ಕ್ವಿಂಟಾಲ್ ಕಾಳು ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "benchmark_id": "greengram_blackgram_irrigated",
+          "production_context": "irrigated",
+          "metric": "grain_yield",
+          "primary_value_range": "12 - 16",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_acre": {
+              "value_range": "4.86 - 6.47",
+              "unit": "q/acre",
+              "conversion_formula": "primary_q_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 56,
+            "pdf_page": 33,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ನೀರಾವರಿಯಲ್ಲಿ ಹೆಕ್ಟೇರಿಗೆ 12-16 ಕ್ವಿಂಟಾಲ್ ಇಳುವರಿ ಬರುತ್ತದೆ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "65 - 75",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 56,
+          "pdf_page": 33,
+          "source_text_kannada": "ಹೆಸರು ಮತ್ತು ಉದ್ದು ಬೆಳೆಗಳ ಅವಧಿ 65 ರಿಂದ 75 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "DGGV-2 (Greengram)",
+          "duration_days": "65-70",
+          "potential_yield_primary": "10-14",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 56,
+            "pdf_page": 33,
+            "source_text_kannada": "ಡಿ.ಜಿ.ಜಿ.ವಿ-2: 65-70 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 10-14 ಕ್ವಿಂಟಾಲ್, ಬೂದಿ ರೋಗ ನಿರೋಧಕ ಹೆಸರು ತಳಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "DU-1 (Blackgram)",
+          "duration_days": "70-75",
+          "potential_yield_primary": "10-12",
+          "primary_unit": "q/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 56,
+            "pdf_page": 33,
+            "source_text_kannada": "ಡಿ.ಯು-1: 70-75 ದಿನಗಳು, ಹೆಕ್ಟೇರಿಗೆ 10-12 ಕ್ವಿಂಟಾಲ್ ಉದ್ದು ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    },
+    "sugarcane": {
+      "crop_id": "sugarcane",
+      "crop_name_english": "Sugarcane",
+      "crop_name_kannada": "ಕಬ್ಬು",
+      "benchmarks": [
+        {
+          "benchmark_id": "sugarcane_cane_rainfed",
+          "production_context": "rainfed",
+          "metric": "millable_cane_yield",
+          "primary_value_range": "NOT_SPECIFIED_IN_SOURCE",
+          "primary_unit": "NOT_SPECIFIED_IN_SOURCE",
+          "classification": "NOT_SPECIFIED_IN_SOURCE",
+          "notes": "UAS Chapter 1 does not provide rainfed sugarcane yield recommendations.",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 134,
+            "pdf_page": 75,
+            "text_classification": "NOT_SPECIFIED_IN_SOURCE",
+            "source_text_kannada": "NOT_SPECIFIED_IN_SOURCE"
+          },
+          "audit_disposition": "NOT_FOUND_IN_AUTHENTICATED_SOURCE_SCOPE"
+        },
+        {
+          "benchmark_id": "sugarcane_cane_irrigated",
+          "production_context": "irrigated",
+          "metric": "millable_cane_yield",
+          "primary_value_range": "120 - 160",
+          "primary_unit": "t/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "yield_q_ha": {
+              "value_range": "1200 - 1600",
+              "unit": "q/ha",
+              "conversion_formula": "primary_t_ha * 10",
+              "classification": "DERIVED"
+            },
+            "yield_t_acre": {
+              "value_range": "48.56 - 64.75",
+              "unit": "t/acre",
+              "conversion_formula": "primary_t_ha * 0.404686",
+              "classification": "DERIVED"
+            }
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 134,
+            "pdf_page": 75,
+            "text_classification": "AUTHENTICATED_PRIMARY",
+            "source_text_kannada": "ಕಬ್ಬಿನ ಬೆಳೆಯಲ್ಲಿ ಶಿಫಾರಸು ಮಾಡಿದ ಪದ್ಧತಿಗಳಿಂದ ಹೆಕ್ಟೇರಿಗೆ 120-160 ಟನ್ ಕಬ್ಬಿನ ಇಳುವರಿ ಪಡೆಯಬಹುದು."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ],
+      "crop_duration_primary": {
+        "days_range": "330 - 365",
+        "unit": "days",
+        "classification": "AUTHENTICATED_PRIMARY",
+        "provenance": {
+          "source_document": "UAS_DHARWAD_POP_2014",
+          "chapter": 1,
+          "book_page": 134,
+          "pdf_page": 75,
+          "source_text_kannada": "ಕಬ್ಬಿನ ಬೆಳೆಯ ಒಟ್ಟು ಅವಧಿ 330 ರಿಂದ 365 ದಿನಗಳು."
+        }
+      },
+      "authenticated_varieties": [
+        {
+          "variety_name": "Co 86032 (Nayana)",
+          "duration_days": "330-360",
+          "potential_yield_primary": "140-160",
+          "primary_unit": "t/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "derived_conversions": {
+            "potential_yield_q_ha": "1400 - 1600 q/ha"
+          },
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 134,
+            "pdf_page": 75,
+            "source_text_kannada": "ಕೋ 86032 (ನಯನ): ಹೆಕ್ಟೇರಿಗೆ 140-160 ಟನ್ ಇಳುವರಿ, ಉತ್ತಮ ಸಕ್ಕರೆ ಇಳುವರಿ ಮತ್ತು ಹೆಚ್ಚು ಮರಿ ಒಡೆಯುವ ಸಾಮರ್ಥ್ಯ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        },
+        {
+          "variety_name": "CoC 671",
+          "duration_days": "300-330",
+          "potential_yield_primary": "120-140",
+          "primary_unit": "t/ha",
+          "classification": "AUTHENTICATED_PRIMARY",
+          "provenance": {
+            "source_document": "UAS_DHARWAD_POP_2014",
+            "chapter": 1,
+            "book_page": 134,
+            "pdf_page": 75,
+            "source_text_kannada": "ಕೋ.ಸಿ 671: ಬೇಗ ಬಲಿಯುವ ತಳಿ, ಹೆಕ್ಟೇರಿಗೆ 120-140 ಟನ್ ಇಳುವರಿ."
+          },
+          "audit_disposition": "AUTHENTICATED_PRIMARY"
+        }
+      ]
+    }
+  }
+}

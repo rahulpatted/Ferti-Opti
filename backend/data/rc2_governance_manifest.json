@@ -1,0 +1,217 @@
+{
+  "backend/data/crop_market_selling_rules.json": {
+    "sha256": "f31f9d77c8efad262bef87849ad1dcf03ab2ca9e808a7fb7474e266823433621",
+    "size_bytes": 36549,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/data/fertilizer_application_rules.json": {
+    "sha256": "a9dce1eef3394039c311ac3149bff02775dda8ff0786d26f0a612bccd1a7599d",
+    "size_bytes": 15986,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/data/fertilizer_compatibility_rules.json": {
+    "sha256": "a21ebd033c29c8edbbb66e4954ec55484e1809a5ae14bd9d8f2202df8fb3b41a",
+    "size_bytes": 4345,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/data/fertilizer_requirements.csv": {
+    "sha256": "c983f48f622a8af6d967e8714f1a63b6a50cf160ca87ce79f5a35ea6adbed1ec",
+    "size_bytes": 2275,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/data/organic_management_rules.json": {
+    "sha256": "7e013782ef4caf578d8e0c304de4da93b665cee1148364ea0057d40337450107",
+    "size_bytes": 9599,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/data/soil_classification_rules.json": {
+    "sha256": "e915e17ebb4b46ba5c040e9896dbfe0d8d8b0fb0eb0910663c8826936e79c7de",
+    "size_bytes": 23336,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/data/weed_management_rules.json": {
+    "sha256": "fad30ab522febebf8ecdc72ac12820f30aa5f5086280be1ad2d479812c251087",
+    "size_bytes": 42424,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/compatibility_guard.py": {
+    "sha256": "aa500e1de578da0be311856586d36442112e27e9df553c3dd1464f7a3a235401",
+    "size_bytes": 9047,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/crop_recommendation.py": {
+    "sha256": "ee3348834b8fad081438adf1bedb21810353aacafae1bd8816d58628619980c7",
+    "size_bytes": 3428,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/crop_selection.py": {
+    "sha256": "96ecc48c107f9d72542b642ac16f68fdddb6cc3d29ff4d3ae162ea42326df026",
+    "size_bytes": 12573,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/crop_suitability_engine.py": {
+    "sha256": "d2bbad44e1cc5ef7747f03c9079533d05307d10a5818e7749d843517feadb813",
+    "size_bytes": 14944,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/disease_intelligence.py": {
+    "sha256": "6d31e26643baf212179e489e734cd56b60d66f140aa9dce2d25ea514f0b31988",
+    "size_bytes": 40967,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/fertilizer_service_uas.py": {
+    "sha256": "847831bd34cc2218a1ca4576128d584fa2ef9848938edeb75461b2ec73e810d7",
+    "size_bytes": 33168,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/fertilizer_substitution.py": {
+    "sha256": "a52d73e46921b79a86aeac84415509c347d6fad6bcba608dab50595f058d3e52",
+    "size_bytes": 15345,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/harvest_prediction.py": {
+    "sha256": "8788259b57d19af5f25743c1006ce120d9a42ccfacb226cba2fb587fa69ae0ff",
+    "size_bytes": 26627,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/irrigation_intelligence.py": {
+    "sha256": "624418e7ecc9ee21c05dbd0636bf4024df0691aed5831fa2144ef7539cb061a8",
+    "size_bytes": 30696,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/market_intelligence.py": {
+    "sha256": "4921494d20b5000afc0eb6748cbe0bbd4ee9eee1bd8d8b4110b0d9cf5b91a67e",
+    "size_bytes": 40847,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/profit_estimation.py": {
+    "sha256": "088899b359a22504544e8331f9b2034ab0c539ce9b35061805111428affd860a",
+    "size_bytes": 39383,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/selling_intelligence.py": {
+    "sha256": "ac6c5d74681bf224b71c7e23ce8b2384e1c949fc2fdb69991920ead81f545882",
+    "size_bytes": 27746,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/smart_advisory.py": {
+    "sha256": "7d0c164618096ea0897f8b17c91d7bea039b5b6081f62d914009421a42dd5a7a",
+    "size_bytes": 46119,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/smart_advisory_ai.py": {
+    "sha256": "3493ee7c2a02c442ee21499acab41834b440f871fc009ff528c048f32a148662",
+    "size_bytes": 45583,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/soil_intelligence.py": {
+    "sha256": "aed93fd2b5dbd77dd6f7259e6c22e9fe7f4a497c9d58e670e1dd705c2a77f691",
+    "size_bytes": 10920,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/sowing_intelligence.py": {
+    "sha256": "ce6c8c0207bde49dfc754b449923402d68a14c5113f45c05153fd0ddab29ab08",
+    "size_bytes": 20119,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/weather_intelligence.py": {
+    "sha256": "42e179834572d88a04c8922218f2d0be25748585f4c42eaafc80c97ab11a2ea8",
+    "size_bytes": 23110,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/weather_risk_alerts.py": {
+    "sha256": "62988e13519a20cef03018cd094c15b8e0eec485eb8a9483e7113c8f417484c0",
+    "size_bytes": 25363,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/weed_intelligence.py": {
+    "sha256": "ed59c387f2922ef34b1568abaa387b0ccc4c7372694ab8e174af82df4c1bb0a2",
+    "size_bytes": 12084,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/modules/yield_prediction.py": {
+    "sha256": "51306d056777195767f92bf3058769633ef76b597fc160186e59e7eb9ee8f31d",
+    "size_bytes": 35264,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/pipeline/farm_pipeline_15.py": {
+    "sha256": "61f2853031268511f53b1e6b280c741e6b4c9928c10b94d11afec6785ccc8b6d",
+    "size_bytes": 37876,
+    "status": "RC_2_0_LOCKED"
+  },
+  "backend/pipeline/smart_farming_pipeline.py": {
+    "sha256": "742203b2e67a843fc81715dafd34b8f7c0ed793a70bb4040be3534007bb8c08b",
+    "size_bytes": 56136,
+    "status": "RC_2_0_LOCKED"
+  },
+  "tests/test_compatibility_guard.py": {
+    "sha256": "97d2e14bd6a807f2efbd8dc2a9b518b370d85e9eb42e50fe4405c11aabfc2d70",
+    "size_bytes": 6019,
+    "status": "RC_2_0_LOCKED"
+  },
+  "tests/test_disease_intelligence_uas.py": {
+    "sha256": "cea8b85bfc04a133728cf4fbeec0d0a851aa1a3a76eb9cc22f0e629b7b78afc5",
+    "size_bytes": 12297,
+    "status": "RC_2_0_LOCKED"
+  },
+  "tests/test_fertilizer_engine_uas.py": {
+    "sha256": "cf79e7c0d3e753549c6ec3eef55078cf0af7b936044e526273ede95159528e10",
+    "size_bytes": 17924,
+    "status": "RC_2_0_LOCKED"
+  },
+  "tests/test_fertilizer_substitution.py": {
+    "sha256": "c3d1dc7e8b7705265d6bf81236434419975730b61bb32ad193fcba4d0fb451d0",
+    "size_bytes": 10141,
+    "status": "RC_2_0_LOCKED"
+  },
+  "tests/test_harvest_prediction_uas.py": {
+    "sha256": "6903bd8e0780015242e7fa004e52e03d39f2a4450c91b3410efa4391b977828a",
+    "size_bytes": 7932,
+    "status": "RC_2_0_LOCKED"
+  },
+  "tests/test_irrigation.py": {
+    "sha256": "4b7d16fbc37956050e09b3ff5a67255b4d706aaf9d0b034d3117c72e4e479e10",
+    "size_bytes": 23197,
+    "status": "RC_2_0_LOCKED"
+  },
+  "tests/test_pipeline.py": {
+    "sha256": "654b228cdef739f55a32e713c7975eb78c17a7091bbdd36d074e069af9cbd078",
+    "size_bytes": 31521,
+    "status": "RC_2_0_LOCKED"
+  },
+  "tests/test_smart_advisory_ai.py": {
+    "sha256": "6b34512bb7325f214d1718328c40f311c05081d87e12ec7734a7fe6eba9eca00",
+    "size_bytes": 15321,
+    "status": "RC_2_0_LOCKED"
+  },
+  "tests/test_soil.py": {
+    "sha256": "ebf51ad114a553660ed60878984e9c4848e9dc8185947060bf9c26a1b97d215f",
+    "size_bytes": 22972,
+    "status": "RC_2_0_LOCKED"
+  },
+  "tests/test_stage13_selling_intelligence.py": {
+    "sha256": "fa5c954a712f273a44d8796793d62b927f64f3bd911c93fcceb246deb1b59f8f",
+    "size_bytes": 10151,
+    "status": "RC_2_0_LOCKED"
+  },
+  "tests/test_stage14_profit_estimation.py": {
+    "sha256": "d13b00e010015b8fc059e2736b4fbc41ed978dbfe0475586867be2ca8b5be026",
+    "size_bytes": 10673,
+    "status": "RC_2_0_LOCKED"
+  },
+  "tests/test_weather_risk_alerts_uas.py": {
+    "sha256": "1368ea29177d9ae404fdcbbfb2cb0fd0c4e61c10c8c495221c1dbffae88d5237",
+    "size_bytes": 7710,
+    "status": "RC_2_0_LOCKED"
+  },
+  "tests/test_weed_intelligence.py": {
+    "sha256": "3773e43a3662e51c3214bbbf43284c9ca1b86f298a559e6a4c44b7b7cfc5fa67",
+    "size_bytes": 7703,
+    "status": "RC_2_0_LOCKED"
+  },
+  "tests/test_yield_prediction_uas.py": {
+    "sha256": "353486adcdd01c8ee6b8d2eedd83ab689a5706e15cde9fe8c903b1698dfe976a",
+    "size_bytes": 8772,
+    "status": "RC_2_0_LOCKED"
+  }
+}
